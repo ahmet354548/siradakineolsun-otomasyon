@@ -9,7 +9,9 @@ Kullanım:
 """
 import argparse, json, os, sys, time, urllib.parse, urllib.request
 
-API = "https://graph.instagram.com/v21.0"
+API_IG = "https://graph.instagram.com/v21.0"
+API_FB = "https://graph.facebook.com/v21.0"
+API = API_IG  # find_account() doğru olanı seçer
 
 def call(method, path, params):
     data = urllib.parse.urlencode(params).encode()
@@ -25,13 +27,46 @@ def call(method, path, params):
         body = e.read().decode(errors="replace")
         raise SystemExit(f"Instagram API hatası ({e.code}): {body}")
 
+def _try(method, path, params):
+    try:
+        return call(method, path, params)
+    except SystemExit as e:
+        print("  (deneme başarısız)", str(e)[:200]); return None
+
+def find_account(token, want=os.environ.get("IG_USERNAME", "siradakineolsun1")):
+    """Token türüne göre doğru API'yi ve Instagram hesap ID'sini bulur.
+    1) Instagram girişi token'ı -> graph.instagram.com/me
+    2) Facebook/İşletme (sistem kullanıcısı) token'ı -> graph.facebook.com üzerinden IG hesabı"""
+    global API
+    API = API_IG
+    r = _try("GET", "me", {"fields": "user_id,username,account_type", "access_token": token})
+    if r and r.get("user_id"):
+        return {"id": r["user_id"], "username": r.get("username"), "api": "instagram"}
+    API = API_FB
+    found = []
+    r = _try("GET", "me/instagram_accounts", {"fields": "id,username", "access_token": token}) or {}
+    found += r.get("data", [])
+    r = _try("GET", "me/accounts", {"fields": "instagram_business_account{id,username}", "access_token": token}) or {}
+    for pg in r.get("data", []):
+        if pg.get("instagram_business_account"): found.append(pg["instagram_business_account"])
+    r = _try("GET", "me/assigned_pages", {"fields": "instagram_business_account{id,username}", "access_token": token}) or {}
+    for pg in r.get("data", []):
+        if pg.get("instagram_business_account"): found.append(pg["instagram_business_account"])
+    if not found:
+        raise SystemExit("Token ile erişilebilen Instagram hesabı bulunamadı")
+    for a in found:
+        if a.get("username", "").lower() == want.lower():
+            return {"id": a["id"], "username": a.get("username"), "api": "facebook"}
+    a = found[0]
+    return {"id": a["id"], "username": a.get("username"), "api": "facebook"}
+
 def me(token):
-    return call("GET", "me", {"fields": "user_id,username,account_type", "access_token": token})
+    return find_account(token)
 
 def publish(token, video_url, caption):
-    info = me(token)
-    ig_id = info["user_id"]
-    print(f"Hesap: @{info.get('username')} ({info.get('account_type')})")
+    info = find_account(token)
+    ig_id = info["id"]
+    print(f"Hesap: @{info.get('username')} (API: {info['api']})")
     c = call("POST", f"{ig_id}/media", {"media_type": "REELS", "video_url": video_url,
                                          "caption": caption, "share_to_feed": "true", "access_token": token})
     cid = c["id"]; print("Konteyner:", cid)

@@ -18,4 +18,4 @@ jobs:
       - name: Token süresini uzat
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
-        run: python src/publish_instagram.py --refresh || echo "Yenileme şimdilik yapılamadı (yeni token'lar 24 saat sonra yenilenebilir)"
+        run: python src/publish_instagram.py --refresh || echo "Yenileme gerekmedi ya da desteklenmiyor (süresiz token olabilir)"
