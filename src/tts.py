@@ -1,0 +1,89 @@
+"""Seslendirme: edge-tts (ücretsiz Microsoft Türkçe sesleri) + kelime zamanlamaları.
+
+Her metin için bir .wav dosyası ve kelime başlangıç zamanları döner.
+--dry modunda internet kullanmadan sessiz ses ve tahmini zamanlama üretir (test için).
+"""
+import asyncio, json, os, re, subprocess, wave
+
+def _norm(w):
+    return re.sub(r"[^0-9a-zçğıöşü]", "", w.lower().replace("İ", "i").replace("I", "ı"))
+
+def _probe_duration(path):
+    out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration",
+                          "-of", "default=nw=1:nk=1", path], capture_output=True, text=True).stdout
+    return float(out.strip())
+
+def _to_wav(src, dst, sr=44100):
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-ac", "1", "-ar", str(sr), dst], check=True)
+
+def _align(display_words, tts_words, total):
+    """Ekranda gösterilecek kelimelere (noktalamalı) TTS zamanlarını eşle."""
+    starts = [None] * len(display_words)
+    k = 0
+    for j, dw in enumerate(display_words):
+        nd = _norm(dw)
+        for kk in range(k, min(k + 4, len(tts_words))):
+            nt = _norm(tts_words[kk][1])
+            if nt and nd and (nd.startswith(nt) or nt.startswith(nd)):
+                starts[j] = tts_words[kk][0]; k = kk + 1; break
+    # eşleşmeyenleri komşulardan doğrusal doldur
+    known = [(i, s) for i, s in enumerate(starts) if s is not None]
+    if not known:
+        return _estimate(display_words, total)
+    for i in range(len(starts)):
+        if starts[i] is None:
+            prev = max([p for p in known if p[0] < i], default=(-1, 0.0), key=lambda p: p[0])
+            nxt = min([p for p in known if p[0] > i], default=(len(starts), total), key=lambda p: p[0])
+            frac = (i - prev[0]) / (nxt[0] - prev[0])
+            starts[i] = prev[1] + (nxt[1] - prev[1]) * frac
+    return starts
+
+def _estimate(display_words, total):
+    lens = [len(w) + 1 for w in display_words]
+    s, acc, tot = [], 0, sum(lens)
+    for l in lens:
+        s.append(total * 0.97 * acc / tot); acc += l
+    return s
+
+async def _synth(text, voice, rate, mp3):
+    import edge_tts
+    try:
+        comm = edge_tts.Communicate(text, voice, rate=rate, boundary="WordBoundary")
+    except TypeError:
+        comm = edge_tts.Communicate(text, voice, rate=rate)
+    words = []
+    with open(mp3, "wb") as f:
+        async for ch in comm.stream():
+            if ch["type"] == "audio":
+                f.write(ch["data"])
+            elif ch["type"] == "WordBoundary":
+                words.append((ch["offset"] / 1e7, ch["text"]))
+    return words
+
+def synthesize(text, out_base, voice="tr-TR-AhmetNeural", rate="+10%", dry=False, sr=44100):
+    """text -> (wav_yolu, süre_sn, [(kelime, başlangıç_sn), ...])"""
+    display = text.split()
+    wav = out_base + ".wav"
+    if dry:
+        dur = max(1.2, len(text) / 14.0)
+        with wave.open(wav, "wb") as w:
+            w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr)
+            w.writeframes(b"\x00\x00" * int(dur * sr))
+        return wav, dur, list(zip(display, _estimate(display, dur)))
+    mp3 = out_base + ".mp3"
+    tts_words = None
+    for attempt in range(3):
+        try:
+            tts_words = asyncio.run(_synth(text, voice, rate, mp3)); break
+        except Exception as e:  # ağ hatası olursa tekrar dene
+            print("TTS hata, tekrar:", e)
+    if tts_words is None:
+        raise RuntimeError("Seslendirme üretilemedi")
+    _to_wav(mp3, wav, sr)
+    dur = _probe_duration(wav)
+    starts = _align(display, tts_words, dur) if tts_words else _estimate(display, dur)
+    return wav, dur, list(zip(display, starts))
+
+if __name__ == "__main__":
+    import sys
+    print(json.dumps(synthesize(sys.argv[1], "/tmp/tts_test", dry="--dry" in sys.argv)[1:], ensure_ascii=False))

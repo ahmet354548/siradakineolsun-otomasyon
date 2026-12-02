@@ -1,0 +1,46 @@
+name: Video üret
+
+on:
+  workflow_dispatch:
+    inputs:
+      test:
+        description: "Test modu (konu kuyrukta kalsın)"
+        type: boolean
+        default: true
+  # Günlük otomatik üretim: onaydan sonra açılacak (her gün 09:17 Türkiye saati)
+  # schedule:
+  #   - cron: "17 6 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  uret:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: FFmpeg kur
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Paketleri kur
+        run: pip install -r requirements.txt
+      - name: Videoyu üret
+        run: |
+          if [ "${{ inputs.test }}" = "true" ]; then python src/make_video.py --keep-queue; else python src/make_video.py; fi
+      - name: Videoyu kaydet
+        uses: actions/upload-artifact@v4
+        with:
+          name: video
+          path: output/
+          retention-days: 14
+      - name: Kuyruğu güncelle
+        if: ${{ inputs.test != true }}
+        run: |
+          git config user.name "siradakineolsun-bot"
+          git config user.email "siradakineolsun-bot@users.noreply.github.com"
+          git add content/
+          git diff --cached --quiet || git commit -m "Video üretildi"
+          git push
