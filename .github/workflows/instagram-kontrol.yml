@@ -2,9 +2,6 @@ name: Instagram bağlantı kontrolü
 
 on:
   workflow_dispatch:
-  # Token 60 günde bir dolar; her ayın 1'inde ve 15'inde otomatik yenilenir
-  schedule:
-    - cron: "23 7 1,15 * *"
 
 jobs:
   kontrol:
@@ -15,7 +12,3 @@ jobs:
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
         run: python src/publish_instagram.py --check
-      - name: Token süresini uzat
-        env:
-          IG_TOKEN: ${{ secrets.IG_TOKEN }}
-        run: python src/publish_instagram.py --refresh || echo "Yenileme gerekmedi ya da desteklenmiyor (süresiz token olabilir)"
