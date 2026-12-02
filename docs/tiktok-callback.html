@@ -1,0 +1,10 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>TikTok bağlantısı</title>
+<style>body{font-family:system-ui,sans-serif;max-width:680px;margin:40px auto;padding:0 20px;line-height:1.6;color:#1a2233}code{display:block;word-break:break-all;background:#f3f4f7;padding:14px;border-radius:10px;font-size:15px}button{margin-top:12px;padding:12px 18px;font-size:16px;border-radius:10px;border:0;background:#ffc43d;font-weight:700}</style></head><body>
+<h1>TikTok bağlantısı</h1>
+<div id="o"></div>
+<script>
+var p=new URLSearchParams(location.search),c=p.get('code'),e=p.get('error'),o=document.getElementById('o');
+if(c){o.innerHTML='<p>Onay kodu alındı. Bu kodu kopyala ve GitHub\'da <b>TikTok bağla</b> işlemine yapıştır (kod birkaç dakika geçerlidir):</p><code id="k"></code><button onclick="navigator.clipboard.writeText(document.getElementById(\'k\').textContent);this.textContent=\'Kopyalandı ✓\'">Kodu kopyala</button>';document.getElementById('k').textContent=c;}
+else if(e){o.textContent='Hata: '+e+' – '+(p.get('error_description')||'');}
+else{o.textContent='Bu sayfa TikTok girişinden sonra açılır.';}
+</script></body></html>
