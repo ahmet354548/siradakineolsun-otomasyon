@@ -44,3 +44,17 @@ jobs:
           git add content/
           git diff --cached --quiet || git commit -m "Video üretildi"
           git push
+      - name: Videoyu 'videolar' dalına koy
+        run: |
+          git config user.name "siradakineolsun-bot"
+          git config user.email "siradakineolsun-bot@users.noreply.github.com"
+          mkdir -p /tmp/pub && cp output/* /tmp/pub/
+          if git fetch --depth=1 origin videolar 2>/dev/null; then
+            git checkout -B videolar FETCH_HEAD
+          else
+            git checkout --orphan videolar && git rm -rfq .
+          fi
+          mkdir -p videos && cp /tmp/pub/* videos/
+          git add videos
+          git commit -m "Video: $(ls /tmp/pub/*.mp4 | xargs -n1 basename)"
+          git push origin videolar
