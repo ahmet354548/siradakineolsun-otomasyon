@@ -8,7 +8,7 @@ on:
         type: boolean
         default: true
       paylas:
-        description: "Instagram'a paylaş"
+        description: "Instagram'a paylaş + TikTok'a taslak gönder"
         type: boolean
         default: false
   # Günlük otomatik üretim: onaydan sonra açılacak (her gün 09:17 Türkiye saati)
@@ -18,10 +18,17 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: video-uret
+  cancel-in-progress: false
+
 jobs:
   uret:
     runs-on: ubuntu-latest
     timeout-minutes: 60
+    env:
+      PAYLAS: ${{ inputs.paylas == true || github.event_name == 'schedule' }}
+      TEST: ${{ inputs.test == true }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -33,26 +40,30 @@ jobs:
         run: pip install -r requirements.txt
       - name: Videoyu üret
         run: |
-          if [ "${{ inputs.test }}" = "true" ]; then python src/make_video.py --keep-queue; else python src/make_video.py; fi
+          if [ "$TEST" = "true" ]; then python src/make_video.py --keep-queue; else python src/make_video.py; fi
+          mkdir -p /tmp/pub && cp output/* /tmp/pub/
+          echo "VIDEO_FILE=$(ls /tmp/pub/*.mp4 | xargs -n1 basename)" >> $GITHUB_ENV
+          echo "CAPTION_FILE=/tmp/pub/$(ls /tmp/pub/*.txt | xargs -n1 basename)" >> $GITHUB_ENV
       - name: Videoyu kaydet
         uses: actions/upload-artifact@v4
         with:
           name: video
           path: output/
           retention-days: 14
-      - name: Kuyruğu güncelle
-        if: ${{ inputs.test != true }}
+      - name: TikTok'a taslak gönder
+        if: env.PAYLAS == 'true' && hashFiles('secrets/tiktok.enc') != ''
+        env:
+          TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+        run: python src/tiktok.py upload "/tmp/pub/${VIDEO_FILE}" || echo "::warning::TikTok gönderimi başarısız"
+      - name: Kuyruğu ve token dosyasını güncelle
         run: |
           git config user.name "siradakineolsun-bot"
           git config user.email "siradakineolsun-bot@users.noreply.github.com"
-          git add content/
-          git diff --cached --quiet || git commit -m "Video üretildi"
-          git push
+          git add content/ secrets/ 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "Video üretildi: ${VIDEO_FILE}" && git push)
       - name: Videoyu 'videolar' dalına koy
         run: |
-          git config user.name "siradakineolsun-bot"
-          git config user.email "siradakineolsun-bot@users.noreply.github.com"
-          mkdir -p /tmp/pub && cp output/* /tmp/pub/
           if git fetch --depth=1 origin videolar 2>/dev/null; then
             git checkout -B videolar FETCH_HEAD
           else
@@ -60,12 +71,11 @@ jobs:
           fi
           mkdir -p videos && cp /tmp/pub/* videos/
           git add videos
-          git commit -m "Video: $(ls /tmp/pub/*.mp4 | xargs -n1 basename)"
+          git commit -m "Video: ${VIDEO_FILE}"
           git push origin videolar
-          echo "VIDEO_FILE=$(ls /tmp/pub/*.mp4 | xargs -n1 basename)" >> $GITHUB_ENV
-          echo "CAPTION_FILE=/tmp/pub/$(ls /tmp/pub/*.txt | xargs -n1 basename)" >> $GITHUB_ENV
+          git checkout -q main 2>/dev/null || git checkout -q -f "$GITHUB_SHA"
       - name: Instagram'a paylaş
-        if: ${{ inputs.paylas == true || github.event_name == 'schedule' }}
+        if: env.PAYLAS == 'true'
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
         run: |
@@ -73,3 +83,6 @@ jobs:
           python src/publish_instagram.py \
             --video-url "https://raw.githubusercontent.com/${{ github.repository }}/videolar/videos/${VIDEO_FILE}" \
             --caption-file "$CAPTION_FILE"
+      - name: Paylaşım metni (TikTok için kopyala)
+        if: env.PAYLAS == 'true'
+        run: cat "$CAPTION_FILE"
