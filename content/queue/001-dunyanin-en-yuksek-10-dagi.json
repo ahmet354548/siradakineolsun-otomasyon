@@ -2,38 +2,95 @@
   "id": "001-dunyanin-en-yuksek-10-dagi",
   "template": "ranking",
   "header": "DÜNYANIN EN YÜKSEK 10 DAĞI",
-  "title": ["DÜNYANIN", "EN YÜKSEK", "10 DAĞI"],
+  "title": [
+    "DÜNYANIN",
+    "EN YÜKSEK",
+    "10 DAĞI"
+  ],
   "unit": "m",
   "metric_label": "RAKIM",
-  "reference": {"label": "Everest", "value": 8849},
-  "intro_say": "Everest'i herkes bilir. Peki dünyanın en yüksek on dağının diğer dokuzunu biliyor musun? Onuncudan başlıyoruz.",
+  "reference": {
+    "label": "Everest",
+    "value": 8849
+  },
+  "intro_say": "Everest'i herkes bilir. Peki ya diğer dokuzu?",
   "items": [
-    {"rank": 10, "name": "Annapurna I", "value": 8091, "place": "Nepal",
-     "say": "Onuncu, Nepal'deki Annapurna. Sekiz bin doksan bir metre. Sekiz binliklerin en ölümcüllerinden biri sayılır."},
-    {"rank": 9, "name": "Nanga Parbat", "value": 8126, "place": "Pakistan",
-     "say": "Dokuzuncu, Pakistan'daki Nanga Parbat. Sekiz bin yüz yirmi altı metre. Dağcılar ona Katil Dağ diyor."},
-    {"rank": 8, "name": "Manaslu", "value": 8163, "place": "Nepal",
-     "say": "Sekizinci, Manaslu. Sekiz bin yüz altmış üç metre. Adı, ruhun dağı anlamına geliyor."},
-    {"rank": 7, "name": "Dhaulagiri I", "value": 8167, "place": "Nepal",
-     "say": "Yedinci, Dhaulagiri. Sekiz bin yüz altmış yedi metre. Adı, beyaz dağ demek."},
-    {"rank": 6, "name": "Cho Oyu", "value": 8188, "place": "Nepal / Çin",
-     "say": "Altıncı, Nepal ile Çin sınırındaki Cho Oyu. Sekiz bin yüz seksen sekiz metre. Sekiz binliklerin en kolay tırmanılanı kabul ediliyor."},
-    {"rank": 5, "name": "Makalu", "value": 8485, "place": "Nepal / Çin",
-     "say": "Beşinci, Makalu. Sekiz bin dört yüz seksen beş metre. Dört kenarlı piramit şekliyle tanınıyor."},
-    {"rank": 4, "name": "Lhotse", "value": 8516, "place": "Nepal / Çin",
-     "say": "Dördüncü, Lhotse. Sekiz bin beş yüz on altı metre. Everest'e bir sırtla bağlı."},
-    {"rank": 3, "name": "Kangchenjunga", "value": 8586, "place": "Nepal / Hindistan",
-     "say": "Üçüncü, Kangchenjunga. Sekiz bin beş yüz seksen altı metre. Bin sekiz yüz elli ikiye kadar dünyanın en yükseği sanılıyordu."},
-    {"rank": 2, "name": "K2", "value": 8611, "place": "Pakistan / Çin",
-     "say": "İkinci, Ka iki. Sekiz bin altı yüz on bir metre. Tırmanması Everest'ten çok daha zor."},
-    {"rank": 1, "name": "Everest", "value": 8849, "place": "Nepal / Çin",
-     "say": "Ve birinci, Everest. Sekiz bin sekiz yüz kırk dokuz metre. Üstelik hâlâ her yıl birkaç milimetre yükseliyor."}
+    {
+      "rank": 10,
+      "name": "Annapurna I",
+      "value": 8091,
+      "place": "Nepal",
+      "say": "Onuncu, Annapurna. Sekiz binliklerin en ölümcüllerinden biri."
+    },
+    {
+      "rank": 9,
+      "name": "Nanga Parbat",
+      "value": 8126,
+      "place": "Pakistan",
+      "say": "Dokuzuncu, Nanga Parbat. Lakabı: Katil Dağ."
+    },
+    {
+      "rank": 8,
+      "name": "Manaslu",
+      "value": 8163,
+      "place": "Nepal",
+      "say": "Sekizinci, Manaslu. Adı, ruhun dağı demek."
+    },
+    {
+      "rank": 7,
+      "name": "Dhaulagiri I",
+      "value": 8167,
+      "place": "Nepal",
+      "say": "Yedinci, Dhaulagiri. Adı, beyaz dağ anlamına geliyor."
+    },
+    {
+      "rank": 6,
+      "name": "Cho Oyu",
+      "value": 8188,
+      "place": "Nepal / Çin",
+      "say": "Altıncı, Cho Oyu. Sekiz binliklerin en kolay tırmanılanı sayılır."
+    },
+    {
+      "rank": 5,
+      "name": "Makalu",
+      "value": 8485,
+      "place": "Nepal / Çin",
+      "say": "Beşinci, Makalu. Dört kenarlı bir piramide benziyor."
+    },
+    {
+      "rank": 4,
+      "name": "Lhotse",
+      "value": 8516,
+      "place": "Nepal / Çin",
+      "say": "Dördüncü, Lhotse. Everest'e bir sırtla bağlı."
+    },
+    {
+      "rank": 3,
+      "name": "Kangchenjunga",
+      "value": 8586,
+      "place": "Nepal / Hindistan",
+      "say": "Üçüncü, Kangchenjunga. Bin sekiz yüz elli ikiye kadar dünyanın en yükseği sanılıyordu."
+    },
+    {
+      "rank": 2,
+      "name": "K2",
+      "value": 8611,
+      "place": "Pakistan / Çin",
+      "say": "İkinci, Ka iki. Tırmanması Everest'ten çok daha zor."
+    },
+    {
+      "rank": 1,
+      "name": "Everest",
+      "value": 8849,
+      "place": "Nepal / Çin",
+      "say": "Ve birinci, Everest. Sekiz bin sekiz yüz kırk dokuz metre. Üstelik hâlâ her yıl birkaç milimetre yükseliyor."
+    }
   ],
   "outro": {
     "top": "HEPSİ AYNI KITADA:",
     "big": "ASYA",
     "sub": "10'u da Himalaya ve Karakurum'da.",
-    "say": "İşin ilginç yanı, bu on dağın hepsi Asya'da; Himalaya ve Karakurum sıradağlarında. Sıradaki ne olsun? Yoruma yaz!"
+    "say": "Hepsi Asya'da; Himalaya ve Karakurum sıradağlarında. Sıradaki ne olsun? Yoruma yaz!"
   },
   "post_caption": "Dünyanın en yüksek 10 dağı 🏔️ Everest'i herkes bilir, peki 2 numarayı biliyor muydun?\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #dağ #everest #coğrafya #ilginçbilgiler #keşfet #top10"
 }
