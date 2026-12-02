@@ -7,6 +7,10 @@ on:
         description: "Test modu (konu kuyrukta kalsın)"
         type: boolean
         default: true
+      paylas:
+        description: "Instagram'a paylaş"
+        type: boolean
+        default: false
   # Günlük otomatik üretim: onaydan sonra açılacak (her gün 09:17 Türkiye saati)
   # schedule:
   #   - cron: "17 6 * * *"
@@ -58,3 +62,14 @@ jobs:
           git add videos
           git commit -m "Video: $(ls /tmp/pub/*.mp4 | xargs -n1 basename)"
           git push origin videolar
+          echo "VIDEO_FILE=$(ls /tmp/pub/*.mp4 | xargs -n1 basename)" >> $GITHUB_ENV
+          echo "CAPTION_FILE=/tmp/pub/$(ls /tmp/pub/*.txt | xargs -n1 basename)" >> $GITHUB_ENV
+      - name: Instagram'a paylaş
+        if: ${{ inputs.paylas == true || github.event_name == 'schedule' }}
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+        run: |
+          sleep 20
+          python src/publish_instagram.py \
+            --video-url "https://raw.githubusercontent.com/${{ github.repository }}/videolar/videos/${VIDEO_FILE}" \
+            --caption-file "$CAPTION_FILE"
