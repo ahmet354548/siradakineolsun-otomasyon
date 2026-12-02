@@ -38,11 +38,17 @@ def find_account(token, want=os.environ.get("IG_USERNAME", "siradakineolsun1")):
     1) Instagram girişi token'ı -> graph.instagram.com/me
     2) Facebook/İşletme (sistem kullanıcısı) token'ı -> graph.facebook.com üzerinden IG hesabı"""
     global API
+    cfg = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "config.json"), encoding="utf-8"))
+    known = cfg.get("instagram_user_id")
     API = API_IG
     r = _try("GET", "me", {"fields": "user_id,username,account_type", "access_token": token})
     if r and r.get("user_id"):
         return {"id": r["user_id"], "username": r.get("username"), "api": "instagram"}
     API = API_FB
+    if known:
+        r = _try("GET", known, {"fields": "id,username", "access_token": token})
+        if r and r.get("id"):
+            return {"id": r["id"], "username": r.get("username"), "api": "facebook"}
     found = []
     r = _try("GET", "me/instagram_accounts", {"fields": "id,username", "access_token": token}) or {}
     found += r.get("data", [])
