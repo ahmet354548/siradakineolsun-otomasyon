@@ -13,9 +13,12 @@ on:
         default: false
   # Günde 2 paylaşım. Üretim ~15 dk sürdüğü için erken başlar:
   # 12:17 başlar -> ~12:35 paylaşılır, 20:03 başlar -> ~20:20 paylaşılır (Türkiye saati)
+  # Yedek saatler: asıl çalışma atlanırsa devreye girer (4 saat koruması çift paylaşımı engeller)
   schedule:
     - cron: "17 9 * * *"
+    - cron: "47 9 * * *"
     - cron: "3 17 * * *"
+    - cron: "33 17 * * *"
 
 permissions:
   contents: write
