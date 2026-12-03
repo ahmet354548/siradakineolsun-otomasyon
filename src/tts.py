@@ -83,14 +83,27 @@ def _ref_path():
                         "-pass", "env:VOICE_KEY"], check=True)
     return out
 
-def synthesize_clone(text, out_base, speed=1.0, sr=44100, exaggeration=0.5, cfg_weight=0.4):
+def synthesize_clone(text, out_base, speed=1.0, sr=44100, exaggeration=None, cfg_weight=None, temperature=None, denoise=None):
     import torchaudio as ta
+    cfg = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "config.json"), encoding="utf-8")).get("clone", {})
+    exaggeration = cfg.get("exaggeration", 0.5) if exaggeration is None else exaggeration
+    cfg_weight = cfg.get("cfg_weight", 0.4) if cfg_weight is None else cfg_weight
+    temperature = cfg.get("temperature", 0.8) if temperature is None else temperature
+    denoise = cfg.get("denoise", False) if denoise is None else denoise
     m = _clone_model()
-    w = m.generate(text, language_id="tr", audio_prompt_path=_ref_path(),
-                   exaggeration=exaggeration, cfg_weight=cfg_weight)
+    try:
+        w = m.generate(text, language_id="tr", audio_prompt_path=_ref_path(),
+                       exaggeration=exaggeration, cfg_weight=cfg_weight, temperature=temperature)
+    except TypeError:
+        w = m.generate(text, language_id="tr", audio_prompt_path=_ref_path(),
+                       exaggeration=exaggeration, cfg_weight=cfg_weight)
     raw = out_base + "_raw.wav"; wav = out_base + ".wav"
     ta.save(raw, w, m.sr)
-    af = ("adeclick=w=55:o=75,"
+    af = ""
+    rnn = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "assets", "rnnoise", "sh.rnnn")
+    if denoise and os.path.exists(rnn):
+        af += f"aresample=48000,arnndn=m={rnn}:mix=0.85,"
+    af += ("adeclick=w=55:o=75,"
           "silenceremove=start_periods=1:start_threshold=-45dB,"
           "silenceremove=stop_periods=-1:stop_duration=0.25:stop_threshold=-42dB:stop_silence=0.18,"  # uzun iç boşlukları kısalt
           "areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse")

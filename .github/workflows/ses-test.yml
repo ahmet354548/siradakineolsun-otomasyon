@@ -39,13 +39,14 @@ jobs:
         env:
           VOICE_KEY: ${{ secrets.VOICE_KEY }}
         run: |
-          mkdir -p /tmp/pub
-          python src/tts.py "${{ inputs.metin }}" /tmp/pub/ses_testi --clone
-          ffmpeg -y -loglevel error -i /tmp/pub/ses_testi.wav -b:a 128k /tmp/pub/ses_testi.mp3
+          mkdir -p /tmp/pub assets/rnnoise
+          curl -sL -o assets/rnnoise/sh.rnnn https://raw.githubusercontent.com/GregorR/rnnoise-models/master/somnolent-hogwash-2018-09-01/sh.rnnn || true
+          ls -la assets/rnnoise
+          python src/ses_varyant.py "${{ inputs.metin }}" /tmp/pub
       - name: Sonucu 'videolar' dalına koy
         run: |
           git config user.name "siradakineolsun-bot"
           git config user.email "siradakineolsun-bot@users.noreply.github.com"
           git fetch --depth=1 origin videolar && git checkout -B videolar FETCH_HEAD
-          mkdir -p tests && cp /tmp/pub/ses_testi.mp3 tests/
+          mkdir -p tests && cp /tmp/pub/*.mp3 tests/
           git add tests && git commit -m "Ses testi" && git push origin videolar
