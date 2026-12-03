@@ -34,7 +34,14 @@ jobs:
         with:
           python-version: "3.11"
       - name: FFmpeg kur
-        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+        id: ffmpeg
+        continue-on-error: true
+        timeout-minutes: 4
+        uses: FedericoCarboni/setup-ffmpeg@v3
+      - name: FFmpeg kur (yedek)
+        if: steps.ffmpeg.outcome != 'success'
+        timeout-minutes: 10
+        run: sudo apt-get -o Acquire::Retries=3 update -qq && sudo apt-get -o Acquire::Retries=3 install -y -qq --no-install-recommends ffmpeg
       - name: Pip önbelleği
         uses: actions/cache@v4
         with:
