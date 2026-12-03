@@ -326,6 +326,16 @@ def build(path, dry=False, keep_queue=False):
     with wave.open(voice_wav, "wb") as wf:
         wf.setnchannels(1); wf.setsampwidth(2); wf.setframerate(sr); wf.writeframes(np.concatenate(audio).tobytes())
 
+    # ses netleştirme: gürültü azaltma, netlik EQ, sıkıştırma, -14 LUFS
+    fx = CFG.get("voice_fx", True)
+    if fx:
+        clean = os.path.join(work, "voice_clean.wav")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", voice_wav, "-af",
+                        "highpass=f=80,afftdn=nr=8:nf=-50,equalizer=f=250:t=q:w=1:g=-2,equalizer=f=3500:t=q:w=1.2:g=3,"
+                        "deesser=i=0.4,acompressor=threshold=-20dB:ratio=3:attack=8:release=120,loudnorm=I=-14:TP=-1.5",
+                        "-ar", str(sr), clean], check=True)
+        voice_wav = clean
+
     # 2) kareler
     chunks = build_chunks(words)
     out = os.path.join(out_dir, f"{vid}.mp4")
