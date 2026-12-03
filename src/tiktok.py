@@ -66,7 +66,7 @@ def auth_url():
 
 def check():
     at = fresh_access()
-    r = http("GET", f"{API}/user/info/?fields=open_id,display_name,username", headers={"Authorization": f"Bearer {at}"})
+    r = http("GET", f"{API}/user/info/?fields=open_id,display_name", headers={"Authorization": f"Bearer {at}"})
     print(json.dumps(r.get("data", r), ensure_ascii=False))
 
 def upload(path):
