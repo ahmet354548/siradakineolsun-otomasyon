@@ -1,0 +1,51 @@
+name: Ses testi (kendi sesin)
+
+on:
+  workflow_dispatch:
+    inputs:
+      metin:
+        description: "Okunacak metin"
+        default: "Merhaba! Bugün sana dünyanın en yüksek on dağını anlatacağım. Everest'i herkes bilir. Peki ya diğer dokuzu? Sıradaki ne olsun? Yorumlara yaz!"
+
+permissions:
+  contents: write
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: FFmpeg kur
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Pip önbelleği
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/pip
+          key: pip-clone-${{ hashFiles('requirements-clone.txt') }}
+      - name: Model önbelleği
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: hf-chatterbox-v1
+      - name: Paketleri kur
+        run: |
+          pip install -r requirements.txt
+          pip install -r requirements-clone.txt
+      - name: Sesi üret
+        env:
+          VOICE_KEY: ${{ secrets.VOICE_KEY }}
+        run: |
+          mkdir -p /tmp/pub
+          python src/tts.py "${{ inputs.metin }}" /tmp/pub/ses_testi --clone
+          ffmpeg -y -loglevel error -i /tmp/pub/ses_testi.wav -b:a 128k /tmp/pub/ses_testi.mp3
+      - name: Sonucu 'videolar' dalına koy
+        run: |
+          git config user.name "siradakineolsun-bot"
+          git config user.email "siradakineolsun-bot@users.noreply.github.com"
+          git fetch --depth=1 origin videolar && git checkout -B videolar FETCH_HEAD
+          mkdir -p tests && cp /tmp/pub/ses_testi.mp3 tests/
+          git add tests && git commit -m "Ses testi" && git push origin videolar

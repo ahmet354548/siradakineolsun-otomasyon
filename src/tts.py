@@ -60,10 +60,50 @@ async def _synth(text, voice, rate, mp3):
                 words.append((ch["offset"] / 1e7, ch["text"]))
     return words
 
+# ---------------------------------------------------------------- kendi sesin (klon)
+_CLONE = {}
+def _clone_model():
+    if "m" not in _CLONE:
+        import torch
+        torch.set_num_threads(os.cpu_count() or 4)
+        from chatterbox.mtl_tts import ChatterboxMultilingualTTS
+        try:
+            _CLONE["m"] = ChatterboxMultilingualTTS.from_pretrained(device="cpu", t3_model="v3")
+        except TypeError:
+            _CLONE["m"] = ChatterboxMultilingualTTS.from_pretrained(device="cpu")
+    return _CLONE["m"]
+
+def _ref_path():
+    """Şifreli ses örneğini çöz (VOICE_KEY gizli anahtarı ile)."""
+    root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    out = "/tmp/voice_ref.wav"
+    if not os.path.exists(out):
+        subprocess.run(["openssl", "enc", "-d", "-aes-256-cbc", "-pbkdf2", "-iter", "200000",
+                        "-in", os.path.join(root, "secrets", "voice_ref.wav.enc"), "-out", out,
+                        "-pass", "env:VOICE_KEY"], check=True)
+    return out
+
+def synthesize_clone(text, out_base, speed=1.0, sr=44100, exaggeration=0.55, cfg_weight=0.4):
+    import torchaudio as ta
+    m = _clone_model()
+    w = m.generate(text, language_id="tr", audio_prompt_path=_ref_path(),
+                   exaggeration=exaggeration, cfg_weight=cfg_weight)
+    raw = out_base + "_raw.wav"; wav = out_base + ".wav"
+    ta.save(raw, w, m.sr)
+    af = "silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse"
+    if abs(speed - 1.0) > 0.01: af += f",atempo={speed}"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", raw, "-af", af, "-ac", "1", "-ar", str(sr), wav], check=True)
+    dur = _probe_duration(wav)
+    display = text.split()
+    return wav, dur, list(zip(display, _estimate(display, dur)))
+
 def synthesize(text, out_base, voice="tr-TR-AhmetNeural", rate="+10%", dry=False, sr=44100):
     """text -> (wav_yolu, süre_sn, [(kelime, başlangıç_sn), ...])"""
     display = text.split()
     wav = out_base + ".wav"
+    if voice == "clone" and not dry:
+        spd = 1.0 + int(rate.strip("%+")) / 100.0 if rate else 1.0
+        return synthesize_clone(text, out_base, speed=spd, sr=sr)
     if dry:
         dur = max(1.2, len(text) / 14.0)
         with wave.open(wav, "wb") as w:
@@ -86,4 +126,8 @@ def synthesize(text, out_base, voice="tr-TR-AhmetNeural", rate="+10%", dry=False
 
 if __name__ == "__main__":
     import sys
-    print(json.dumps(synthesize(sys.argv[1], "/tmp/tts_test", dry="--dry" in sys.argv)[1:], ensure_ascii=False))
+    voice = "clone" if "--clone" in sys.argv else "tr-TR-AhmetNeural"
+    out = sys.argv[2] if len(sys.argv) > 2 and not sys.argv[2].startswith("--") else "/tmp/tts_test"
+    t0 = __import__("time").time()
+    r = synthesize(sys.argv[1], out, voice=voice, rate="+0%", dry="--dry" in sys.argv)
+    print("süre:", round(r[1], 2), "sn, üretim:", round(__import__("time").time() - t0, 1), "sn ->", r[0])
