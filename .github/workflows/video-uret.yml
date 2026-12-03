@@ -52,7 +52,18 @@ jobs:
         run: |
           pip install -r requirements.txt
           pip install -r requirements-clone.txt
+      - name: Çift paylaşım koruması
+        if: github.event_name == 'schedule'
+        run: |
+          if [ -f content/last_post.txt ]; then
+            last=$(cat content/last_post.txt); now=$(date +%s)
+            if [ $((now - last)) -lt 14400 ]; then
+              echo "::notice::Son paylaşımın üzerinden 4 saat geçmedi, bu çalışma atlanıyor."
+              echo "BOS=true" >> $GITHUB_ENV; echo "ATLA=true" >> $GITHUB_ENV
+            fi
+          fi
       - name: Videoyu üret
+        if: env.ATLA != 'true'
         env:
           VOICE_KEY: ${{ secrets.VOICE_KEY }}
         run: |
@@ -82,6 +93,7 @@ jobs:
         run: |
           git config user.name "siradakineolsun-bot"
           git config user.email "siradakineolsun-bot@users.noreply.github.com"
+          if [ "$PAYLAS" = "true" ]; then date +%s > content/last_post.txt; fi
           git add content/ secrets/ 2>/dev/null || true
           git diff --cached --quiet || (git commit -m "Video üretildi: ${VIDEO_FILE}" && git push)
       - name: Videoyu 'videolar' dalına koy
