@@ -1,0 +1,147 @@
+{
+  "id": "004-yuzolcumu-en-buyuk-10-ulke",
+  "template": "ranking",
+  "visual": "bar",
+  "header": "YÜZÖLÇÜMÜ EN BÜYÜK 10 ÜLKE",
+  "title": [
+    "YÜZÖLÇÜMÜ",
+    "EN BÜYÜK",
+    "10 ÜLKE"
+  ],
+  "unit": "km²",
+  "metric_label": "YÜZÖLÇÜMÜ",
+  "reference": {
+    "label": "Rusya",
+    "value": 17098242
+  },
+  "intro_say": "Dünyanın en büyük on ülkesi. Türkiye'yle kıyaslayınca daha da şaşıracaksın.",
+  "items": [
+    {
+      "rank": 10,
+      "name": "Cezayir",
+      "value": 2381740,
+      "place": "Afrika",
+      "color": [
+        90,
+        170,
+        120
+      ],
+      "say": "Onuncu, Cezayir. Afrika'nın en büyük ülkesi."
+    },
+    {
+      "rank": 9,
+      "name": "Kazakistan",
+      "value": 2724900,
+      "place": "Asya",
+      "color": [
+        90,
+        170,
+        200
+      ],
+      "say": "Dokuzuncu, Kazakistan. Denize kıyısı olmayan en büyük ülke."
+    },
+    {
+      "rank": 8,
+      "name": "Arjantin",
+      "value": 2780400,
+      "place": "Güney Amerika",
+      "color": [
+        130,
+        180,
+        230
+      ],
+      "say": "Sekizinci, Arjantin. İspanyolca konuşulan en büyük ülke."
+    },
+    {
+      "rank": 7,
+      "name": "Hindistan",
+      "value": 3287263,
+      "place": "Asya",
+      "color": [
+        230,
+        150,
+        70
+      ],
+      "say": "Yedinci, Hindistan. Aynı zamanda dünyanın en kalabalık ülkesi."
+    },
+    {
+      "rank": 6,
+      "name": "Avustralya",
+      "value": 7741220,
+      "place": "Okyanusya",
+      "color": [
+        220,
+        120,
+        80
+      ],
+      "say": "Altıncı, Avustralya. Bir kıtanın tamamını kaplıyor."
+    },
+    {
+      "rank": 5,
+      "name": "Brezilya",
+      "value": 8515770,
+      "place": "Güney Amerika",
+      "color": [
+        80,
+        180,
+        90
+      ],
+      "say": "Beşinci, Brezilya. Amazon ormanlarının büyük kısmı burada."
+    },
+    {
+      "rank": 4,
+      "name": "Çin",
+      "value": 9596960,
+      "place": "Asya",
+      "color": [
+        220,
+        70,
+        70
+      ],
+      "say": "Dördüncü, Çin. Bu kadar büyük olmasına rağmen tek bir saat dilimi kullanıyor."
+    },
+    {
+      "rank": 3,
+      "name": "ABD",
+      "value": 9833517,
+      "place": "Kuzey Amerika",
+      "color": [
+        90,
+        110,
+        200
+      ],
+      "say": "Üçüncü, Amerika Birleşik Devletleri. Alaska'yı Rusya'dan satın aldı."
+    },
+    {
+      "rank": 2,
+      "name": "Kanada",
+      "value": 9984670,
+      "place": "Kuzey Amerika",
+      "color": [
+        220,
+        80,
+        80
+      ],
+      "say": "İkinci, Kanada. Dünyanın en uzun kıyı şeridine sahip."
+    },
+    {
+      "rank": 1,
+      "name": "Rusya",
+      "value": 17098242,
+      "place": "Avrupa / Asya",
+      "color": [
+        90,
+        130,
+        210
+      ],
+      "say": "Ve birinci, Rusya. On bir saat dilimine yayılıyor."
+    }
+  ],
+  "outro": {
+    "top": "TÜRKİYE İLE KIYASLA:",
+    "big": "22 KAT",
+    "sub": "Rusya, Türkiye'nin yaklaşık 22 katı.",
+    "say": "Rusya, Türkiye'nin yaklaşık yirmi iki katı büyüklüğünde. Sıradaki ne olsun? Yoruma yaz!"
+  },
+  "post_caption": "Yüzölçümü en büyük 10 ülke 🌍 Rusya, Türkiye'nin kaç katı biliyor musun?\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #coğrafya #ülkeler #dünya #ilginçbilgiler #keşfet #top10"
+}

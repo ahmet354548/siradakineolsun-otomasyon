@@ -1,0 +1,97 @@
+{
+  "id": "003-dunyanin-en-yuksek-10-binasi",
+  "template": "ranking",
+  "visual": "tower",
+  "header": "DÜNYANIN EN YÜKSEK 10 BİNASI",
+  "title": [
+    "DÜNYANIN",
+    "EN YÜKSEK",
+    "10 BİNASI"
+  ],
+  "unit": "m",
+  "metric_label": "YÜKSEKLİK",
+  "reference": {
+    "label": "Burj Khalifa",
+    "value": 828
+  },
+  "intro_say": "Dünyanın en yüksek on binası. Listenin dokuzu Asya'da.",
+  "items": [
+    {
+      "rank": 10,
+      "name": "CITIC Tower",
+      "value": 528,
+      "place": "Pekin, Çin",
+      "say": "Onuncu, Pekin'deki CITIC Kulesi. Çin geleneksel kabından esinlenerek tasarlandı."
+    },
+    {
+      "rank": 9,
+      "name": "Tianjin CTF",
+      "value": 530,
+      "place": "Tianjin, Çin",
+      "say": "Dokuzuncu, Tianjin CTF Finans Merkezi. Sekizinciyle tam olarak aynı boyda."
+    },
+    {
+      "rank": 8,
+      "name": "Guangzhou CTF",
+      "value": 530,
+      "place": "Guangzhou, Çin",
+      "say": "Sekizinci, Guangzhou CTF Finans Merkezi. Dünyanın en hızlı asansörlerinden birine sahip."
+    },
+    {
+      "rank": 7,
+      "name": "One World Trade",
+      "value": 541,
+      "place": "New York, ABD",
+      "say": "Yedinci, New York'taki One World Trade Center. Batı yarımkürenin en yüksek binası."
+    },
+    {
+      "rank": 6,
+      "name": "Lotte World Tower",
+      "value": 555,
+      "place": "Seul, Güney Kore",
+      "say": "Altıncı, Seul'deki Lotte World Tower."
+    },
+    {
+      "rank": 5,
+      "name": "Ping An",
+      "value": 599,
+      "place": "Shenzhen, Çin",
+      "say": "Beşinci, Shenzhen'deki Ping An Finans Merkezi."
+    },
+    {
+      "rank": 4,
+      "name": "Saat Kulesi",
+      "value": 601,
+      "place": "Mekke, S. Arabistan",
+      "say": "Dördüncü, Mekke'deki Saat Kulesi. Dünyanın en büyük saat kadranları bunda."
+    },
+    {
+      "rank": 3,
+      "name": "Shanghai Tower",
+      "value": 632,
+      "place": "Şanghay, Çin",
+      "say": "Üçüncü, Şanghay Kulesi. Çin'in en yüksek binası."
+    },
+    {
+      "rank": 2,
+      "name": "Merdeka 118",
+      "value": 679,
+      "place": "Kuala Lumpur, Malezya",
+      "say": "İkinci, Kuala Lumpur'daki Merdeka 118. Listenin en yenisi."
+    },
+    {
+      "rank": 1,
+      "name": "Burj Khalifa",
+      "value": 828,
+      "place": "Dubai, BAE",
+      "say": "Ve birinci, Dubai'deki Burj Khalifa. Tepesi doksan beş kilometre uzaktan görülebiliyor."
+    }
+  ],
+  "outro": {
+    "top": "FARK ÇOK BÜYÜK:",
+    "big": "149 METRE",
+    "sub": "Burj Khalifa, ikinciden 149 m daha uzun.",
+    "say": "Burj Khalifa, ikinci sıradaki binadan yüz kırk dokuz metre daha uzun. Sıradaki ne olsun? Yoruma yaz!"
+  },
+  "post_caption": "Dünyanın en yüksek 10 binası 🏙️ Burj Khalifa ile 2. arasındaki fark seni şaşırtacak.\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #gökdelen #burjkhalifa #mimari #ilginçbilgiler #keşfet #top10"
+}

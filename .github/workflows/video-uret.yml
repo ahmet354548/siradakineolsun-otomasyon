@@ -11,9 +11,10 @@ on:
         description: "Instagram'a paylaş + TikTok'a taslak gönder"
         type: boolean
         default: false
-  # Günlük otomatik üretim: onaydan sonra açılacak (her gün 09:17 Türkiye saati)
+  # Günde 2 paylaşım (Türkiye saati 12:37 ve 20:23). ONAYDAN SONRA AÇILACAK.
   # schedule:
-  #   - cron: "17 6 * * *"
+  #   - cron: "37 9 * * *"
+  #   - cron: "23 17 * * *"
 
 permissions:
   contents: write

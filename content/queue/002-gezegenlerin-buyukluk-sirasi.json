@@ -1,0 +1,123 @@
+{
+  "id": "002-gezegenlerin-buyukluk-sirasi",
+  "template": "ranking",
+  "visual": "circle",
+  "header": "GEZEGENLERİN BÜYÜKLÜK SIRASI",
+  "title": [
+    "GEZEGENLER",
+    "EN KÜÇÜKTEN",
+    "EN BÜYÜĞE"
+  ],
+  "unit": "km",
+  "metric_label": "ÇAP",
+  "reference": {
+    "label": "Jüpiter",
+    "value": 139820
+  },
+  "intro_say": "Güneş sistemindeki sekiz gezegen, küçükten büyüğe. Sonuncusu inanılmaz.",
+  "items": [
+    {
+      "rank": 8,
+      "name": "Merkür",
+      "value": 4879,
+      "place": "Güneş'e en yakın",
+      "color": [
+        170,
+        160,
+        150
+      ],
+      "say": "Sekizinci, Merkür. Bir yılı sadece seksen sekiz gün sürüyor."
+    },
+    {
+      "rank": 7,
+      "name": "Mars",
+      "value": 6779,
+      "place": "Kızıl Gezegen",
+      "color": [
+        205,
+        95,
+        60
+      ],
+      "say": "Yedinci, Mars. Güneş sisteminin en yüksek dağı burada."
+    },
+    {
+      "rank": 6,
+      "name": "Venüs",
+      "value": 12104,
+      "place": "En sıcak gezegen",
+      "color": [
+        225,
+        190,
+        120
+      ],
+      "say": "Altıncı, Venüs. Güneş'e daha yakın olan Merkür'den bile sıcak."
+    },
+    {
+      "rank": 5,
+      "name": "Dünya",
+      "value": 12742,
+      "place": "Evimiz",
+      "color": [
+        70,
+        140,
+        220
+      ],
+      "say": "Beşinci, Dünya. Bildiğimiz kadarıyla yaşam olan tek gezegen."
+    },
+    {
+      "rank": 4,
+      "name": "Neptün",
+      "value": 49244,
+      "place": "En uzak gezegen",
+      "color": [
+        60,
+        100,
+        230
+      ],
+      "say": "Dördüncü, Neptün. Güneş sisteminin en şiddetli rüzgârları burada esiyor."
+    },
+    {
+      "rank": 3,
+      "name": "Uranüs",
+      "value": 50724,
+      "place": "Buz devi",
+      "color": [
+        130,
+        210,
+        220
+      ],
+      "say": "Üçüncü, Uranüs. Yan yatmış hâlde dönüyor."
+    },
+    {
+      "rank": 2,
+      "name": "Satürn",
+      "value": 116460,
+      "place": "Halkalı dev",
+      "color": [
+        220,
+        190,
+        130
+      ],
+      "say": "İkinci, Satürn. Yoğunluğu sudan bile düşük."
+    },
+    {
+      "rank": 1,
+      "name": "Jüpiter",
+      "value": 139820,
+      "place": "Gaz devi",
+      "color": [
+        215,
+        160,
+        110
+      ],
+      "say": "Ve birinci, Jüpiter. İçine bin üç yüzden fazla Dünya sığar."
+    }
+  ],
+  "outro": {
+    "top": "DÜNYA NEREDE?",
+    "big": "5. SIRADA",
+    "sub": "Jüpiter'in çapı Dünya'nın 11 katı.",
+    "say": "Jüpiter'in çapı, Dünya'nın yaklaşık on bir katı. Sıradaki ne olsun? Yoruma yaz!"
+  },
+  "post_caption": "Güneş sistemindeki 8 gezegen, küçükten büyüğe 🪐 Dünya kaçıncı sırada sence?\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #uzay #gezegenler #astronomi #ilginçbilgiler #keşfet #bilim"
+}

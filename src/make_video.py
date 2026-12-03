@@ -118,20 +118,27 @@ class Ranking:
         self.d = data
         self.items = data["items"]
         self.ref = data.get("reference") or {"label": "", "value": max(i["value"] for i in self.items)}
+        self.visual = data.get("visual", "mountain")
         self.bg = sky(3)
         span = self.GROUND - self.TOP
-        # arka sıradağlar (sabit)
         back = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-        for k, (px, hh) in enumerate([(160, 0.55), (930, 0.62), (520, 0.45)]):
-            lay = ridge_layer(px, self.GROUND - span * hh, self.GROUND, 100 + k, spread=0.5, snow=False,
-                              base=(40, 58, 92), dark=(22, 32, 56), alpha=255)
-            back.alpha_composite(lay)
+        if self.visual == "mountain":  # arka sıradağlar
+            for k, (px, hh) in enumerate([(160, 0.55), (930, 0.62), (520, 0.45)]):
+                lay = ridge_layer(px, self.GROUND - span * hh, self.GROUND, 100 + k, spread=0.5, snow=False,
+                                  base=(40, 58, 92), dark=(22, 32, 56), alpha=255)
+                back.alpha_composite(lay)
+        elif self.visual == "tower":  # silik şehir silueti
+            db = ImageDraw.Draw(back); r = random.Random(5); x = 0
+            while x < W:
+                bw = r.randint(50, 120); bh = r.randint(80, 420)
+                db.rectangle([x, self.GROUND - bh, x + bw, self.GROUND], fill=(28, 40, 66, 255)); x += bw + r.randint(4, 20)
         self.back = back
         self.layers = []
         for i, it in enumerate(self.items):
             py = self.GROUND - span * it["value"] / self.ref["value"]
-            cx = W // 2 + random.Random(i).randint(-30, 30)
-            self.layers.append((ridge_layer(cx, py, self.GROUND, 7 + i), py, cx))
+            cx = W // 2 + (random.Random(i).randint(-30, 30) if self.visual == "mountain" else 0)
+            lay = ridge_layer(cx, py, self.GROUND, 7 + i) if self.visual == "mountain" else None
+            self.layers.append((lay, py, cx))
         self.ground = Image.new("RGB", (W, H - self.GROUND), (9, 14, 28))
 
     def base(self):
@@ -175,20 +182,54 @@ class Ranking:
     def item(self, i, t, dur):
         it = self.items[i]; lay, py, cx = self.layers[i]
         img = self.base(); d = ImageDraw.Draw(img, "RGBA")
-        # referans çizgisi
-        x = 50
-        while x < W - 50:
-            d.line([(x, self.TOP), (min(x + 22, W - 50), self.TOP)], fill=(255, 255, 255, 110), width=3); x += 38
         off = int(650 * (1 - ease(t / 0.38)))
-        img.paste(lay, (0, off), lay)
+        if self.visual == "circle":
+            # referans daire (kesikli) ve büyüyen gezegen
+            ccx, ccy, R = W // 2, 790, 330
+            for a0 in range(0, 360, 12):
+                d.arc([ccx - R, ccy - R, ccx + R, ccy + R], a0, a0 + 6, fill=(255, 255, 255, 110), width=3)
+            r = max(6, R * it["value"] / self.ref["value"]) * (0.3 + 0.7 * ease(t / 0.38))
+            col = tuple(it.get("color", [120, 170, 230]))
+            for k in range(int(r), 0, -2):  # basit gölgeli küre
+                f = k / r; c = tuple(int(min(255, ch * (0.55 + 0.6 * (1 - f)))) for ch in col)
+                d.ellipse([ccx - k - r * 0.12 * (1 - f), ccy - k - r * 0.12 * (1 - f), ccx + k - r * 0.12 * (1 - f), ccy + k - r * 0.12 * (1 - f)], fill=c)
+            py, cx = ccy - r, ccx
+            lt_pos = (ccx + R * 0.72, ccy - R * 0.72 - 40)
+        elif self.visual in ("tower", "bar"):
+            x = 50
+            while x < W - 50:
+                d.line([(x, self.TOP), (min(x + 22, W - 50), self.TOP)], fill=(255, 255, 255, 110), width=3); x += 38
+            h = (self.GROUND - py) * ease(t / 0.45)
+            bw = 150 if self.visual == "tower" else 320
+            x0, x1 = cx - bw / 2, cx + bw / 2
+            if self.visual == "tower":
+                body_top = self.GROUND - h * 0.9
+                d.polygon([(cx - 10, body_top), (cx, self.GROUND - h), (cx + 10, body_top)], fill=(220, 230, 245))
+                d.rectangle([x0, body_top, x1, self.GROUND], fill=(70, 100, 150))
+                d.rectangle([x0, body_top, cx, self.GROUND], fill=(55, 80, 125))
+                yy = body_top + 14
+                while yy < self.GROUND - 10:
+                    for xx in range(int(x0) + 12, int(x1) - 10, 22):
+                        d.rectangle([xx, yy, xx + 10, yy + 8], fill=(255, 220, 140, 170))
+                    yy += 22
+            else:
+                d.rounded_rectangle([x0, self.GROUND - h, x1, self.GROUND + 20], 18, fill=tuple(it.get("color", [90, 140, 220])))
+            py = self.GROUND - h; off = 0
+            lt_pos = (W - 50, self.TOP + 10)
+        else:
+            x = 50
+            while x < W - 50:
+                d.line([(x, self.TOP), (min(x + 22, W - 50), self.TOP)], fill=(255, 255, 255, 110), width=3); x += 38
+            img.paste(lay, (0, off), lay)
+            lt_pos = (W - 50, self.TOP + 10)
         img.paste(self.ground, (0, self.GROUND))
         d = ImageDraw.Draw(img, "RGBA")
         self.header(d, i)
         lf = font(F_MED, 30); lt = f"{self.ref['label']} · {tr_num(self.ref['value'])} {self.d['unit']}"
-        d.text((W - 50 - d.textlength(lt, font=lf), self.TOP + 10), lt, font=lf, fill=(255, 255, 255, 150))
+        d.text((lt_pos[0] - d.textlength(lt, font=lf), lt_pos[1]), lt, font=lf, fill=(255, 255, 255, 150))
         # zirve işareti + etiket
         if t > 0.3:
-            a = clamp((t - 0.3) / 0.25); yy = py + off
+            a = clamp((t - 0.3) / 0.25); yy = py + (off if self.visual == "mountain" else 0)
             ring = 40 + 30 * ease(a)
             d.ellipse([cx - ring, yy - ring * 0.32, cx + ring, yy + ring * 0.32], outline=(255, 196, 61, int(220 * a)), width=5)
             top = yy - 105 * ease(a)
@@ -231,7 +272,14 @@ class Ranking:
             ph = span * it["value"] / self.ref["value"] * g
             x0 = 40 + k * gw; xc = x0 + gw / 2
             col = ACCENT if it["rank"] == 1 else (225, 235, 250)
-            d.polygon([(x0 + 4, self.GROUND), (xc, self.GROUND - ph), (x0 + gw - 4, self.GROUND)], fill=col)
+            if self.visual == "circle":
+                rr = min(gw / 2 - 3, 300) * (it["value"] / self.ref["value"]) * g
+                rr = max(rr, 3 * g)
+                d.ellipse([xc - rr, self.GROUND - 40 - 2 * rr, xc + rr, self.GROUND - 40], fill=col)
+            elif self.visual in ("tower", "bar"):
+                d.rectangle([x0 + 8, self.GROUND - ph, x0 + gw - 8, self.GROUND], fill=col)
+            else:
+                d.polygon([(x0 + 4, self.GROUND), (xc, self.GROUND - ph), (x0 + gw - 4, self.GROUND)], fill=col)
             if g > 0.9:
                 ft = font(F_BOLD, 34); s = str(it["rank"])
                 d.text((xc - d.textlength(s, font=ft) / 2, self.GROUND + 16), s, font=ft, fill=(255, 255, 255))
