@@ -163,7 +163,7 @@ class Ranking:
         img = self.base()
         img.paste(self.ground, (0, self.GROUND))
         d = ImageDraw.Draw(img, "RGBA")
-        p = ease(t / 0.5); sz = 150 * (0.6 + 0.4 * p)
+        p = ease(t / 0.3); sz = 150 * (0.6 + 0.4 * p)
         y = 420
         for k, line in enumerate(self.d["title"]):
             last = k == len(self.d["title"]) - 1
@@ -179,7 +179,7 @@ class Ranking:
         x = 50
         while x < W - 50:
             d.line([(x, self.TOP), (min(x + 22, W - 50), self.TOP)], fill=(255, 255, 255, 110), width=3); x += 38
-        off = int(650 * (1 - ease(t / 0.6)))
+        off = int(650 * (1 - ease(t / 0.38)))
         img.paste(lay, (0, off), lay)
         img.paste(self.ground, (0, self.GROUND))
         d = ImageDraw.Draw(img, "RGBA")
@@ -187,8 +187,8 @@ class Ranking:
         lf = font(F_MED, 30); lt = f"{self.ref['label']} · {tr_num(self.ref['value'])} {self.d['unit']}"
         d.text((W - 50 - d.textlength(lt, font=lf), self.TOP + 10), lt, font=lf, fill=(255, 255, 255, 150))
         # zirve işareti + etiket
-        if t > 0.55:
-            a = clamp((t - 0.55) / 0.35); yy = py + off
+        if t > 0.3:
+            a = clamp((t - 0.3) / 0.25); yy = py + off
             ring = 40 + 30 * ease(a)
             d.ellipse([cx - ring, yy - ring * 0.32, cx + ring, yy + ring * 0.32], outline=(255, 196, 61, int(220 * a)), width=5)
             top = yy - 105 * ease(a)
@@ -199,7 +199,7 @@ class Ranking:
             d.rounded_rectangle(bx, 26, fill=(255, 196, 61, int(255 * a)))
             d.text((cx - tw / 2, top - 87), it["name"], font=nf, fill=INK + (int(255 * a),))
         # bilgi kartı
-        cy = 1395; ca = ease(t / 0.4)
+        cy = 1395; ca = ease(t / 0.25)
         card = [50, cy + 40 * (1 - ca), W - 50, cy + 300 + 40 * (1 - ca)]
         d.rounded_rectangle(card, 28, fill=(14, 22, 42, int(225 * ca)), outline=(255, 255, 255, int(40 * ca)), width=2)
         y0 = card[1]
@@ -208,7 +208,7 @@ class Ranking:
         d.text((nx, y0 + 42), it["name"], font=font(F_BLACK, 72 if len(it["name"]) < 12 else 60), fill=(255, 255, 255))
         d.text((nx, y0 + 132), it["place"], font=font(F_MED, 40), fill=(200, 215, 240))
         d.text((90, y0 + 222), self.d.get("metric_label", ""), font=font(F_BOLD, 28), fill=(170, 185, 210))
-        val = it["value"] * ease((t - 0.2) / 1.0)
+        val = it["value"] * ease((t - 0.1) / 0.7)
         vs = f"{tr_num(val)} {self.d['unit']}"; vf = font(F_BLACK, 64)
         d.text((W - 90 - d.textlength(vs, font=vf), y0 + 190), vs, font=vf, fill=ACCENT)
         bx0, bx1, by = 90, W - 90, y0 + 268
@@ -259,12 +259,12 @@ def build(path, dry=False, keep_queue=False):
     segs += [("item", i, it["say"]) for i, it in enumerate(data["items"])]
     segs += [("outro", None, data["outro"]["say"])]
     voice, rate = CFG.get("voice", "tr-TR-AhmetNeural"), CFG.get("rate", "+10%")
-    pad, sr = 0.35, 44100
+    pad, sr = 0.18, 44100
     timeline, words, audio, t0 = [], [], [], 0.0
     for k, (kind, idx, say) in enumerate(segs):
         wav, dur, ws = synthesize(say, os.path.join(work, f"seg{k:02d}"), voice, rate, dry)
-        seg_dur = dur + pad + (1.6 if kind == "outro" else 0.0)
-        if kind == "item": seg_dur = max(seg_dur, 3.2)
+        seg_dur = dur + pad + (2.4 if kind == "outro" else 0.0)
+        if kind == "item": seg_dur = max(seg_dur, 2.4)
         timeline.append((kind, idx, t0, seg_dur))
         for j, (w, s) in enumerate(ws):
             e = ws[j + 1][1] if j + 1 < len(ws) else dur
@@ -301,6 +301,12 @@ def build(path, dry=False, keep_queue=False):
         cap_y = 1290
         if kind != "outro" or t < s0 + sd - 3.2:
             draw_caption(im, chunks, t, cap_y)
+        if lt < 0.22 and fi > 0:  # geçiş efekti
+            k = 1 - lt / 0.22
+            z = 1 + 0.07 * k * k
+            cw, ch = int(W / z), int(H / z)
+            im = im.convert("RGB").crop(((W - cw) // 2, (H - ch) // 2, (W + cw) // 2, (H + ch) // 2)).resize((W, H), Image.BILINEAR)
+            im = Image.blend(im, Image.new("RGB", (W, H), (255, 255, 255)), 0.28 * k * k)
         p.stdin.write(im.convert("RGB").tobytes())
         if fi % (FPS * 10) == 0: print(f"  kare {fi}/{nfr}", flush=True)
     p.stdin.close(); p.wait()

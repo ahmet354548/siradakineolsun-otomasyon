@@ -41,28 +41,35 @@ jobs:
       - name: Videoyu üret
         run: |
           if [ "$TEST" = "true" ]; then python src/make_video.py --keep-queue; else python src/make_video.py; fi
+          if ! ls output/*.mp4 >/dev/null 2>&1; then
+            echo "::warning::Kuyrukta konu kalmadı, bugün video yok. content/queue klasörüne yeni konu ekleyin."
+            echo "BOS=true" >> $GITHUB_ENV; exit 0
+          fi
           mkdir -p /tmp/pub && cp output/* /tmp/pub/
           echo "VIDEO_FILE=$(ls /tmp/pub/*.mp4 | xargs -n1 basename)" >> $GITHUB_ENV
           echo "CAPTION_FILE=/tmp/pub/$(ls /tmp/pub/*.txt | xargs -n1 basename)" >> $GITHUB_ENV
       - name: Videoyu kaydet
+        if: env.BOS != 'true'
         uses: actions/upload-artifact@v4
         with:
           name: video
           path: output/
           retention-days: 14
       - name: TikTok'a taslak gönder
-        if: env.PAYLAS == 'true' && hashFiles('secrets/tiktok.enc') != ''
+        if: env.BOS != 'true' && env.PAYLAS == 'true' && hashFiles('secrets/tiktok.enc') != ''
         env:
           TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
           TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
         run: python src/tiktok.py upload "/tmp/pub/${VIDEO_FILE}" || echo "::warning::TikTok gönderimi başarısız"
       - name: Kuyruğu ve token dosyasını güncelle
+        if: env.BOS != 'true'
         run: |
           git config user.name "siradakineolsun-bot"
           git config user.email "siradakineolsun-bot@users.noreply.github.com"
           git add content/ secrets/ 2>/dev/null || true
           git diff --cached --quiet || (git commit -m "Video üretildi: ${VIDEO_FILE}" && git push)
       - name: Videoyu 'videolar' dalına koy
+        if: env.BOS != 'true'
         run: |
           if git fetch --depth=1 origin videolar 2>/dev/null; then
             git checkout -B videolar FETCH_HEAD
@@ -75,7 +82,7 @@ jobs:
           git push origin videolar
           git checkout -q main 2>/dev/null || git checkout -q -f "$GITHUB_SHA"
       - name: Instagram'a paylaş
-        if: env.PAYLAS == 'true'
+        if: env.BOS != 'true' && env.PAYLAS == 'true'
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
         run: |
@@ -84,5 +91,5 @@ jobs:
             --video-url "https://raw.githubusercontent.com/${{ github.repository }}/videolar/videos/${VIDEO_FILE}" \
             --caption-file "$CAPTION_FILE"
       - name: Paylaşım metni (TikTok için kopyala)
-        if: env.PAYLAS == 'true'
+        if: env.BOS != 'true' && env.PAYLAS == 'true'
         run: cat "$CAPTION_FILE"
