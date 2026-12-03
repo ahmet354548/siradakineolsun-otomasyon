@@ -318,7 +318,12 @@ def build(path, dry=False, keep_queue=False):
             e = ws[j + 1][1] if j + 1 < len(ws) else dur
             words.append((w, t0 + s, t0 + e))
         with wave.open(wav) as wf:
-            pcm = np.frombuffer(wf.readframes(wf.getnframes()), dtype=np.int16)
+            pcm = np.frombuffer(wf.readframes(wf.getnframes()), dtype=np.int16).astype(np.float32)
+        fl = min(int(0.012 * sr), len(pcm) // 4)  # birleşme yerinde tık sesini önleyen kısa geçiş
+        if fl > 0:
+            ramp = np.linspace(0, 1, fl, dtype=np.float32)
+            pcm[:fl] *= ramp; pcm[-fl:] *= ramp[::-1]
+        pcm = pcm.astype(np.int16)
         audio.append(pcm); audio.append(np.zeros(int((seg_dur - dur) * sr), dtype=np.int16))
         t0 += seg_dur
     total = t0
@@ -331,8 +336,8 @@ def build(path, dry=False, keep_queue=False):
     if fx:
         clean = os.path.join(work, "voice_clean.wav")
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", voice_wav, "-af",
-                        "highpass=f=80,afftdn=nr=8:nf=-50,equalizer=f=250:t=q:w=1:g=-2,equalizer=f=3500:t=q:w=1.2:g=3,"
-                        "deesser=i=0.4,acompressor=threshold=-20dB:ratio=3:attack=8:release=120,loudnorm=I=-14:TP=-1.5",
+                        "highpass=f=70,lowpass=f=11000,equalizer=f=250:t=q:w=1:g=-1.5,"
+                        "acompressor=threshold=-22dB:ratio=2:attack=15:release=200,loudnorm=I=-16:TP=-2:LRA=11",
                         "-ar", str(sr), clean], check=True)
         voice_wav = clean
 
