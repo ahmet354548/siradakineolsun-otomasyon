@@ -307,12 +307,12 @@ def build(path, dry=False, keep_queue=False):
     segs += [("item", i, it["say"]) for i, it in enumerate(data["items"])]
     segs += [("outro", None, data["outro"]["say"])]
     voice, rate = CFG.get("voice", "tr-TR-AhmetNeural"), CFG.get("rate", "+10%")
-    pad, sr = 0.18, 44100
+    pad, sr = 0.08, 44100
     timeline, words, audio, t0 = [], [], [], 0.0
     for k, (kind, idx, say) in enumerate(segs):
         wav, dur, ws = synthesize(say, os.path.join(work, f"seg{k:02d}"), voice, rate, dry)
         seg_dur = dur + pad + (2.4 if kind == "outro" else 0.0)
-        if kind == "item": seg_dur = max(seg_dur, 2.4)
+        if kind == "item": seg_dur = max(seg_dur, 1.9)
         timeline.append((kind, idx, t0, seg_dur))
         for j, (w, s) in enumerate(ws):
             e = ws[j + 1][1] if j + 1 < len(ws) else dur
@@ -336,7 +336,7 @@ def build(path, dry=False, keep_queue=False):
     if fx:
         clean = os.path.join(work, "voice_clean.wav")
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", voice_wav, "-af",
-                        "highpass=f=70,lowpass=f=11000,equalizer=f=250:t=q:w=1:g=-1.5,"
+                        "highpass=f=70,adeclick=w=55:o=75,lowpass=f=9500,equalizer=f=250:t=q:w=1:g=-1.5,equalizer=f=7000:t=q:w=1:g=-2,"
                         "acompressor=threshold=-22dB:ratio=2:attack=15:release=200,loudnorm=I=-16:TP=-2:LRA=11",
                         "-ar", str(sr), clean], check=True)
         voice_wav = clean

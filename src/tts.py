@@ -83,14 +83,17 @@ def _ref_path():
                         "-pass", "env:VOICE_KEY"], check=True)
     return out
 
-def synthesize_clone(text, out_base, speed=1.0, sr=44100, exaggeration=0.55, cfg_weight=0.4):
+def synthesize_clone(text, out_base, speed=1.0, sr=44100, exaggeration=0.5, cfg_weight=0.4):
     import torchaudio as ta
     m = _clone_model()
     w = m.generate(text, language_id="tr", audio_prompt_path=_ref_path(),
                    exaggeration=exaggeration, cfg_weight=cfg_weight)
     raw = out_base + "_raw.wav"; wav = out_base + ".wav"
     ta.save(raw, w, m.sr)
-    af = "silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse"
+    af = ("adeclick=w=55:o=75,"
+          "silenceremove=start_periods=1:start_threshold=-45dB,"
+          "silenceremove=stop_periods=-1:stop_duration=0.25:stop_threshold=-42dB:stop_silence=0.18,"  # uzun iç boşlukları kısalt
+          "areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse")
     if abs(speed - 1.0) > 0.01: af += f",atempo={speed}"
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", raw, "-af", af, "-ac", "1", "-ar", str(sr), wav], check=True)
     dur = _probe_duration(wav)
