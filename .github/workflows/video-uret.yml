@@ -75,6 +75,7 @@ jobs:
         env:
           VOICE_KEY: ${{ secrets.VOICE_KEY }}
           PEXELS_KEY: ${{ secrets.PEXELS_KEY }}
+          PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
         run: |
           if [ -n "${{ inputs.dosya }}" ]; then python src/make_video.py --keep-queue --file "${{ inputs.dosya }}"
           elif [ "$TEST" = "true" ]; then python src/make_video.py --keep-queue; else python src/make_video.py; fi

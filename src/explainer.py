@@ -11,7 +11,7 @@ from PIL import Image, ImageDraw, ImageFilter
 
 from make_video import (W, H, FPS, CFG, ROOT, font, ease, clamp, text_c, F_BLACK, F_BOLD, F_MED,
                         ACCENT, INK, synthesize)
-from pexels import find_clip
+from pexels import find_media, CREDITS
 
 HANDLE = CFG.get("account", "@siradakineolsun")
 CAP_Y = 250          # altyazı merkezi (üst)
@@ -27,11 +27,20 @@ class ClipReader:
     def __init__(self, path, dur, seed):
         self.path, self.dur, self.seed = path, dur, seed
         self.proc = None; self.i = 0
-        if path:
+        if path and path.lower().endswith((".jpg", ".jpeg", ".png")):
+            r = random.Random(seed); zin = r.random() < 0.6
+            n = int((dur + 0.5) * FPS)
+            z = f"min(1+0.0009*on,1.25)" if zin else f"max(1.25-0.0009*on,1.0)"
+            vf = (f"scale={W*2}:{H*2}:force_original_aspect_ratio=increase,crop={W*2}:{H*2},"
+                  f"zoompan=z='{z}':x='iw/2-(iw/zoom/2)+{r.randint(-60,60)}*on/{n}':y='ih/2-(ih/zoom/2)':d={n}:s={W}x{H}:fps={FPS},"
+                  f"eq=saturation=1.05:contrast=1.03")
+            self.proc = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-loop", "1", "-i", path, "-t", f"{dur + 0.5:.2f}",
+                                          "-vf", vf, "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE, stderr=subprocess.DEVNULL)
+        elif path:
             vf = (f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},"
                   f"zoompan=z='min(1+0.0006*on,1.12)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={W}x{H}:fps={FPS},eq=saturation=1.08:contrast=1.04")
             self.proc = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-stream_loop", "-1", "-i", path, "-t", f"{dur + 0.5:.2f}",
-                                          "-vf", vf, "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
+                                          "-vf", vf, "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE, stderr=subprocess.DEVNULL)
         else:
             r = random.Random(seed)
             self.c1 = np.array([r.randint(10, 40), r.randint(20, 60), r.randint(60, 120)])
@@ -172,9 +181,9 @@ def build(data, path, dry=False, keep_queue=False):
     used = set(); clips = []
     for k, sc in enumerate(scenes):
         q = sc.get("search")
-        p = None if dry or not q else find_clip(q, min_dur=3, seed=k, used=used)
-        if q and not p and not dry:
-            p = find_clip(q.split()[0], min_dur=3, seed=k + 50, used=used)  # daha genel arama
+        p = None if dry or not q else find_media(q, seed=k, used=used)
+        if q and not p and not dry and len(q.split()) > 1:
+            p = find_media(" ".join(q.split()[:2]), seed=k + 50, used=used)  # daha genel arama
         clips.append(p)
 
     # 3) kareler
@@ -216,8 +225,11 @@ def build(data, path, dry=False, keep_queue=False):
         reader.close()
     pr.stdin.close(); pr.wait()
     if pr.returncode: raise RuntimeError("ffmpeg hata verdi")
+    cap = data.get("post_caption", "")
+    if CREDITS:
+        cap += "\n\nGörseller: Wikimedia Commons – " + "; ".join(dict.fromkeys(CREDITS))
     with open(os.path.join(out_dir, f"{vid}.txt"), "w", encoding="utf-8") as f:
-        f.write(data.get("post_caption", ""))
+        f.write(cap)
     if not keep_queue and os.sep + "queue" + os.sep in path:
         done = os.path.join(ROOT, "content", "done"); os.makedirs(done, exist_ok=True)
         shutil.move(path, os.path.join(done, os.path.basename(path)))
