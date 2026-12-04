@@ -1,0 +1,119 @@
+{
+  "id": "014-mikrodalga-firin-nasil-isitir",
+  "template": "explainer",
+  "hook_lines": [
+    "MİKRODALGA",
+    "*NASIL ISITIR?"
+  ],
+  "source": "Kaynak: ABD Gıda ve İlaç Dairesi (FDA), USDA, IEEE",
+  "scenes": [
+    {
+      "say": "Mikrodalga fırın yemeği nasıl bu kadar hızlı ısıtıyor?",
+      "search": "microwave oven kitchen",
+      "highlight": [
+        "hızlı"
+      ]
+    },
+    {
+      "say": "İçinde magnetron denen bir parça, mikrodalga üretir.",
+      "search": "electronic component close up",
+      "highlight": [
+        "magnetron"
+      ],
+      "chip": "MAGNETRON"
+    },
+    {
+      "say": "Ev fırınları yaklaşık iki bin dört yüz elli megahertzde çalışır.",
+      "show": "Ev fırınları yaklaşık 2450 megahertzde çalışır.",
+      "search": "microwave oven buttons",
+      "highlight": [
+        "megahertzde"
+      ],
+      "callout": {
+        "big": "2450 MHz",
+        "small": "EV TİPİ FIRINLAR"
+      }
+    },
+    {
+      "say": "Bu dalgalar yemekteki su moleküllerini titretir.",
+      "search": "water molecules vibration",
+      "highlight": [
+        "su",
+        "moleküllerini"
+      ]
+    },
+    {
+      "say": "Titreşen moleküller ısı üretir ve yemek ısınır.",
+      "search": "steaming food plate",
+      "highlight": [
+        "ısı"
+      ]
+    },
+    {
+      "say": "Yaygın bir yanılgı: mikrodalga yemeği içten dışa pişirmez.",
+      "search": "microwave food heating",
+      "highlight": [
+        "içten",
+        "dışa"
+      ],
+      "callout": {
+        "big": "YANLIŞ",
+        "small": "İÇTEN DIŞA PİŞİRMEZ",
+        "color": [
+          255,
+          90,
+          80
+        ]
+      }
+    },
+    {
+      "say": "Dalgalar yemeğin sadece iki buçuk, dört santimine kadar işler.",
+      "show": "Dalgalar yemeğin sadece 2,5-4 santimine kadar işler.",
+      "search": "soup bowl steam",
+      "highlight": [
+        "santimine"
+      ]
+    },
+    {
+      "say": "İçerisi, sıcaklığın yayılmasıyla ısınır.",
+      "search": "hot food close up",
+      "highlight": [
+        "yayılmasıyla"
+      ]
+    },
+    {
+      "say": "Bu yüzden yemeği karıştırmak soğuk noktaları yok eder.",
+      "search": "stirring soup spoon",
+      "highlight": [
+        "karıştırmak"
+      ],
+      "chip": "İPUCU: KARIŞTIR"
+    },
+    {
+      "say": "Fikrin doğuşu ise tesadüf: Bin dokuz yüz kırk altıda bir mühendisin cebindeki çikolata eridi.",
+      "show": "Fikrin doğuşu ise tesadüf: 1946'da bir mühendisin cebindeki çikolata eridi.",
+      "search": "melted chocolate bar",
+      "highlight": [
+        "çikolata",
+        "eridi."
+      ]
+    },
+    {
+      "say": "Percy Spencer, magnetronun yanında dururken bunu fark etmişti.",
+      "search": "vintage engineer laboratory",
+      "highlight": [
+        "Percy",
+        "Spencer,"
+      ]
+    },
+    {
+      "say": "Sıradaki ne olsun? Yoruma yaz!",
+      "search": "microwave oven door",
+      "highlight": [
+        "Sıradaki",
+        "Yoruma"
+      ]
+    }
+  ],
+  "post_caption": "Mikrodalga yemeği içten dışa pişirmez! 🔥 Peki nasıl ısıtıyor?\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #mikrodalga #teknoloji #bilim #ilginçbilgiler #keşfet #nasıl"
+}

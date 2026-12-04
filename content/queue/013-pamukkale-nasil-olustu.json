@@ -1,0 +1,108 @@
+{
+  "id": "013-pamukkale-nasil-olustu",
+  "template": "explainer",
+  "hook_lines": [
+    "PAMUKKALE",
+    "*NASIL OLUŞTU?"
+  ],
+  "source": "Kaynak: UNESCO, Kültür ve Turizm Bakanlığı",
+  "scenes": [
+    {
+      "say": "Pamukkale'nin bembeyaz terasları nasıl oluştu?",
+      "search": "Pamukkale travertine terraces",
+      "highlight": [
+        "Pamukkale'nin",
+        "bembeyaz"
+      ]
+    },
+    {
+      "say": "Uzaktan kar gibi görünür ama bu beyazlık aslında taş.",
+      "search": "white travertine pools",
+      "highlight": [
+        "taş."
+      ]
+    },
+    {
+      "say": "Her şey yerin altından çıkan sıcak su kaynaklarıyla başlıyor.",
+      "search": "hot spring water steam",
+      "highlight": [
+        "sıcak",
+        "su"
+      ]
+    },
+    {
+      "say": "Bu su, içinde çözünmüş bol miktarda kireç taşır.",
+      "search": "mineral water flowing rocks",
+      "highlight": [
+        "kireç"
+      ],
+      "chip": "KALSİYUM KARBONAT"
+    },
+    {
+      "say": "Su yüzeye çıkınca içindeki karbondioksit havaya karışır.",
+      "search": "water bubbles surface",
+      "highlight": [
+        "karbondioksit"
+      ]
+    },
+    {
+      "say": "Geride kalan kireç çöker ve beyaz bir taşa dönüşür: traverten.",
+      "search": "travertine texture close up",
+      "highlight": [
+        "traverten."
+      ],
+      "callout": {
+        "big": "TRAVERTEN",
+        "small": "SUDAN DOĞAN TAŞ"
+      }
+    },
+    {
+      "say": "Bu katmanlar zamanla üst üste birikip basamaklı havuzları oluşturdu.",
+      "search": "Pamukkale pools aerial",
+      "highlight": [
+        "basamaklı"
+      ]
+    },
+    {
+      "say": "Adı da buradan geliyor: pamuktan bir kale.",
+      "search": "cotton balls white",
+      "highlight": [
+        "pamuktan",
+        "kale."
+      ]
+    },
+    {
+      "say": "Tepesinde, antik çağda kaplıca kenti olan Hierapolis var.",
+      "search": "Hierapolis ancient ruins",
+      "highlight": [
+        "Hierapolis"
+      ]
+    },
+    {
+      "say": "Bin dokuz yüz seksen sekizde UNESCO Dünya Mirası Listesi'ne girdi.",
+      "show": "1988'de UNESCO Dünya Mirası Listesi'ne girdi.",
+      "search": "Pamukkale tourists",
+      "highlight": [
+        "UNESCO"
+      ],
+      "chip": "1988 · UNESCO DÜNYA MİRASI"
+    },
+    {
+      "say": "Terasları korumak için üzerinde ayakkabıyla yürümek yasak.",
+      "search": "barefoot walking water",
+      "highlight": [
+        "ayakkabıyla",
+        "yasak."
+      ]
+    },
+    {
+      "say": "Sıradaki ne olsun? Yoruma yaz!",
+      "search": "Pamukkale sunset",
+      "highlight": [
+        "Sıradaki",
+        "Yoruma"
+      ]
+    }
+  ],
+  "post_caption": "Pamukkale'nin beyazlığı kar değil, taş! 🤍 Peki bu terasları kim yaptı?\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #pamukkale #türkiye #denizli #ilginçbilgiler #keşfet #nasıl"
+}

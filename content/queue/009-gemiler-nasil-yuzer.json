@@ -1,0 +1,121 @@
+{
+  "id": "009-gemiler-nasil-yuzer",
+  "template": "explainer",
+  "hook_lines": [
+    "TONLARCA ÇELİK",
+    "*NASIL",
+    "*YÜZÜYOR?"
+  ],
+  "source": "Kaynak: Britannica (Arşimet ilkesi), NOAA",
+  "scenes": [
+    {
+      "say": "Binlerce ton çelikten yapılan gemiler nasıl batmıyor?",
+      "search": "huge container ship sea",
+      "highlight": [
+        "batmıyor?"
+      ]
+    },
+    {
+      "say": "Küçücük bir çiviyi suya atsan, hemen dibe batar.",
+      "search": "nail sinking water",
+      "highlight": [
+        "batar."
+      ]
+    },
+    {
+      "say": "Sır, Antik Yunan'dan Arşimet'in keşfettiği bir ilkede.",
+      "search": "ancient greek statue",
+      "highlight": [
+        "Arşimet'in"
+      ],
+      "chip": "ARŞİMET İLKESİ"
+    },
+    {
+      "say": "Suya giren her cisim, yerinden ettiği su kadar yukarı itilir.",
+      "search": "water displacement splash",
+      "highlight": [
+        "yukarı",
+        "itilir."
+      ]
+    },
+    {
+      "say": "Buna kaldırma kuvveti diyoruz.",
+      "search": "boat floating calm water",
+      "highlight": [
+        "kaldırma",
+        "kuvveti"
+      ],
+      "callout": {
+        "big": "KALDIRMA",
+        "small": "KUVVETİ",
+        "color": [
+          90,
+          200,
+          255
+        ]
+      }
+    },
+    {
+      "say": "Çivi küçük ve doludur, çok az su iter.",
+      "search": "steel nails close up",
+      "highlight": [
+        "az"
+      ]
+    },
+    {
+      "say": "Geminin gövdesi ise kocaman ve içi büyük ölçüde hava dolu.",
+      "search": "ship hull dry dock",
+      "highlight": [
+        "hava"
+      ]
+    },
+    {
+      "say": "Bu yüzden çok büyük miktarda suyu kenara iter.",
+      "search": "ship bow wave",
+      "highlight": [
+        "büyük"
+      ]
+    },
+    {
+      "say": "İttiği suyun ağırlığı kendi ağırlığına eşit olunca gemi yüzer.",
+      "search": "cargo ship ocean aerial",
+      "highlight": [
+        "eşit",
+        "yüzer."
+      ],
+      "callout": {
+        "big": "EŞİT",
+        "small": "AĞIRLIK = İTİLEN SU",
+        "color": [
+          110,
+          220,
+          130
+        ]
+      }
+    },
+    {
+      "say": "Yük bindikçe gemi biraz daha suya gömülür.",
+      "search": "container ship loading port",
+      "highlight": [
+        "gömülür."
+      ]
+    },
+    {
+      "say": "Gövdedeki Plimsoll çizgisi, en fazla ne kadar yüklenebileceğini gösterir.",
+      "search": "ship hull waterline",
+      "highlight": [
+        "Plimsoll"
+      ],
+      "chip": "PLİMSOLL ÇİZGİSİ"
+    },
+    {
+      "say": "Sıradaki ne olsun? Yoruma yaz!",
+      "search": "ship sailing sunset",
+      "highlight": [
+        "Sıradaki",
+        "Yoruma"
+      ]
+    }
+  ],
+  "post_caption": "Binlerce ton çelik nasıl oluyor da batmıyor? 🚢 Cevap 2 bin yıllık bir ilkede.\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #gemi #fizik #bilim #ilginçbilgiler #keşfet #nasıl"
+}

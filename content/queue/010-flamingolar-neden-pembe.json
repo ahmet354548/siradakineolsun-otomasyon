@@ -1,0 +1,114 @@
+{
+  "id": "010-flamingolar-neden-pembe",
+  "template": "explainer",
+  "hook_lines": [
+    "FLAMİNGOLAR",
+    "*NEDEN PEMBE?"
+  ],
+  "source": "Kaynak: Smithsonian Ulusal Hayvanat Bahçesi, Britannica",
+  "scenes": [
+    {
+      "say": "Flamingolar neden pembe?",
+      "search": "flamingos pink lake",
+      "highlight": [
+        "pembe?"
+      ]
+    },
+    {
+      "say": "İşin ilginci, flamingolar pembe doğmaz.",
+      "search": "flamingo chick",
+      "highlight": [
+        "doğmaz."
+      ]
+    },
+    {
+      "say": "Yavrular gri beyaz tüylerle dünyaya gelir.",
+      "search": "baby flamingo grey",
+      "highlight": [
+        "gri",
+        "beyaz"
+      ],
+      "callout": {
+        "big": "GRİ",
+        "small": "YAVRULARIN RENGİ",
+        "color": [
+          190,
+          190,
+          195
+        ]
+      }
+    },
+    {
+      "say": "Pembenin sırrı, yedikleri yemekte saklı.",
+      "search": "flamingo feeding water",
+      "highlight": [
+        "yemekte"
+      ]
+    },
+    {
+      "say": "Flamingolar alg ve tuzlu su karidesleriyle beslenir.",
+      "search": "brine shrimp",
+      "highlight": [
+        "alg",
+        "karidesleriyle"
+      ]
+    },
+    {
+      "say": "Bu besinlerde karotenoid denen renk maddeleri var.",
+      "search": "carrots orange",
+      "highlight": [
+        "karotenoid"
+      ],
+      "chip": "KAROTENOİD"
+    },
+    {
+      "say": "Havuca turuncu rengini veren maddenin akrabaları.",
+      "search": "carrots close up",
+      "highlight": [
+        "Havuca"
+      ]
+    },
+    {
+      "say": "Vücut bu maddeleri işler ve tüylere, deriye taşır.",
+      "search": "flamingo feathers close up",
+      "highlight": [
+        "tüylere,",
+        "deriye"
+      ]
+    },
+    {
+      "say": "Pembeye bürünmeleri birkaç yıl sürer.",
+      "search": "flamingo flock",
+      "highlight": [
+        "birkaç",
+        "yıl"
+      ]
+    },
+    {
+      "say": "Yani flamingonun rengi, ne yediğinin bir aynası.",
+      "search": "flamingos flying",
+      "highlight": [
+        "ne",
+        "yediğinin"
+      ],
+      "callout": {
+        "big": "NE YERSEN",
+        "small": "O RENKSİN",
+        "color": [
+          255,
+          120,
+          170
+        ]
+      }
+    },
+    {
+      "say": "Sıradaki ne olsun? Yoruma yaz!",
+      "search": "flamingo standing one leg",
+      "highlight": [
+        "Sıradaki",
+        "Yoruma"
+      ]
+    }
+  ],
+  "post_caption": "Flamingolar pembe doğmaz! 🦩 Peki bu rengi nereden alıyorlar?\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #flamingo #hayvanlar #doğa #ilginçbilgiler #keşfet #neden"
+}

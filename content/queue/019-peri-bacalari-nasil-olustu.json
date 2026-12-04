@@ -1,0 +1,106 @@
+{
+  "id": "019-peri-bacalari-nasil-olustu",
+  "template": "explainer",
+  "hook_lines": [
+    "PERİ BACALARI",
+    "*NASIL OLUŞTU?"
+  ],
+  "source": "Kaynak: UNESCO, Vikipedi",
+  "scenes": [
+    {
+      "say": "Kapadokya'nın peri bacaları nasıl oluştu?",
+      "search": "Cappadocia fairy chimneys",
+      "highlight": [
+        "peri",
+        "bacaları"
+      ]
+    },
+    {
+      "say": "Hikâye milyonlarca yıl önce, yanardağlarla başlıyor.",
+      "search": "volcano eruption ash",
+      "highlight": [
+        "yanardağlarla"
+      ]
+    },
+    {
+      "say": "Erciyes ve Hasan Dağı gibi yanardağlar bölgeye kül yağdırdı.",
+      "search": "Mount Erciyes",
+      "highlight": [
+        "Erciyes",
+        "Hasan"
+      ]
+    },
+    {
+      "say": "Kül katmanları sıkışıp tüf denen yumuşak bir kayaya dönüştü.",
+      "search": "soft rock texture",
+      "highlight": [
+        "tüf"
+      ],
+      "chip": "TÜF · YUMUŞAK KAYA"
+    },
+    {
+      "say": "Üstünü ise katılaşmış lavdan sert bir tabaka örttü.",
+      "search": "basalt rock",
+      "highlight": [
+        "sert"
+      ]
+    },
+    {
+      "say": "Yağmur ve rüzgâr yüzyıllar boyunca yumuşak tüfü aşındırdı.",
+      "search": "Cappadocia valley",
+      "highlight": [
+        "aşındırdı."
+      ]
+    },
+    {
+      "say": "Sert taş ise bir şapka gibi altındaki tüfü korudu.",
+      "search": "fairy chimney close up",
+      "highlight": [
+        "şapka"
+      ],
+      "callout": {
+        "big": "ŞAPKA",
+        "small": "SERT TAŞ KORUR"
+      }
+    },
+    {
+      "say": "Böylece tepesinde taş şapkalı, koni biçimli kuleler ortaya çıktı.",
+      "search": "Cappadocia rock formations",
+      "highlight": [
+        "koni"
+      ]
+    },
+    {
+      "say": "Yumuşak taşı oymak kolay olduğu için insanlar içine evler oydu.",
+      "search": "cave houses Cappadocia",
+      "highlight": [
+        "evler"
+      ]
+    },
+    {
+      "say": "Kayaya oyulmuş kiliseler ve Derinkuyu gibi yeraltı şehirleri de burada.",
+      "search": "underground city tunnel",
+      "highlight": [
+        "Derinkuyu"
+      ]
+    },
+    {
+      "say": "Bin dokuz yüz seksen beşte UNESCO Dünya Mirası Listesi'ne alındı.",
+      "show": "1985'te UNESCO Dünya Mirası Listesi'ne alındı.",
+      "search": "hot air balloons Cappadocia",
+      "highlight": [
+        "UNESCO"
+      ],
+      "chip": "1985 · UNESCO DÜNYA MİRASI"
+    },
+    {
+      "say": "Sıradaki ne olsun? Yoruma yaz!",
+      "search": "Cappadocia sunrise balloons",
+      "highlight": [
+        "Sıradaki",
+        "Yoruma"
+      ]
+    }
+  ],
+  "post_caption": "Peri bacalarının tepesindeki taş şapka ne işe yarıyor? 🎈 Cevap milyonlarca yıl önceki yanardağlarda.\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #kapadokya #türkiye #doğa #ilginçbilgiler #keşfet #nasıl"
+}

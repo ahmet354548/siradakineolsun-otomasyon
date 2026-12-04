@@ -1,0 +1,147 @@
+{
+  "id": "012-turkiyenin-en-kalabalik-10-ili",
+  "template": "ranking",
+  "visual": "bar",
+  "header": "TÜRKİYE'NİN EN KALABALIK 10 İLİ",
+  "title": [
+    "TÜRKİYE'NİN",
+    "EN KALABALIK",
+    "10 İLİ"
+  ],
+  "unit": "kişi",
+  "metric_label": "NÜFUS (TÜİK 2025)",
+  "reference": {
+    "label": "İstanbul",
+    "value": 15754053
+  },
+  "intro_say": "Türkiye'nin en kalabalık on ili. Senin şehrin listede mi?",
+  "items": [
+    {
+      "rank": 10,
+      "name": "Kocaeli",
+      "value": 2161171,
+      "place": "Marmara",
+      "color": [
+        120,
+        160,
+        220
+      ],
+      "say": "Onuncu, Kocaeli. Türk sanayisinin kalbi."
+    },
+    {
+      "rank": 9,
+      "name": "Gaziantep",
+      "value": 2222415,
+      "place": "Güneydoğu Anadolu",
+      "color": [
+        220,
+        140,
+        70
+      ],
+      "say": "Dokuzuncu, Gaziantep. UNESCO'nun gastronomi şehri."
+    },
+    {
+      "rank": 8,
+      "name": "Şanlıurfa",
+      "value": 2265800,
+      "place": "Güneydoğu Anadolu",
+      "color": [
+        210,
+        170,
+        90
+      ],
+      "say": "Sekizinci, Şanlıurfa. Göbeklitepe burada."
+    },
+    {
+      "rank": 7,
+      "name": "Adana",
+      "value": 2283609,
+      "place": "Akdeniz",
+      "color": [
+        230,
+        110,
+        80
+      ],
+      "say": "Yedinci, Adana. Seyhan Nehri'nin kıyısında."
+    },
+    {
+      "rank": 6,
+      "name": "Konya",
+      "value": 2343409,
+      "place": "İç Anadolu",
+      "color": [
+        200,
+        180,
+        110
+      ],
+      "say": "Altıncı, Konya. Yüzölçümü en büyük ilimiz."
+    },
+    {
+      "rank": 5,
+      "name": "Antalya",
+      "value": 2777677,
+      "place": "Akdeniz",
+      "color": [
+        80,
+        180,
+        210
+      ],
+      "say": "Beşinci, Antalya. Turizmin başkenti."
+    },
+    {
+      "rank": 4,
+      "name": "Bursa",
+      "value": 3263011,
+      "place": "Marmara",
+      "color": [
+        90,
+        170,
+        110
+      ],
+      "say": "Dördüncü, Bursa. Osmanlı'nın ilk başkenti."
+    },
+    {
+      "rank": 3,
+      "name": "İzmir",
+      "value": 4504185,
+      "place": "Ege",
+      "color": [
+        90,
+        140,
+        220
+      ],
+      "say": "Üçüncü, İzmir. Ege'nin en büyük şehri."
+    },
+    {
+      "rank": 2,
+      "name": "Ankara",
+      "value": 5910320,
+      "place": "İç Anadolu",
+      "color": [
+        220,
+        80,
+        80
+      ],
+      "say": "İkinci, başkent Ankara."
+    },
+    {
+      "rank": 1,
+      "name": "İstanbul",
+      "value": 15754053,
+      "place": "Marmara",
+      "color": [
+        230,
+        70,
+        70
+      ],
+      "say": "Ve birinci, İstanbul. İki kıtaya yayılan dev şehir."
+    }
+  ],
+  "outro": {
+    "top": "İSTANBUL TEK BAŞINA:",
+    "big": "%18",
+    "sub": "Türkiye nüfusunun %18'i İstanbul'da.",
+    "say": "Türkiye'de her yüz kişiden on sekizi İstanbul'da yaşıyor. Sıradaki ne olsun? Yoruma yaz!"
+  },
+  "post_caption": "Türkiye'nin en kalabalık 10 ili 🇹🇷 Senin şehrin kaçıncı sırada?\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #türkiye #nüfus #şehirler #ilginçbilgiler #keşfet #top10"
+}

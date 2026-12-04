@@ -1,0 +1,147 @@
+{
+  "id": "015-dunyanin-en-buyuk-10-golu",
+  "template": "ranking",
+  "visual": "bar",
+  "header": "DÜNYANIN EN BÜYÜK 10 GÖLÜ",
+  "title": [
+    "DÜNYANIN",
+    "EN BÜYÜK",
+    "10 GÖLÜ"
+  ],
+  "unit": "km²",
+  "metric_label": "YÜZÖLÇÜMÜ",
+  "reference": {
+    "label": "Hazar Denizi",
+    "value": 389000
+  },
+  "intro_say": "Dünyanın en büyük on gölü. Birincisi o kadar büyük ki adı deniz.",
+  "items": [
+    {
+      "rank": 10,
+      "name": "Büyük Esir Gölü",
+      "value": 27200,
+      "place": "Kanada",
+      "color": [
+        110,
+        170,
+        210
+      ],
+      "say": "Onuncu, Büyük Esir Gölü. Kuzey Amerika'nın en derin gölü."
+    },
+    {
+      "rank": 9,
+      "name": "Malavi Gölü",
+      "value": 29600,
+      "place": "Afrika",
+      "color": [
+        80,
+        190,
+        170
+      ],
+      "say": "Dokuzuncu, Malavi. Dünyada en çok balık türü burada."
+    },
+    {
+      "rank": 8,
+      "name": "Büyük Ayı Gölü",
+      "value": 31153,
+      "place": "Kanada",
+      "color": [
+        120,
+        150,
+        220
+      ],
+      "say": "Sekizinci, Büyük Ayı Gölü. Tamamı Kanada'da."
+    },
+    {
+      "rank": 7,
+      "name": "Baykal",
+      "value": 31722,
+      "place": "Rusya",
+      "color": [
+        70,
+        140,
+        210
+      ],
+      "say": "Yedinci, Baykal. Dünyanın en derin gölü."
+    },
+    {
+      "rank": 6,
+      "name": "Tanganika",
+      "value": 32900,
+      "place": "Afrika",
+      "color": [
+        90,
+        180,
+        140
+      ],
+      "say": "Altıncı, Tanganika. En uzun tatlı su gölü."
+    },
+    {
+      "rank": 5,
+      "name": "Michigan",
+      "value": 57800,
+      "place": "ABD",
+      "color": [
+        100,
+        160,
+        230
+      ],
+      "say": "Beşinci, Michigan. Tamamı tek bir ülkede."
+    },
+    {
+      "rank": 4,
+      "name": "Huron",
+      "value": 59570,
+      "place": "ABD / Kanada",
+      "color": [
+        90,
+        150,
+        200
+      ],
+      "say": "Dördüncü, Huron. En büyük göl adası burada."
+    },
+    {
+      "rank": 3,
+      "name": "Victoria",
+      "value": 59940,
+      "place": "Afrika",
+      "color": [
+        80,
+        170,
+        120
+      ],
+      "say": "Üçüncü, Victoria. Afrika'nın en büyük gölü."
+    },
+    {
+      "rank": 2,
+      "name": "Superior",
+      "value": 82100,
+      "place": "ABD / Kanada",
+      "color": [
+        70,
+        130,
+        200
+      ],
+      "say": "İkinci, Superior. En büyük tatlı su gölü."
+    },
+    {
+      "rank": 1,
+      "name": "Hazar Denizi",
+      "value": 389000,
+      "place": "Asya / Avrupa",
+      "color": [
+        60,
+        120,
+        190
+      ],
+      "say": "Ve birinci, Hazar. Adı deniz ama aslında bir göl."
+    }
+  ],
+  "outro": {
+    "top": "VAN GÖLÜ İLE KIYASLA:",
+    "big": "100 KAT",
+    "sub": "Hazar, Van Gölü'nün yaklaşık 100 katı.",
+    "say": "Hazar, Van Gölü'nün yaklaşık yüz katı. Sıradaki ne olsun? Yoruma yaz!"
+  },
+  "post_caption": "Dünyanın en büyük 10 gölü 🌊 Birincisinin adı deniz ama aslında göl!\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #göl #coğrafya #dünya #ilginçbilgiler #keşfet #top10"
+}

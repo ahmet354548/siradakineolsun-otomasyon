@@ -1,0 +1,117 @@
+{
+  "id": "011-kar-taneleri-neden-alti-koseli",
+  "template": "explainer",
+  "hook_lines": [
+    "KAR TANELERİ",
+    "*NEDEN",
+    "*ALTI KÖŞELİ?"
+  ],
+  "source": "Kaynak: Caltech (Kenneth Libbrecht), PBS",
+  "scenes": [
+    {
+      "say": "Kar tanelerinin neredeyse hepsi altı köşeli. Neden?",
+      "show": "Kar tanelerinin neredeyse hepsi 6 köşeli. Neden?",
+      "search": "snowflake macro",
+      "highlight": [
+        "altı",
+        "köşeli."
+      ]
+    },
+    {
+      "say": "Cevap, gözle göremeyeceğimiz kadar küçük bir yerde: su molekülünde.",
+      "search": "water drop macro",
+      "highlight": [
+        "su",
+        "molekülünde."
+      ]
+    },
+    {
+      "say": "Su donarken molekülleri birbirine belli bir düzende tutunur.",
+      "search": "ice crystals forming",
+      "highlight": [
+        "düzende"
+      ]
+    },
+    {
+      "say": "Bu düzen, altıgen bir kafes oluşturur.",
+      "search": "honeycomb hexagon pattern",
+      "highlight": [
+        "altıgen"
+      ],
+      "callout": {
+        "big": "ALTIGEN",
+        "small": "BUZUN İÇ YAPISI",
+        "color": [
+          90,
+          200,
+          255
+        ]
+      }
+    },
+    {
+      "say": "Kar tanesi bulutta minik bir altıgen buz kristali olarak doğar.",
+      "search": "winter clouds sky",
+      "highlight": [
+        "altıgen",
+        "kristali"
+      ]
+    },
+    {
+      "say": "Düştükçe su buharını üstüne toplar ve köşelerinden kollar uzatır.",
+      "search": "snowflake close up",
+      "highlight": [
+        "kollar"
+      ]
+    },
+    {
+      "say": "Şeklini sıcaklık ve nem belirler.",
+      "search": "snow falling forest",
+      "highlight": [
+        "sıcaklık",
+        "nem"
+      ],
+      "chip": "SICAKLIK + NEM"
+    },
+    {
+      "say": "Kimi zaman düz bir plaka, kimi zaman iğne, kimi zaman yıldız olur.",
+      "search": "snowflakes on dark background",
+      "highlight": [
+        "plaka,",
+        "iğne,",
+        "yıldız"
+      ]
+    },
+    {
+      "say": "Her tane bulutta bambaşka bir yol izler.",
+      "search": "heavy snowfall night",
+      "highlight": [
+        "bambaşka"
+      ]
+    },
+    {
+      "say": "Bu yüzden karmaşık iki kar tanesinin birebir aynı olması neredeyse imkânsız.",
+      "search": "snowflake on glove",
+      "highlight": [
+        "imkânsız."
+      ],
+      "callout": {
+        "big": "EŞSİZ",
+        "small": "HER TANE FARKLI",
+        "color": [
+          200,
+          230,
+          255
+        ]
+      }
+    },
+    {
+      "say": "Sıradaki ne olsun? Yoruma yaz!",
+      "search": "snowy landscape",
+      "highlight": [
+        "Sıradaki",
+        "Yoruma"
+      ]
+    }
+  ],
+  "post_caption": "Kar taneleri neden hep altı köşeli? ❄️ Sır, su molekülünde saklı.\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #kar #kış #bilim #ilginçbilgiler #keşfet #neden"
+}

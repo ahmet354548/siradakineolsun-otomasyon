@@ -1,0 +1,123 @@
+{
+  "id": "007-sogan-dograrken-neden-agliyoruz",
+  "template": "explainer",
+  "hook_lines": [
+    "SOĞAN DOĞRARKEN",
+    "*NEDEN",
+    "*AĞLARIZ?"
+  ],
+  "source": "Kaynak: ABD Kongre Kütüphanesi, Britannica",
+  "scenes": [
+    {
+      "say": "Soğan doğrarken neden gözlerimiz yaşarır?",
+      "search": "chopping onion kitchen",
+      "highlight": [
+        "yaşarır?"
+      ]
+    },
+    {
+      "say": "Cevap, bıçağın soğana değdiği o ilk anda başlıyor.",
+      "search": "knife cutting onion close up",
+      "highlight": [
+        "ilk",
+        "anda"
+      ]
+    },
+    {
+      "say": "Bıçak, soğanın hücrelerini teker teker parçalar.",
+      "search": "sliced onion macro",
+      "highlight": [
+        "hücrelerini"
+      ]
+    },
+    {
+      "say": "Normalde ayrı duran enzimler, kükürtlü maddelerle karışır.",
+      "search": "onion layers close up",
+      "highlight": [
+        "enzimler,",
+        "kükürtlü"
+      ],
+      "chip": "ENZİM + KÜKÜRT"
+    },
+    {
+      "say": "Bu karışım havaya uçan bir gaza dönüşür.",
+      "search": "steam rising kitchen",
+      "highlight": [
+        "gaza"
+      ]
+    },
+    {
+      "say": "Adı biraz uzun: sin propantiyal S oksit.",
+      "show": "Adı biraz uzun: syn-propanethial-S-oksit.",
+      "search": "chemistry laboratory flask",
+      "highlight": [
+        "sin",
+        "propantiyal"
+      ],
+      "callout": {
+        "big": "GAZ",
+        "small": "GÖZE ULAŞIR",
+        "color": [
+          255,
+          90,
+          80
+        ]
+      }
+    },
+    {
+      "say": "Gaz gözümüze ulaşınca yanma hissi yapar.",
+      "search": "woman crying onion",
+      "highlight": [
+        "yanma"
+      ]
+    },
+    {
+      "say": "Beyin hemen gözyaşı bezlerini çalıştırır ve gözü yıkar.",
+      "search": "eye tear close up",
+      "highlight": [
+        "gözyaşı",
+        "yıkar."
+      ]
+    },
+    {
+      "say": "Yani ağlamak, gözlerimizi koruma refleksi.",
+      "search": "eye close up",
+      "highlight": [
+        "koruma"
+      ]
+    },
+    {
+      "say": "Küçük bir ipucu: soğanı önce buzdolabında soğut.",
+      "search": "onion refrigerator",
+      "highlight": [
+        "buzdolabında"
+      ],
+      "chip": "İPUCU"
+    },
+    {
+      "say": "Soğuk, enzimleri yavaşlatır, gözlerin daha az yaşarır.",
+      "search": "chef chopping vegetables",
+      "highlight": [
+        "yavaşlatır,"
+      ],
+      "callout": {
+        "big": "SOĞUT",
+        "small": "ENZİMLER YAVAŞLAR",
+        "color": [
+          90,
+          200,
+          255
+        ]
+      }
+    },
+    {
+      "say": "Sıradaki ne olsun? Yoruma yaz!",
+      "search": "onions market",
+      "highlight": [
+        "Sıradaki",
+        "Yoruma"
+      ]
+    }
+  ],
+  "post_caption": "Soğan doğrarken neden ağlarız? 🧅 Gözyaşının sebebi aslında bir gaz!\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #soğan #mutfak #bilim #ilginçbilgiler #keşfet #neden"
+}

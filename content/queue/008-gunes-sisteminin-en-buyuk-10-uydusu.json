@@ -1,0 +1,147 @@
+{
+  "id": "008-gunes-sisteminin-en-buyuk-10-uydusu",
+  "template": "ranking",
+  "visual": "circle",
+  "header": "GÜNEŞ SİSTEMİNİN EN BÜYÜK 10 UYDUSU",
+  "title": [
+    "GÜNEŞ SİSTEMİNİN",
+    "EN BÜYÜK",
+    "10 UYDUSU"
+  ],
+  "unit": "km",
+  "metric_label": "ÇAP",
+  "reference": {
+    "label": "Ganimed",
+    "value": 5268
+  },
+  "intro_say": "Güneş sisteminin en büyük on uydusu. Bizim Ay kaçıncı dersin?",
+  "items": [
+    {
+      "rank": 10,
+      "name": "Oberon",
+      "value": 1523,
+      "place": "Uranüs",
+      "color": [
+        170,
+        160,
+        175
+      ],
+      "say": "Onuncu, Oberon. Uranüs'ün ikinci büyük uydusu."
+    },
+    {
+      "rank": 9,
+      "name": "Rhea",
+      "value": 1528,
+      "place": "Satürn",
+      "color": [
+        200,
+        195,
+        185
+      ],
+      "say": "Dokuzuncu, Rhea. Satürn'ün ikinci büyük uydusu."
+    },
+    {
+      "rank": 8,
+      "name": "Titania",
+      "value": 1578,
+      "place": "Uranüs",
+      "color": [
+        180,
+        200,
+        210
+      ],
+      "say": "Sekizinci, Titania. Uranüs'ün en büyük uydusu."
+    },
+    {
+      "rank": 7,
+      "name": "Triton",
+      "value": 2707,
+      "place": "Neptün",
+      "color": [
+        190,
+        215,
+        230
+      ],
+      "say": "Yedinci, Triton. Gezegeninin dönüşüne ters yönde dolanıyor."
+    },
+    {
+      "rank": 6,
+      "name": "Europa",
+      "value": 3122,
+      "place": "Jüpiter",
+      "color": [
+        220,
+        205,
+        170
+      ],
+      "say": "Altıncı, Europa. Buzunun altında okyanus olduğu düşünülüyor."
+    },
+    {
+      "rank": 5,
+      "name": "Ay",
+      "value": 3475,
+      "place": "Dünya",
+      "color": [
+        210,
+        210,
+        215
+      ],
+      "say": "Beşinci, bizim Ay."
+    },
+    {
+      "rank": 4,
+      "name": "İo",
+      "value": 3643,
+      "place": "Jüpiter",
+      "color": [
+        235,
+        200,
+        90
+      ],
+      "say": "Dördüncü, İo. Güneş sisteminin en volkanik yeri."
+    },
+    {
+      "rank": 3,
+      "name": "Kallisto",
+      "value": 4821,
+      "place": "Jüpiter",
+      "color": [
+        140,
+        125,
+        110
+      ],
+      "say": "Üçüncü, Kallisto. Yüzeyi kraterlerle kaplı."
+    },
+    {
+      "rank": 2,
+      "name": "Titan",
+      "value": 5149,
+      "place": "Satürn",
+      "color": [
+        225,
+        170,
+        80
+      ],
+      "say": "İkinci, Titan. Kalın bir atmosferi var."
+    },
+    {
+      "rank": 1,
+      "name": "Ganimed",
+      "value": 5268,
+      "place": "Jüpiter",
+      "color": [
+        190,
+        175,
+        160
+      ],
+      "say": "Ve birinci, Ganimed. Merkür gezegeninden bile büyük!"
+    }
+  ],
+  "outro": {
+    "top": "İLK 4'ÜN 3'Ü:",
+    "big": "JÜPİTER",
+    "sub": "En büyük 4 uydunun 3'ü Jüpiter'in.",
+    "say": "En büyük dört uydunun üçü Jüpiter'in. Sıradaki ne olsun? Yoruma yaz!"
+  },
+  "post_caption": "Güneş sisteminin en büyük 10 uydusu 🪐 Bizim Ay kaçıncı sırada sence?\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #uzay #astronomi #gezegenler #ilginçbilgiler #keşfet #top10"
+}

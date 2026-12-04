@@ -1,0 +1,115 @@
+{
+  "id": "016-ay-neden-hep-ayni-yuzunu-gosterir",
+  "template": "explainer",
+  "hook_lines": [
+    "AY NEDEN",
+    "*HEP AYNI",
+    "*YÜZÜNÜ GÖSTERİR?"
+  ],
+  "source": "Kaynak: NASA",
+  "scenes": [
+    {
+      "say": "Ay'a ne zaman baksan hep aynı yüzünü görürsün. Neden?",
+      "search": "full moon night sky",
+      "highlight": [
+        "aynı",
+        "yüzünü"
+      ]
+    },
+    {
+      "say": "Çünkü Ay kendi etrafında bir tur atarken, Dünya'nın etrafında da bir tur atar.",
+      "search": "moon orbit earth space",
+      "highlight": [
+        "bir",
+        "tur"
+      ]
+    },
+    {
+      "say": "İkisi de yaklaşık yirmi yedi gün sürer.",
+      "show": "İkisi de yaklaşık 27 gün sürer.",
+      "search": "moon phases",
+      "highlight": [
+        "yirmi",
+        "yedi"
+      ],
+      "callout": {
+        "big": "27 GÜN",
+        "small": "DÖNÜŞ = YÖRÜNGE"
+      }
+    },
+    {
+      "say": "Bu yüzden bize dönük yüzü hiç değişmez.",
+      "search": "moon surface close up",
+      "highlight": [
+        "değişmez."
+      ]
+    },
+    {
+      "say": "Buna gelgit kilidi denir.",
+      "search": "earth from space",
+      "highlight": [
+        "gelgit",
+        "kilidi"
+      ],
+      "chip": "GELGİT KİLİDİ"
+    },
+    {
+      "say": "Uzak geçmişte Ay kendi etrafında daha hızlı dönüyordu.",
+      "search": "moon rotating space",
+      "highlight": [
+        "daha",
+        "hızlı"
+      ]
+    },
+    {
+      "say": "Dünya'nın çekimi Ay'ı hafifçe uzatıp bir şişkinlik oluşturdu.",
+      "search": "moon and earth",
+      "highlight": [
+        "şişkinlik"
+      ]
+    },
+    {
+      "say": "Bu çekim Ay'ın dönüşünü yavaşlattı ve sonunda kilitledi.",
+      "search": "moonrise over horizon",
+      "highlight": [
+        "yavaşlattı",
+        "kilitledi."
+      ],
+      "callout": {
+        "big": "KİLİTLENDİ",
+        "small": "DÖNÜŞ YAVAŞLADI",
+        "color": [
+          90,
+          200,
+          255
+        ]
+      }
+    },
+    {
+      "say": "Ay'ın öbür yüzü ilk kez bin dokuz yüz elli dokuzda Luna üç ile fotoğraflandı.",
+      "show": "Ay'ın öbür yüzü ilk kez 1959'da Luna 3 ile fotoğraflandı.",
+      "search": "space probe satellite",
+      "highlight": [
+        "Luna"
+      ],
+      "chip": "1959 · LUNA 3"
+    },
+    {
+      "say": "Ve o yüz karanlık değil, o da güneş ışığı alıyor.",
+      "search": "half moon sunlight",
+      "highlight": [
+        "karanlık",
+        "değil,"
+      ]
+    },
+    {
+      "say": "Sıradaki ne olsun? Yoruma yaz!",
+      "search": "moon clouds night",
+      "highlight": [
+        "Sıradaki",
+        "Yoruma"
+      ]
+    }
+  ],
+  "post_caption": "Ay'ın hep aynı yüzünü görüyoruz 🌕 Peki öbür yüzü neden hiç dönmüyor?\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #ay #uzay #astronomi #ilginçbilgiler #keşfet #neden"
+}

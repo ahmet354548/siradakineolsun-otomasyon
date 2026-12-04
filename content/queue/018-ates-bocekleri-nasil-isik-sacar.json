@@ -1,0 +1,114 @@
+{
+  "id": "018-ates-bocekleri-nasil-isik-sacar",
+  "template": "explainer",
+  "hook_lines": [
+    "ATEŞ BÖCEKLERİ",
+    "*NASIL",
+    "*IŞIK SAÇAR?"
+  ],
+  "source": "Kaynak: Britannica, National Geographic",
+  "scenes": [
+    {
+      "say": "Ateş böcekleri pilsiz, kablosuz nasıl ışık saçıyor?",
+      "search": "fireflies night forest",
+      "highlight": [
+        "ışık"
+      ]
+    },
+    {
+      "say": "Işık, karınlarının ucundaki özel bir bölümde üretilir.",
+      "search": "firefly glowing close up",
+      "highlight": [
+        "karınlarının"
+      ]
+    },
+    {
+      "say": "Orada lusiferin denen bir madde bulunur.",
+      "search": "firefly macro",
+      "highlight": [
+        "lusiferin"
+      ],
+      "chip": "LUSİFERİN"
+    },
+    {
+      "say": "Lusiferaz enzimi, bu maddeyi oksijenle tepkimeye sokar.",
+      "search": "glowing liquid laboratory",
+      "highlight": [
+        "Lusiferaz",
+        "oksijenle"
+      ]
+    },
+    {
+      "say": "Tepkimenin sonucu: ışık. Buna biyolüminesans denir.",
+      "search": "bioluminescence glow",
+      "highlight": [
+        "biyolüminesans"
+      ],
+      "callout": {
+        "big": "CANLI IŞIK",
+        "small": "BİYOLÜMİNESANS",
+        "color": [
+          190,
+          255,
+          120
+        ]
+      }
+    },
+    {
+      "say": "En şaşırtıcı yanı: bu ışık neredeyse hiç ısı üretmez.",
+      "search": "fireflies meadow dusk",
+      "highlight": [
+        "ısı"
+      ]
+    },
+    {
+      "say": "Bu yüzden ona soğuk ışık denir.",
+      "search": "light bulb glowing",
+      "highlight": [
+        "soğuk",
+        "ışık"
+      ],
+      "callout": {
+        "big": "SOĞUK IŞIK",
+        "small": "NEREDEYSE HİÇ ISI YOK",
+        "color": [
+          90,
+          200,
+          255
+        ]
+      }
+    },
+    {
+      "say": "Peki neden yanıp sönüyorlar? Eş bulmak için.",
+      "search": "fireflies jar",
+      "highlight": [
+        "Eş",
+        "bulmak"
+      ]
+    },
+    {
+      "say": "Her türün kendine has bir yanıp sönme ritmi var.",
+      "search": "fireflies long exposure",
+      "highlight": [
+        "ritmi"
+      ]
+    },
+    {
+      "say": "Erkekler ve dişiler karanlıkta birbirini bu ritimle bulur.",
+      "search": "night forest glowing lights",
+      "highlight": [
+        "bu",
+        "ritimle"
+      ]
+    },
+    {
+      "say": "Sıradaki ne olsun? Yoruma yaz!",
+      "search": "fireflies summer night",
+      "highlight": [
+        "Sıradaki",
+        "Yoruma"
+      ]
+    }
+  ],
+  "post_caption": "Ateş böcekleri pilsiz nasıl ışık saçıyor? ✨ Üstelik bu ışık neredeyse hiç ısınmıyor!\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #ateşböceği #hayvanlar #bilim #ilginçbilgiler #keşfet #nasıl"
+}

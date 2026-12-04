@@ -1,0 +1,113 @@
+{
+  "id": "017-kutup-ayilari-aslinda-beyaz-degil",
+  "template": "explainer",
+  "hook_lines": [
+    "KUTUP AYILARI",
+    "*GERÇEKTEN",
+    "*BEYAZ MI?"
+  ],
+  "source": "Kaynak: Polar Bears International",
+  "scenes": [
+    {
+      "say": "Kutup ayıları beyaz mı? Aslında hayır.",
+      "search": "polar bear snow",
+      "highlight": [
+        "hayır."
+      ]
+    },
+    {
+      "say": "Tüylerinin her biri renksiz ve şeffaf.",
+      "search": "polar bear fur close up",
+      "highlight": [
+        "şeffaf."
+      ],
+      "callout": {
+        "big": "ŞEFFAF",
+        "small": "TÜYLER RENKSİZ",
+        "color": [
+          220,
+          240,
+          255
+        ]
+      }
+    },
+    {
+      "say": "Üstelik tüylerin içi büyük ölçüde boş ve hava dolu.",
+      "search": "polar bear walking ice",
+      "highlight": [
+        "hava",
+        "dolu."
+      ]
+    },
+    {
+      "say": "Peki neden beyaz görünüyorlar?",
+      "search": "polar bear arctic",
+      "highlight": [
+        "beyaz"
+      ]
+    },
+    {
+      "say": "Şeffaf tüyler ışığı her yöne saçar, tıpkı kar gibi.",
+      "search": "snow sparkling sunlight",
+      "highlight": [
+        "saçar,",
+        "kar"
+      ]
+    },
+    {
+      "say": "Bu yüzden gözümüze bembeyaz görünürler.",
+      "search": "polar bear portrait",
+      "highlight": [
+        "bembeyaz"
+      ]
+    },
+    {
+      "say": "Asıl sürpriz kürkün altında: derileri simsiyah.",
+      "search": "polar bear nose",
+      "highlight": [
+        "simsiyah."
+      ],
+      "callout": {
+        "big": "SİYAH",
+        "small": "DERİ RENGİ",
+        "color": [
+          150,
+          150,
+          160
+        ]
+      }
+    },
+    {
+      "say": "Bilim insanları siyah derinin güneş ısısını emmeye yardım edebileceğini düşünüyor.",
+      "search": "arctic sun ice",
+      "highlight": [
+        "güneş",
+        "ısısını"
+      ]
+    },
+    {
+      "say": "Bir başka fikir de zararlı morötesi ışınlara karşı koruma.",
+      "search": "polar bear sunlight",
+      "highlight": [
+        "morötesi"
+      ]
+    },
+    {
+      "say": "Ama kesin cevap hâlâ bilinmiyor.",
+      "search": "polar bear cub mother",
+      "highlight": [
+        "bilinmiyor."
+      ],
+      "chip": "HÂLÂ ARAŞTIRILIYOR"
+    },
+    {
+      "say": "Sıradaki ne olsun? Yoruma yaz!",
+      "search": "polar bear swimming",
+      "highlight": [
+        "Sıradaki",
+        "Yoruma"
+      ]
+    }
+  ],
+  "post_caption": "Kutup ayıları aslında beyaz değil! 🐻‍❄️ Tüyleri şeffaf, derileri simsiyah.\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #kutupayısı #hayvanlar #doğa #ilginçbilgiler #keşfet #neden"
+}

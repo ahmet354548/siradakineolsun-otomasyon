@@ -1,0 +1,116 @@
+{
+  "id": "006-gokyuzu-neden-mavi",
+  "template": "explainer",
+  "hook_lines": [
+    "GÖKYÜZÜ",
+    "*NEDEN MAVİ?"
+  ],
+  "source": "Kaynak: NASA Space Place, Royal Museums Greenwich",
+  "scenes": [
+    {
+      "say": "Gökyüzü neden mavi? Uzayda ışık yokmuş gibi simsiyahken?",
+      "search": "blue sky clouds",
+      "highlight": [
+        "mavi?"
+      ]
+    },
+    {
+      "say": "Güneş ışığı beyaz görünür ama içinde gökkuşağının tüm renkleri var.",
+      "search": "prism rainbow light",
+      "highlight": [
+        "tüm",
+        "renkleri"
+      ]
+    },
+    {
+      "say": "Bu ışık atmosfere girince hava moleküllerine çarpar.",
+      "search": "sun rays through atmosphere",
+      "highlight": [
+        "moleküllerine"
+      ]
+    },
+    {
+      "say": "Kısa dalgalarla ilerleyen mavi ışık, kırmızıdan çok daha fazla saçılır.",
+      "search": "sunlight sky haze",
+      "highlight": [
+        "mavi",
+        "saçılır."
+      ],
+      "chip": "IŞIK SAÇILMASI"
+    },
+    {
+      "say": "Saçılan mavi ışık her yönden gözümüze gelir. Gökyüzü de mavi görünür.",
+      "search": "looking up blue sky",
+      "highlight": [
+        "her",
+        "yönden"
+      ]
+    },
+    {
+      "say": "Peki mor daha da çok saçılıyorsa, gökyüzü neden mor değil?",
+      "search": "purple flowers field",
+      "highlight": [
+        "mor"
+      ],
+      "callout": {
+        "big": "MOR?",
+        "small": "DAHA ÇOK SAÇILIR AMA...",
+        "color": [
+          190,
+          120,
+          255
+        ]
+      }
+    },
+    {
+      "say": "Çünkü güneş ışığında mor daha az, gözümüz de maviye daha duyarlı.",
+      "search": "human eye close up",
+      "highlight": [
+        "maviye",
+        "duyarlı."
+      ]
+    },
+    {
+      "say": "Akşamüstü ışık havada çok daha uzun bir yol kat eder.",
+      "search": "sunset over sea",
+      "highlight": [
+        "uzun"
+      ]
+    },
+    {
+      "say": "Mavi yolda saçılıp kaybolur, geriye kırmızı ve turuncu kalır.",
+      "search": "orange sunset sky",
+      "highlight": [
+        "kırmızı",
+        "turuncu"
+      ],
+      "callout": {
+        "big": "GÜN BATIMI",
+        "small": "MAVİ YOLDA KAYBOLUR",
+        "color": [
+          255,
+          150,
+          60
+        ]
+      }
+    },
+    {
+      "say": "Mars'ta ise tersi olur: ince toz yüzünden gün batımı mavimsi görünür.",
+      "search": "mars surface",
+      "highlight": [
+        "Mars'ta",
+        "mavimsi"
+      ],
+      "chip": "MARS · MAVİ GÜN BATIMI"
+    },
+    {
+      "say": "Sıradaki ne olsun? Yoruma yaz!",
+      "search": "clouds timelapse blue sky",
+      "highlight": [
+        "Sıradaki",
+        "Yoruma"
+      ]
+    }
+  ],
+  "post_caption": "Gökyüzü neden mavi? 🌤️ Peki mor daha çok saçılıyorsa neden mor değil?\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #gökyüzü #bilim #fizik #ilginçbilgiler #keşfet #neden"
+}
