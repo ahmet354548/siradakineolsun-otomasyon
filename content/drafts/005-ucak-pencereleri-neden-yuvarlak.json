@@ -1,0 +1,130 @@
+{
+  "id": "005-ucak-pencereleri-neden-yuvarlak",
+  "template": "explainer",
+  "hook_lines": [
+    "UÇAK",
+    "PENCERELERİ",
+    "*NEDEN YUVARLAK?"
+  ],
+  "source": "Kaynak: Comet kaza soruşturması raporu (1955)",
+  "scenes": [
+    {
+      "say": "Uçak pencereleri neden kare değil de yuvarlak?",
+      "search": "airplane window clouds",
+      "highlight": [
+        "yuvarlak"
+      ]
+    },
+    {
+      "say": "Cevabı, havacılık tarihinin en pahalı derslerinden birinde saklı.",
+      "search": "vintage airplane",
+      "highlight": [
+        "pahalı"
+      ]
+    },
+    {
+      "say": "Bin dokuz yüz elli ikide, dünyanın ilk jet yolcu uçağı Comet hizmete girdi.",
+      "search": "jet airplane runway",
+      "highlight": [
+        "ilk",
+        "Comet"
+      ],
+      "chip": "1952 · İLK JET YOLCU UÇAĞI",
+      "show": "1952'de, dünyanın ilk jet yolcu uçağı Comet hizmete girdi."
+    },
+    {
+      "say": "Pencereleri, tıpkı evlerdeki gibi köşeliydi.",
+      "search": "square window",
+      "highlight": [
+        "köşeliydi."
+      ]
+    },
+    {
+      "say": "Ama sadece iki yıl içinde, iki Comet havada parçalandı.",
+      "search": "dark storm clouds sky",
+      "highlight": [
+        "parçalandı."
+      ],
+      "callout": {
+        "big": "2 KAZA",
+        "small": "1954 · AYNI SEBEP"
+      }
+    },
+    {
+      "say": "Uzmanlar sebebi buldu: metal yorgunluğu.",
+      "search": "metal crack close up",
+      "highlight": [
+        "metal",
+        "yorgunluğu."
+      ],
+      "chip": "METAL YORGUNLUĞU"
+    },
+    {
+      "say": "Uçak her yükselişte içerideki basınçla şişer, her inişte geri söner.",
+      "search": "airplane cabin passengers",
+      "highlight": [
+        "şişer,",
+        "söner."
+      ]
+    },
+    {
+      "say": "Bu gerilim keskin köşelerde toplanır ve zamanla çatlak açar.",
+      "search": "broken glass crack",
+      "highlight": [
+        "köşelerde",
+        "çatlak"
+      ],
+      "callout": {
+        "big": "KÖŞE",
+        "small": "EN ZAYIF NOKTA",
+        "color": [
+          255,
+          90,
+          80
+        ]
+      }
+    },
+    {
+      "say": "Yuvarlak pencerede ise gerilim etrafa eşit dağılır.",
+      "search": "airplane window seat",
+      "highlight": [
+        "eşit",
+        "dağılır."
+      ],
+      "callout": {
+        "big": "EŞİT",
+        "small": "GERİLİM HER YÖNE DAĞILIR",
+        "color": [
+          90,
+          200,
+          255
+        ]
+      }
+    },
+    {
+      "say": "O günden beri yolcu uçaklarının pencereleri hep oval.",
+      "search": "airplane window view sunset",
+      "highlight": [
+        "oval."
+      ]
+    },
+    {
+      "say": "Pencerenin altındaki o minik delik de, camlar arasındaki basıncı dengeliyor.",
+      "search": "airplane window close up",
+      "highlight": [
+        "minik",
+        "delik"
+      ],
+      "chip": "NEFES DELİĞİ"
+    },
+    {
+      "say": "Sıradaki ne olsun? Yoruma yaz!",
+      "search": "airplane flying clouds",
+      "highlight": [
+        "Sıradaki",
+        "Yoruma"
+      ]
+    }
+  ],
+  "post_caption": "Uçak pencereleri neden kare değil? ✈️ Cevabı havacılık tarihinin en pahalı derslerinden birinde saklı.\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #uçak #havacılık #neden #ilginçbilgiler #keşfet #bilim"
+}

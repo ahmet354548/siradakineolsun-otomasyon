@@ -11,6 +11,10 @@ on:
         description: "Instagram'a paylaş + TikTok'a taslak gönder"
         type: boolean
         default: false
+      dosya:
+        description: "Belirli bir konu dosyası (test için, ör. content/drafts/x.json)"
+        required: false
+        default: ""
   # Zamanlama artık Claude zamanlanmış görevi ile (her gün 12:13 ve 20:13 TR) yapılıyor;
   # GitHub zamanlayıcısı saatlerce gecikebildiği için kapatıldı.
 
@@ -70,8 +74,10 @@ jobs:
         if: env.ATLA != 'true'
         env:
           VOICE_KEY: ${{ secrets.VOICE_KEY }}
+          PEXELS_KEY: ${{ secrets.PEXELS_KEY }}
         run: |
-          if [ "$TEST" = "true" ]; then python src/make_video.py --keep-queue; else python src/make_video.py; fi
+          if [ -n "${{ inputs.dosya }}" ]; then python src/make_video.py --keep-queue --file "${{ inputs.dosya }}"
+          elif [ "$TEST" = "true" ]; then python src/make_video.py --keep-queue; else python src/make_video.py; fi
           if ! ls output/*.mp4 >/dev/null 2>&1; then
             echo "::warning::Kuyrukta konu kalmadı, bugün video yok. content/queue klasörüne yeni konu ekleyin."
             echo "BOS=true" >> $GITHUB_ENV; exit 0

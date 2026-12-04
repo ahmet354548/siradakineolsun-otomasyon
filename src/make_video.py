@@ -297,6 +297,9 @@ def pick_next():
 
 def build(path, dry=False, keep_queue=False):
     data = json.load(open(path, encoding="utf-8"))
+    if data.get("template") == "explainer":
+        import explainer
+        return explainer.build(data, path, dry=dry, keep_queue=keep_queue)
     vid = data["id"]
     work = os.path.join(ROOT, "build", vid); os.makedirs(work, exist_ok=True)
     out_dir = os.path.join(ROOT, "output"); os.makedirs(out_dir, exist_ok=True)
