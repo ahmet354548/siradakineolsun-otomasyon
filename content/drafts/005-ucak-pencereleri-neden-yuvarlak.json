@@ -17,14 +17,14 @@
     },
     {
       "say": "Cevabı, havacılık tarihinin en pahalı derslerinden birinde saklı.",
-      "search": "vintage airplane",
+      "search": "de Havilland Comet",
       "highlight": [
         "pahalı"
       ]
     },
     {
       "say": "Bin dokuz yüz elli ikide, dünyanın ilk jet yolcu uçağı Comet hizmete girdi.",
-      "search": "jet airplane runway",
+      "search": "de Havilland Comet airliner",
       "highlight": [
         "ilk",
         "Comet"
@@ -34,7 +34,7 @@
     },
     {
       "say": "Pencereleri, tıpkı evlerdeki gibi köşeliydi.",
-      "search": "square window",
+      "search": "square window building",
       "highlight": [
         "köşeliydi."
       ]
@@ -110,7 +110,7 @@
     },
     {
       "say": "Pencerenin altındaki o minik delik de, camlar arasındaki basıncı dengeliyor.",
-      "search": "airplane window close up",
+      "search": "aircraft window",
       "highlight": [
         "minik",
         "delik"
@@ -119,7 +119,7 @@
     },
     {
       "say": "Sıradaki ne olsun? Yoruma yaz!",
-      "search": "airplane flying clouds",
+      "search": "airliner flying sky",
       "highlight": [
         "Sıradaki",
         "Yoruma"

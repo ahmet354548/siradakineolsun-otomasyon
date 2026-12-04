@@ -81,8 +81,8 @@ def find_commons(query, seed=0, used=None):
     used = used if used is not None else set()
     os.makedirs(CACHE, exist_ok=True)
     q = {"action": "query", "format": "json", "generator": "search", "gsrnamespace": 6,
-         "gsrsearch": f"{query} filetype:bitmap", "gsrlimit": 15, "prop": "imageinfo",
-         "iiprop": "url|size|extmetadata|mime", "iiurlwidth": 1400}
+         "gsrsearch": f"{query} filetype:bitmap", "prop": "imageinfo",
+         "iiprop": "url|size|extmetadata|mime", "iiurlwidth": 1400, "gsrlimit": 40}
     try:
         req = urllib.request.Request("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode(q),
                                      headers={"User-Agent": "siradakineolsun/1.0 (https://ahmet354548.github.io/siradakineolsun-otomasyon/)"})
@@ -90,9 +90,21 @@ def find_commons(query, seed=0, used=None):
             res = json.loads(r.read())
     except Exception as e:
         print("  commons hata:", e); return None
-    pages = list(res.get("query", {}).get("pages", {}).values())
+    pages = sorted(res.get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
+    stop = {"of", "the", "a", "an", "and", "close", "up", "view", "dark", "old", "big", "small", "with", "in", "on"}
+    keys = [w.lower() for w in query.split() if w.lower() not in stop and len(w) > 2]
+    syn = {"airplane": ["aircraft", "airliner", "plane", "airplane", "aeroplane", "boeing", "airbus"],
+           "car": ["car", "automobile"], "ship": ["ship", "vessel", "boat"]}
     good = []
     for p in pages:
+        title = p.get("title", "").lower()
+        ii0 = (p.get("imageinfo") or [{}])[0]; md0 = ii0.get("extmetadata", {})
+        cats = md0.get("Categories", {}).get("value", "").lower()
+        if any(b in cats or b in title for b in ("ai-generated", "ai generated", "fantasy", "science fiction", "illustration", "logo", "diagram", "map")):
+            continue
+        hit = sum(1 for k in keys if any(x in title or x in cats for x in syn.get(k, [k])))
+        if keys and hit < max(1, len(keys) // 2):  # başlık/kategori aranan kelimeleri içermeli
+            continue
         ii = (p.get("imageinfo") or [{}])[0]
         if ii.get("mime") not in ("image/jpeg", "image/png") or ii.get("width", 0) < 900: continue
         md = ii.get("extmetadata", {})
@@ -106,7 +118,8 @@ def find_commons(query, seed=0, used=None):
     p, ii, md, lic = good[min(len(good) - 1, seed % 2)]
     used.add(p["pageid"])
     import re
-    artist = re.sub("<[^>]+>", "", md.get("Artist", {}).get("value", "")).strip()[:40] or "bilinmiyor"
+    artist = re.sub("<[^>]+>", "", md.get("Artist", {}).get("value", "")).strip()
+    artist = re.sub(r"(Unknown author)+", "Bilinmeyen", artist)[:40] or "Bilinmeyen"
     CREDITS.append(f"{artist} ({lic})")
     url = ii.get("thumburl") or ii["url"]
     ext = ".png" if ii.get("mime") == "image/png" else ".jpg"
