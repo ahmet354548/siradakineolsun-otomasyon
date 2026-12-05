@@ -1,7 +1,7 @@
 {
   "account": "@siradakineolsun",
-  "voice": "tr-TR-AhmetNeural",
-  "rate": "+8%",
+  "voice": "clone",
+  "rate": "+0%",
   "fps": 30,
   "music": null,
   "instagram_user_id": "17841478279117035",
@@ -10,6 +10,7 @@
     "exaggeration": 0.4,
     "cfg_weight": 0.5,
     "temperature": 0.55,
-    "denoise": false
+    "denoise": false,
+    "verify": true
   }
 }
