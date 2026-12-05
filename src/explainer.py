@@ -138,7 +138,7 @@ def build(data, path, dry=False, keep_queue=False):
     vid = data["id"]
     work = os.path.join(ROOT, "build", vid); os.makedirs(work, exist_ok=True)
     out_dir = os.path.join(ROOT, "output"); os.makedirs(out_dir, exist_ok=True)
-    voice, rate = CFG.get("voice", "tr-TR-AhmetNeural"), CFG.get("rate", "+0%")
+    voice, rate = os.environ.get("VOICE_OVERRIDE") or CFG.get("voice", "tr-TR-AhmetNeural"), CFG.get("rate", "+0%")
     sr, pad = 44100, 0.12
     scenes = data["scenes"]
     hl_all = set(_norm(w) for sc in scenes for w in sc.get("highlight", []))

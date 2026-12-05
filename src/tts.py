@@ -3,7 +3,7 @@
 Her metin için bir .wav dosyası ve kelime başlangıç zamanları döner.
 --dry modunda internet kullanmadan sessiz ses ve tahmini zamanlama üretir (test için).
 """
-import asyncio, json, os, re, subprocess, wave
+import asyncio, json, os, re, shutil, subprocess, wave
 
 def _norm(w):
     return re.sub(r"[^0-9a-zçğıöşü]", "", w.lower().replace("İ", "i").replace("I", "ı"))
@@ -83,6 +83,29 @@ def _ref_path():
                         "-pass", "env:VOICE_KEY"], check=True)
     return out
 
+_ASR = {}
+def _asr():
+    if "m" not in _ASR:
+        from faster_whisper import WhisperModel
+        _ASR["m"] = WhisperModel(os.environ.get("ASR_MODEL", "small"), device="cpu", compute_type="int8")
+    return _ASR["m"]
+
+def _letters(t):
+    t = t.replace("İ", "i").replace("I", "ı").lower()
+    return "".join(ch for ch in t if ch.isalpha())
+
+def verify(text, wav):
+    """Üretilen sesi yazıya döküp metinle benzerliğini (0-1) döndürür."""
+    import difflib
+    try:
+        segs, _ = _asr().transcribe(wav, language="tr", beam_size=1, vad_filter=False)
+        heard = " ".join(sg.text for sg in segs)
+    except Exception as e:
+        print("  ASR hata:", e); return 1.0, ""
+    a, b = _letters(text), _letters(heard)
+    if not a: return 1.0, heard
+    return difflib.SequenceMatcher(None, a, b).ratio(), heard
+
 def synthesize_clone(text, out_base, speed=1.0, sr=44100, exaggeration=None, cfg_weight=None, temperature=None, denoise=None):
     import torchaudio as ta
     cfg = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "config.json"), encoding="utf-8")).get("clone", {})
@@ -91,24 +114,41 @@ def synthesize_clone(text, out_base, speed=1.0, sr=44100, exaggeration=None, cfg
     temperature = cfg.get("temperature", 0.8) if temperature is None else temperature
     denoise = cfg.get("denoise", False) if denoise is None else denoise
     m = _clone_model()
-    try:
-        w = m.generate(text, language_id="tr", audio_prompt_path=_ref_path(),
-                       exaggeration=exaggeration, cfg_weight=cfg_weight, temperature=temperature)
-    except TypeError:
-        w = m.generate(text, language_id="tr", audio_prompt_path=_ref_path(),
-                       exaggeration=exaggeration, cfg_weight=cfg_weight)
+    def _gen(temp):
+        try:
+            return m.generate(text, language_id="tr", audio_prompt_path=_ref_path(),
+                              exaggeration=exaggeration, cfg_weight=cfg_weight, temperature=temp)
+        except TypeError:
+            return m.generate(text, language_id="tr", audio_prompt_path=_ref_path(),
+                              exaggeration=exaggeration, cfg_weight=cfg_weight)
     raw = out_base + "_raw.wav"; wav = out_base + ".wav"
-    ta.save(raw, w, m.sr)
     af = ""
     rnn = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "assets", "rnnoise", "sh.rnnn")
     if denoise and os.path.exists(rnn):
         af += f"aresample=48000,arnndn=m={rnn}:mix=0.85,"
     af += ("adeclick=w=55:o=75,"
           "silenceremove=start_periods=1:start_threshold=-45dB,"
-          "silenceremove=stop_periods=-1:stop_duration=0.25:stop_threshold=-42dB:stop_silence=0.18,"  # uzun iç boşlukları kısalt
+          "silenceremove=stop_periods=-1:stop_duration=0.25:stop_threshold=-42dB:stop_silence=0.18,"
           "areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse")
     if abs(speed - 1.0) > 0.01: af += f",atempo={speed}"
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", raw, "-af", af, "-ac", "1", "-ar", str(sr), wav], check=True)
+    check = cfg.get("verify", True); thr = cfg.get("verify_threshold", 0.78)
+    best = None
+    for attempt, temp in enumerate([temperature, max(0.3, temperature - 0.15), temperature + 0.1][: (3 if check else 1)]):
+        w = _gen(temp)
+        ta.save(raw, w, m.sr)
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", raw, "-af", af, "-ac", "1", "-ar", str(sr), wav], check=True)
+        if not check:
+            best = (1.0, None); break
+        score, heard = verify(text, wav)
+        print(f"  kontrol {attempt + 1}: benzerlik {score:.2f} | duyulan: {heard[:70]}")
+        if best is None or score > best[0]:
+            best = (score, attempt); shutil.copy(wav, wav + ".best")
+        if score >= thr: break
+    if check:
+        shutil.copy(wav + ".best", wav)
+        if best[0] < thr - 0.15:  # klon başaramadı: bu cümleyi temiz Microsoft sesiyle oku
+            print("  klon başarısız, yedek sese geçiliyor")
+            return synthesize(text, out_base + "_ms", voice=cfg.get("fallback_voice", "tr-TR-AhmetNeural"), rate="+8%", sr=sr)
     dur = _probe_duration(wav)
     display = text.split()
     return wav, dur, list(zip(display, _estimate(display, dur)))
@@ -118,7 +158,7 @@ def synthesize(text, out_base, voice="tr-TR-AhmetNeural", rate="+10%", dry=False
     display = text.split()
     wav = out_base + ".wav"
     if voice == "clone" and not dry:
-        spd = 1.0 + int(rate.strip("%+")) / 100.0 if rate else 1.0
+        spd = 1.0
         return synthesize_clone(text, out_base, speed=spd, sr=sr)
     if dry:
         dur = max(1.2, len(text) / 14.0)

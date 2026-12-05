@@ -15,6 +15,10 @@ on:
         description: "Belirli bir konu dosyası (test için, ör. content/drafts/x.json)"
         required: false
         default: ""
+      ses:
+        description: "Ses seçimi (boş = config.json; 'clone' = kendi sesin)"
+        required: false
+        default: ""
   # Zamanlama artık Claude zamanlanmış görevi ile (her gün 12:13 ve 20:13 TR) yapılıyor;
   # GitHub zamanlayıcısı saatlerce gecikebildiği için kapatıldı.
 
@@ -55,7 +59,7 @@ jobs:
         uses: actions/cache@v4
         with:
           path: ~/.cache/huggingface
-          key: hf-chatterbox-v1
+          key: hf-models-v2
       - name: Paketleri kur
         run: |
           pip install -r requirements.txt
@@ -76,6 +80,7 @@ jobs:
           VOICE_KEY: ${{ secrets.VOICE_KEY }}
           PEXELS_KEY: ${{ secrets.PEXELS_KEY }}
           PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
+          VOICE_OVERRIDE: ${{ inputs.ses }}
         run: |
           if [ -n "${{ inputs.dosya }}" ]; then python src/make_video.py --keep-queue --file "${{ inputs.dosya }}"
           elif [ "$TEST" = "true" ]; then python src/make_video.py --keep-queue; else python src/make_video.py; fi
