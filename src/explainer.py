@@ -11,7 +11,7 @@ from PIL import Image, ImageDraw, ImageFilter
 
 from make_video import (W, H, FPS, CFG, ROOT, font, ease, clamp, text_c, F_BLACK, F_BOLD, F_MED,
                         ACCENT, INK, synthesize)
-from pexels import find_media, CREDITS
+from pexels import find_media, CREDITS, PIXABAY_USERS
 
 HANDLE = CFG.get("account", "@siradakineolsun")
 CAP_Y = 250          # altyazı merkezi (üst)
@@ -226,6 +226,8 @@ def build(data, path, dry=False, keep_queue=False):
     pr.stdin.close(); pr.wait()
     if pr.returncode: raise RuntimeError("ffmpeg hata verdi")
     cap = data.get("post_caption", "")
+    if PIXABAY_USERS:
+        cap += "\n\nGörüntüler: Pixabay (" + ", ".join(u for u in dict.fromkeys(PIXABAY_USERS) if u) + ")"
     if CREDITS:
         cap += "\n\nGörseller: Wikimedia Commons – " + "; ".join(dict.fromkeys(CREDITS))
     with open(os.path.join(out_dir, f"{vid}.txt"), "w", encoding="utf-8") as f:

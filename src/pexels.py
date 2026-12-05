@@ -1,6 +1,7 @@
 """Pexels'ten ücretsiz dikey video klip bulur ve indirir (PEXELS_KEY gerekli)."""
 import json, os, random, urllib.parse, urllib.request
 
+PIXABAY_USERS = []
 CACHE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "build", "clips")
 
 def _get(url, key):
@@ -71,7 +72,8 @@ def find_pixabay(query, min_dur=3, seed=0, used=None):
         req = urllib.request.Request(best["url"], headers={"User-Agent": "siradakineolsun/1.0"})
         with urllib.request.urlopen(req, timeout=180) as r, open(path, "wb") as f:
             f.write(r.read())
-    print(f"  klip: '{query}' -> pixabay {h['id']}")
+    print(f"  klip: '{query}' -> pixabay {h['id']} ({h.get('user', '')})")
+    PIXABAY_USERS.append(h.get("user", ""))
     return path
 
 # ------------------------------------------------------------------ Wikimedia Commons (anahtarsız, fotoğraf)
