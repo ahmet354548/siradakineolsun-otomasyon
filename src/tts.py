@@ -128,7 +128,7 @@ def synthesize_clone(text, out_base, speed=1.0, sr=44100, exaggeration=None, cfg
         af += f"aresample=48000,arnndn=m={rnn}:mix=0.85,"
     af += ("adeclick=w=55:o=75,"
           "silenceremove=start_periods=1:start_threshold=-45dB,"
-          "silenceremove=stop_periods=-1:stop_duration=0.25:stop_threshold=-42dB:stop_silence=0.18,"
+          "silenceremove=stop_periods=-1:stop_duration=0.2:stop_threshold=-42dB:stop_silence=0.14,"
           "areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse")
     if abs(speed - 1.0) > 0.01: af += f",atempo={speed}"
     check = cfg.get("verify", True); thr = cfg.get("verify_threshold", 0.78)
@@ -175,8 +175,20 @@ def synthesize(text, out_base, voice="tr-TR-AhmetNeural", rate="+10%", dry=False
             print("TTS hata, tekrar:", e)
     if tts_words is None:
         raise RuntimeError("Seslendirme üretilemedi")
-    _to_wav(mp3, wav, sr)
-    dur = _probe_duration(wav)
+    _to_wav(mp3, wav + ".full.wav", sr)
+    # baştaki/sondaki sessizliği kes; kelime zamanlarını baştaki kesim kadar kaydır
+    with wave.open(wav + ".full.wav") as wf:
+        pcm = __import__("numpy").frombuffer(wf.readframes(wf.getnframes()), dtype=__import__("numpy").int16)
+    np = __import__("numpy")
+    thr = 10 ** (-42 / 20) * 32768
+    loud = np.where(np.abs(pcm.astype(np.int32)) > thr)[0]
+    a = max(0, loud[0] - int(0.04 * sr)) if len(loud) else 0
+    b = min(len(pcm), loud[-1] + int(0.08 * sr)) if len(loud) else len(pcm)
+    with wave.open(wav, "wb") as wf:
+        wf.setnchannels(1); wf.setsampwidth(2); wf.setframerate(sr); wf.writeframes(pcm[a:b].tobytes())
+    lead = a / sr
+    dur = (b - a) / sr
+    tts_words = [(max(0.0, t - lead), w) for t, w in (tts_words or [])]
     starts = _align(display, tts_words, dur) if tts_words else _estimate(display, dur)
     return wav, dur, list(zip(display, starts))
 

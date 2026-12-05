@@ -139,7 +139,7 @@ def build(data, path, dry=False, keep_queue=False):
     work = os.path.join(ROOT, "build", vid); os.makedirs(work, exist_ok=True)
     out_dir = os.path.join(ROOT, "output"); os.makedirs(out_dir, exist_ok=True)
     voice, rate = os.environ.get("VOICE_OVERRIDE") or CFG.get("voice", "tr-TR-AhmetNeural"), CFG.get("rate", "+0%")
-    sr, pad = 44100, 0.12
+    sr, pad = 44100, 0.05
     scenes = data["scenes"]
     hl_all = set(_norm(w) for sc in scenes for w in sc.get("highlight", []))
 
@@ -148,7 +148,7 @@ def build(data, path, dry=False, keep_queue=False):
     for k, sc in enumerate(scenes):
         wav, dur, ws = synthesize(sc["say"], os.path.join(work, f"sc{k:02d}"), voice, rate, dry)
         seg = dur + pad + (1.2 if k == len(scenes) - 1 else 0)
-        seg = max(seg, 1.6)
+        seg = max(seg, 1.4)
         timeline.append((k, t0, seg))
         if sc.get("show"):  # ekranda farklı yazım (ör. rakamla), zamanlamayı orantılı dağıt
             disp = sc["show"].split(); lens = [len(x) + 1 for x in disp]; tot = sum(lens); acc = 0; ws = []

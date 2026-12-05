@@ -310,7 +310,7 @@ def build(path, dry=False, keep_queue=False):
     segs += [("item", i, it["say"]) for i, it in enumerate(data["items"])]
     segs += [("outro", None, data["outro"]["say"])]
     voice, rate = os.environ.get("VOICE_OVERRIDE") or CFG.get("voice", "tr-TR-AhmetNeural"), CFG.get("rate", "+10%")
-    pad, sr = 0.08, 44100
+    pad, sr = 0.05, 44100
     timeline, words, audio, t0 = [], [], [], 0.0
     for k, (kind, idx, say) in enumerate(segs):
         wav, dur, ws = synthesize(say, os.path.join(work, f"seg{k:02d}"), voice, rate, dry)
