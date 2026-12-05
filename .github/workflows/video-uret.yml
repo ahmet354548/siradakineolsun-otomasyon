@@ -111,7 +111,10 @@ jobs:
           git config user.email "siradakineolsun-bot@users.noreply.github.com"
           if [ "$PAYLAS" = "true" ]; then date +%s > content/last_post.txt; fi
           git add content/ secrets/ 2>/dev/null || true
-          git diff --cached --quiet || (git commit -m "Video üretildi: ${VIDEO_FILE}" && git push)
+          if ! git diff --cached --quiet; then
+            git commit -m "Video üretildi: ${VIDEO_FILE}"
+            for i in 1 2 3; do git pull --rebase -q origin main && git push && break; sleep 5; done
+          fi
       - name: Videoyu 'videolar' dalına koy
         if: env.BOS != 'true'
         run: |
@@ -123,7 +126,7 @@ jobs:
           mkdir -p videos && cp /tmp/pub/* videos/
           git add videos
           git commit -m "Video: ${VIDEO_FILE}"
-          git push origin videolar
+          for i in 1 2 3; do git push origin videolar && break; git pull --rebase -q origin videolar; sleep 5; done
           git checkout -q main 2>/dev/null || git checkout -q -f "$GITHUB_SHA"
       - name: Instagram'a paylaş
         if: env.BOS != 'true' && env.PAYLAS == 'true'
