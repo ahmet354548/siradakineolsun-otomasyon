@@ -99,6 +99,7 @@ def refresh(token):
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--check", action="store_true")
+    ap.add_argument("--list", action="store_true")
     ap.add_argument("--refresh", action="store_true")
     ap.add_argument("--video-url"); ap.add_argument("--caption-file")
     a = ap.parse_args()
@@ -106,6 +107,19 @@ if __name__ == "__main__":
     if not token: raise SystemExit("IG_TOKEN tanımlı değil (GitHub > Settings > Secrets > Actions)")
     if a.check:
         print(json.dumps(me(token), ensure_ascii=False)); sys.exit(0)
+    if a.list:
+        info = find_account(token)
+        acc = call("GET", info["id"], {"fields": "username,followers_count,follows_count,media_count", "access_token": token})
+        print("HESAP:", json.dumps(acc, ensure_ascii=False))
+        ms = call("GET", f"{info['id']}/media", {"fields": "id,timestamp,media_type,media_product_type,like_count,comments_count,permalink,is_shared_to_feed", "limit": 20, "access_token": token})
+        for m in ms.get("data", []):
+            print("MEDYA:", json.dumps(m, ensure_ascii=False))
+            for metric in ("views", "plays", "reach"):
+                r = _try("GET", f"{m['id']}/insights", {"metric": metric, "access_token": token})
+                if r and r.get("data"):
+                    print("   ", metric, "=", r["data"][0].get("values", [{}])[0].get("value", r["data"][0].get("total_value")))
+                    break
+        sys.exit(0)
     if a.refresh:
         r = refresh(token); print("Token yenilendi, kalan süre (sn):", r.get("expires_in")); sys.exit(0)
     caption = open(a.caption_file, encoding="utf-8").read() if a.caption_file else ""

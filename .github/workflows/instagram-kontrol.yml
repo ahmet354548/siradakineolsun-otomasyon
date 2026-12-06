@@ -11,4 +11,4 @@ jobs:
       - name: Hesabı kontrol et
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
-        run: python src/publish_instagram.py --check
+        run: python src/publish_instagram.py --check && python src/publish_instagram.py --list
