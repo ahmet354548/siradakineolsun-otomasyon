@@ -1,0 +1,123 @@
+{
+  "id": "031-gokkusagi-nasil-olusur",
+  "template": "explainer",
+  "hook_lines": [
+    "GÖKKUŞAĞI",
+    "*NASIL",
+    "*OLUŞUR?"
+  ],
+  "source": "Kaynak: ABD Ulusal Hava Durumu Servisi, Met Office",
+  "scenes": [
+    {
+      "say": "Gökkuşağı nasıl oluşur?",
+      "search": "rainbow over field",
+      "highlight": [
+        "Gökkuşağı"
+      ]
+    },
+    {
+      "say": "Güneş ışığı aslında tüm renklerin karışımıdır.",
+      "search": "sunlight prism",
+      "highlight": [
+        "tüm",
+        "renklerin"
+      ]
+    },
+    {
+      "say": "Işık bir yağmur damlasına girerken kırılır.",
+      "search": "water drop macro",
+      "highlight": [
+        "kırılır"
+      ]
+    },
+    {
+      "say": "Damlanın iç yüzeyinden geri yansır.",
+      "search": "rain drops window",
+      "highlight": [
+        "yansır"
+      ]
+    },
+    {
+      "say": "Çıkarken bir kez daha kırılır.",
+      "search": "rain drops light",
+      "highlight": [
+        "bir",
+        "kez",
+        "daha"
+      ]
+    },
+    {
+      "say": "Her renk farklı açıyla büküldüğü için ayrışır.",
+      "search": "prism rainbow light",
+      "highlight": [
+        "ayrışır"
+      ]
+    },
+    {
+      "say": "Kırmızı dışta, mor ve mavi içte kalır.",
+      "search": "double rainbow",
+      "highlight": [
+        "Kırmızı",
+        "dışta"
+      ]
+    },
+    {
+      "say": "Görmek için Güneş arkanda, yağmur önünde olmalı.",
+      "search": "rainbow after rain",
+      "highlight": [
+        "Güneş",
+        "arkanda"
+      ],
+      "callout": {
+        "big": "GÜNEŞ ARKANDA",
+        "small": "YAĞMUR ÖNÜNDE",
+        "color": [
+          255,
+          220,
+          90
+        ]
+      }
+    },
+    {
+      "say": "Gökkuşağı aslında tam bir çemberdir.",
+      "search": "rainbow sky",
+      "highlight": [
+        "tam",
+        "bir",
+        "çemberdir"
+      ],
+      "callout": {
+        "big": "ÇEMBER",
+        "small": "YARISINI YER KAPATIR",
+        "color": [
+          255,
+          255,
+          255
+        ]
+      }
+    },
+    {
+      "say": "Ama alt yarısını yeryüzü kapattığı için yay görürüz.",
+      "search": "rainbow landscape",
+      "highlight": [
+        "yay"
+      ]
+    },
+    {
+      "say": "Çift gökkuşağında ikincinin renkleri ters dizilir.",
+      "search": "double rainbow sky",
+      "highlight": [
+        "ters"
+      ]
+    },
+    {
+      "say": "Sıradaki ne olsun? Yoruma yaz!",
+      "search": "rainbow waterfall",
+      "highlight": [
+        "Sıradaki",
+        "Yoruma"
+      ]
+    }
+  ],
+  "post_caption": "Gökkuşağı nasıl oluşur? 🌈 Aslında tam bir çember!\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #gökkuşağı #doğa #bilim #ilginçbilgiler #keşfet #nasıl"
+}

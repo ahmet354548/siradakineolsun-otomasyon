@@ -1,0 +1,108 @@
+{
+  "id": "032-devenin-horgucunde-ne-var",
+  "template": "explainer",
+  "hook_lines": [
+    "DEVENİN HÖRGÜCÜNDE",
+    "*SU MU",
+    "*VAR?"
+  ],
+  "source": "Kaynak: San Diego Hayvanat Bahçesi, ABD Kongre Kütüphanesi",
+  "scenes": [
+    {
+      "say": "Devenin hörgücünde su mu var?",
+      "search": "camel desert",
+      "highlight": [
+        "su"
+      ]
+    },
+    {
+      "say": "Çoğu kişi öyle sanır ama cevap hayır.",
+      "search": "camel close up",
+      "highlight": [
+        "hayır"
+      ]
+    },
+    {
+      "say": "Hörgüç aslında yağ deposudur.",
+      "search": "camel hump",
+      "highlight": [
+        "yağ"
+      ],
+      "callout": {
+        "big": "YAĞ",
+        "small": "SU DEĞİL",
+        "color": [
+          255,
+          210,
+          80
+        ]
+      }
+    },
+    {
+      "say": "Yiyecek azalınca deve bu yağı enerjiye çevirir.",
+      "search": "camel caravan desert",
+      "highlight": [
+        "enerjiye"
+      ]
+    },
+    {
+      "say": "Yağ kullanıldıkça hörgüç küçülür ve yana sarkar.",
+      "search": "camel resting sand",
+      "highlight": [
+        "sarkar"
+      ]
+    },
+    {
+      "say": "Deve iyi beslenip dinlenince hörgüç yeniden dolar.",
+      "search": "camel eating",
+      "highlight": [
+        "yeniden",
+        "dolar"
+      ]
+    },
+    {
+      "say": "Peki su? Deve bir haftadan fazla susuz kalabilir.",
+      "show": "Peki su? Deve 1 haftadan fazla susuz kalabilir.",
+      "search": "desert dunes heat",
+      "highlight": [
+        "1",
+        "haftadan"
+      ]
+    },
+    {
+      "say": "Sonra tek seferde yüz kırk beş litre su içebilir.",
+      "show": "Sonra tek seferde 145 litre su içebilir.",
+      "search": "camel drinking water",
+      "highlight": [
+        "145",
+        "litre"
+      ],
+      "callout": {
+        "big": "145 LİTRE",
+        "small": "TEK SEFERDE",
+        "color": [
+          90,
+          190,
+          255
+        ]
+      }
+    },
+    {
+      "say": "Tek hörgüçlüye hecin, çift hörgüçlüye Baktriya devesi denir.",
+      "search": "bactrian camel",
+      "highlight": [
+        "hecin",
+        "Baktriya"
+      ]
+    },
+    {
+      "say": "Sıradaki ne olsun? Yoruma yaz!",
+      "search": "camels sunset desert",
+      "highlight": [
+        "Sıradaki",
+        "Yoruma"
+      ]
+    }
+  ],
+  "post_caption": "Devenin hörgücünde su mu var? 🐪 Cevap çoğu kişiyi şaşırtıyor!\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #deve #hayvanlar #çöl #ilginçbilgiler #keşfet #neden"
+}

@@ -1,0 +1,107 @@
+{
+  "id": "021-ucaklar-nasil-havada-kalir",
+  "template": "explainer",
+  "hook_lines": [
+    "YÜZLERCE TONLUK UÇAK",
+    "*NASIL HAVADA",
+    "*KALIR?"
+  ],
+  "source": "Kaynak: NASA Glenn, Smithsonian Hava ve Uzay Müzesi",
+  "scenes": [
+    {
+      "say": "Yüzlerce tonluk uçaklar nasıl havada kalıyor?",
+      "search": "airplane flying sky",
+      "highlight": [
+        "havada"
+      ]
+    },
+    {
+      "say": "Uçağa dört kuvvet etki eder.",
+      "show": "Uçağa 4 kuvvet etki eder.",
+      "search": "airplane takeoff runway",
+      "highlight": [
+        "4",
+        "kuvvet"
+      ],
+      "chip": "4 KUVVET"
+    },
+    {
+      "say": "Ağırlık aşağı çeker, kaldırma kuvveti yukarı iter.",
+      "search": "airplane landing",
+      "highlight": [
+        "Ağırlık",
+        "kaldırma"
+      ]
+    },
+    {
+      "say": "Motorların itkisi, havanın direncini yener.",
+      "search": "jet engine close up",
+      "highlight": [
+        "itkisi",
+        "direncini"
+      ]
+    },
+    {
+      "say": "Sır, kanadın özel şeklinde saklı.",
+      "search": "airplane wing view from window",
+      "highlight": [
+        "kanadın"
+      ]
+    },
+    {
+      "say": "Kanadın üstü daha kavislidir.",
+      "search": "airplane wing",
+      "highlight": [
+        "kavislidir"
+      ]
+    },
+    {
+      "say": "Üstten geçen hava hızlanır ve basıncı düşer.",
+      "search": "wind tunnel airflow",
+      "highlight": [
+        "hızlanır",
+        "basıncı"
+      ]
+    },
+    {
+      "say": "Alttaki yüksek basınç, kanadı yukarı iter.",
+      "search": "airplane wing clouds",
+      "highlight": [
+        "yüksek",
+        "basınç"
+      ],
+      "callout": {
+        "big": "KALDIRMA",
+        "small": "BASINÇ FARKI",
+        "color": [
+          255,
+          255,
+          255
+        ]
+      }
+    },
+    {
+      "say": "Uçak hızlandıkça bu kuvvet de büyür.",
+      "search": "airplane accelerating runway",
+      "highlight": [
+        "hızlandıkça"
+      ]
+    },
+    {
+      "say": "Kaldırma ağırlığı geçince, uçak havalanır.",
+      "search": "airplane taking off",
+      "highlight": [
+        "havalanır"
+      ]
+    },
+    {
+      "say": "Sıradaki ne olsun? Yoruma yaz!",
+      "search": "airplane above clouds sunset",
+      "highlight": [
+        "Sıradaki",
+        "Yoruma"
+      ]
+    }
+  ],
+  "post_caption": "Yüzlerce tonluk uçaklar nasıl havada kalıyor? ✈️ Sır kanadın şeklinde!\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #uçak #havacılık #bilim #ilginçbilgiler #keşfet #nasıl"
+}

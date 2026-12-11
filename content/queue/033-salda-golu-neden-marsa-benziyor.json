@@ -1,0 +1,116 @@
+{
+  "id": "033-salda-golu-neden-marsa-benziyor",
+  "template": "explainer",
+  "hook_lines": [
+    "SALDA GÖLÜ",
+    "*NEDEN MARS'A",
+    "*BENZİYOR?"
+  ],
+  "source": "Kaynak: NASA, NASA JPL",
+  "scenes": [
+    {
+      "say": "NASA, Mars'ı anlamak için Türkiye'deki bir göle baktı.",
+      "search": "turquoise lake white shore",
+      "highlight": [
+        "Mars'ı",
+        "Türkiye'deki"
+      ]
+    },
+    {
+      "say": "Bu göl, Burdur'daki Salda Gölü.",
+      "search": "Lake Salda Turkey",
+      "highlight": [
+        "Salda",
+        "Gölü"
+      ],
+      "chip": "BURDUR"
+    },
+    {
+      "say": "Turkuaz suyu ve bembeyaz kıyılarıyla ünlü.",
+      "search": "turquoise lake beach",
+      "highlight": [
+        "bembeyaz"
+      ]
+    },
+    {
+      "say": "O beyazlık hidromanyezit denen bir mineralden geliyor.",
+      "search": "white mineral rocks shore",
+      "highlight": [
+        "hidromanyezit"
+      ],
+      "chip": "HİDROMANYEZİT"
+    },
+    {
+      "say": "Kıyıdaki kayaları ise mikroplar oluşturmuş.",
+      "search": "rocks shoreline lake",
+      "highlight": [
+        "mikroplar"
+      ]
+    },
+    {
+      "say": "Bu kayalara mikrobiyalit denir.",
+      "search": "stromatolites",
+      "highlight": [
+        "mikrobiyalit"
+      ]
+    },
+    {
+      "say": "Mars'taki Jezero kraterinde de benzer mineraller var.",
+      "search": "mars surface",
+      "highlight": [
+        "Jezero"
+      ]
+    },
+    {
+      "say": "Jezero, milyarlarca yıl önce bir göldü.",
+      "search": "mars crater",
+      "highlight": [
+        "bir",
+        "göldü"
+      ]
+    },
+    {
+      "say": "NASA'nın Perseverance aracı iki bin yirmi birde oraya indi.",
+      "show": "NASA'nın Perseverance aracı 2021'de oraya indi.",
+      "search": "mars rover",
+      "highlight": [
+        "Perseverance",
+        "2021'de"
+      ],
+      "callout": {
+        "big": "2021",
+        "small": "PERSEVERANCE JEZERO'DA",
+        "color": [
+          255,
+          140,
+          90
+        ]
+      }
+    },
+    {
+      "say": "Salda, Mars'ta yaşam izi aramak için bir rehber oldu.",
+      "search": "turquoise lake aerial",
+      "highlight": [
+        "rehber"
+      ],
+      "callout": {
+        "big": "MARS'IN İKİZİ",
+        "small": "SALDA GÖLÜ",
+        "color": [
+          120,
+          220,
+          230
+        ]
+      }
+    },
+    {
+      "say": "Sıradaki ne olsun? Yoruma yaz!",
+      "search": "Lake Salda turquoise",
+      "highlight": [
+        "Sıradaki",
+        "Yoruma"
+      ]
+    }
+  ],
+  "post_caption": "NASA neden Türkiye'deki Salda Gölü'ne baktı? 🔴 Cevap Mars'ta!\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #salda #türkiye #mars #uzay #keşfet #nasa"
+}

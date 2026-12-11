@@ -1,0 +1,118 @@
+{
+  "id": "024-gok-gurultusu-nasil-olusur",
+  "template": "explainer",
+  "hook_lines": [
+    "GÖK GÜRÜLTÜSÜ",
+    "*NASIL",
+    "*OLUŞUR?"
+  ],
+  "source": "Kaynak: ABD Ulusal Hava Durumu Servisi (NOAA)",
+  "scenes": [
+    {
+      "say": "Gök gürültüsü nasıl oluşur?",
+      "search": "lightning storm night",
+      "highlight": [
+        "Gök",
+        "gürültüsü"
+      ]
+    },
+    {
+      "say": "Her şey bir şimşekle başlar.",
+      "search": "lightning strike",
+      "highlight": [
+        "şimşekle"
+      ]
+    },
+    {
+      "say": "Şimşek, havayı bir anda müthiş ısıtır.",
+      "search": "lightning bolt close",
+      "highlight": [
+        "ısıtır"
+      ]
+    },
+    {
+      "say": "Sıcaklık yaklaşık yirmi yedi bin dereceye çıkabilir.",
+      "show": "Sıcaklık yaklaşık 27.000 dereceye çıkabilir.",
+      "search": "lightning sky",
+      "highlight": [
+        "27.000"
+      ],
+      "callout": {
+        "big": "27.000 °C",
+        "small": "ŞİMŞEĞİN SICAKLIĞI",
+        "color": [
+          255,
+          230,
+          90
+        ]
+      }
+    },
+    {
+      "say": "Bu, Güneş'in yüzeyinden beş kat daha sıcak.",
+      "show": "Bu, Güneş'in yüzeyinden 5 kat daha sıcak.",
+      "search": "sun surface",
+      "highlight": [
+        "5",
+        "kat"
+      ],
+      "callout": {
+        "big": "5 KAT",
+        "small": "GÜNEŞ YÜZEYİNDEN SICAK",
+        "color": [
+          255,
+          150,
+          60
+        ]
+      }
+    },
+    {
+      "say": "Isınan hava patlar gibi genişler.",
+      "search": "storm clouds timelapse",
+      "highlight": [
+        "genişler"
+      ]
+    },
+    {
+      "say": "Sonra hızla soğuyup büzülür.",
+      "search": "dark storm clouds",
+      "highlight": [
+        "büzülür"
+      ]
+    },
+    {
+      "say": "Bu ani hareket bir ses dalgası yaratır: gök gürültüsü.",
+      "search": "thunderstorm rain",
+      "highlight": [
+        "ses",
+        "dalgası"
+      ]
+    },
+    {
+      "say": "Işık sesten hızlı, bu yüzden önce şimşeği görürüz.",
+      "search": "lightning over city",
+      "highlight": [
+        "önce",
+        "şimşeği"
+      ]
+    },
+    {
+      "say": "Aradaki saniyeyi say. Her üç saniye yaklaşık bir kilometre.",
+      "show": "Aradaki saniyeyi say. Her 3 saniye yaklaşık 1 kilometre.",
+      "search": "storm over field",
+      "highlight": [
+        "3",
+        "saniye"
+      ],
+      "chip": "3 SN ≈ 1 KM"
+    },
+    {
+      "say": "Sıradaki ne olsun? Yoruma yaz!",
+      "search": "thunderstorm clouds",
+      "highlight": [
+        "Sıradaki",
+        "Yoruma"
+      ]
+    }
+  ],
+  "post_caption": "Gök gürültüsü nasıl oluşur? ⚡ Şimşek havayı Güneş'in yüzeyinden 5 kat fazla ısıtıyor!\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #şimşek #hava #bilim #ilginçbilgiler #keşfet #nasıl"
+}

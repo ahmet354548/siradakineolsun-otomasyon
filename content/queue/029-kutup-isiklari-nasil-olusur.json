@@ -1,0 +1,117 @@
+{
+  "id": "029-kutup-isiklari-nasil-olusur",
+  "template": "explainer",
+  "hook_lines": [
+    "KUTUP IŞIKLARI",
+    "*NASIL",
+    "*OLUŞUR?"
+  ],
+  "source": "Kaynak: NASA, NOAA Uzay Havası Tahmin Merkezi",
+  "scenes": [
+    {
+      "say": "Kutup ışıkları nasıl oluşur?",
+      "search": "aurora borealis",
+      "highlight": [
+        "Kutup",
+        "ışıkları"
+      ]
+    },
+    {
+      "say": "Güneş, uzaya sürekli yüklü parçacıklar savurur.",
+      "search": "sun solar flare",
+      "highlight": [
+        "yüklü",
+        "parçacıklar"
+      ]
+    },
+    {
+      "say": "Bu akışa güneş rüzgârı denir.",
+      "search": "sun space",
+      "highlight": [
+        "güneş",
+        "rüzgârı"
+      ],
+      "chip": "GÜNEŞ RÜZGÂRI"
+    },
+    {
+      "say": "Dünya'nın manyetik alanı bizi bu rüzgârdan korur.",
+      "search": "earth from space night",
+      "highlight": [
+        "manyetik",
+        "alanı"
+      ]
+    },
+    {
+      "say": "Ama parçacıkların bir kısmı kutuplara yönlenir.",
+      "search": "aurora over snow",
+      "highlight": [
+        "kutuplara"
+      ]
+    },
+    {
+      "say": "Orada atmosferdeki gazlara çarparlar ve parlarlar.",
+      "search": "aurora night sky",
+      "highlight": [
+        "çarparlar"
+      ]
+    },
+    {
+      "say": "Bu, yerden seksen ile beş yüz kilometre yüksekte olur.",
+      "show": "Bu, yerden 80 ile 500 kilometre yüksekte olur.",
+      "search": "aurora from space station",
+      "highlight": [
+        "80",
+        "500"
+      ],
+      "callout": {
+        "big": "80-500 KM",
+        "small": "YÜKSEKLİKTE",
+        "color": [
+          255,
+          255,
+          255
+        ]
+      }
+    },
+    {
+      "say": "Oksijen yeşil ve kırmızı ışık verir.",
+      "search": "green aurora",
+      "highlight": [
+        "Oksijen"
+      ],
+      "callout": {
+        "big": "OKSİJEN",
+        "small": "YEŞİL VE KIRMIZI",
+        "color": [
+          120,
+          255,
+          150
+        ]
+      }
+    },
+    {
+      "say": "Azot ise mavi ve pembe tonlar katar.",
+      "search": "purple aurora",
+      "highlight": [
+        "Azot"
+      ]
+    },
+    {
+      "say": "Kutup ışıkları Jüpiter ve Satürn'de bile görüldü.",
+      "search": "jupiter planet",
+      "highlight": [
+        "Jüpiter",
+        "Satürn'de"
+      ]
+    },
+    {
+      "say": "Sıradaki ne olsun? Yoruma yaz!",
+      "search": "northern lights mountains",
+      "highlight": [
+        "Sıradaki",
+        "Yoruma"
+      ]
+    }
+  ],
+  "post_caption": "Kutup ışıkları nasıl oluşur? 🌌 Sebebi Güneş'ten gelen parçacıklar!\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #kutupışıkları #uzay #bilim #ilginçbilgiler #keşfet #nasıl"
+}

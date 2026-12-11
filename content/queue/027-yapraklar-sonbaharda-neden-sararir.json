@@ -1,0 +1,105 @@
+{
+  "id": "027-yapraklar-sonbaharda-neden-sararir",
+  "template": "explainer",
+  "hook_lines": [
+    "YAPRAKLAR",
+    "*SONBAHARDA",
+    "*NEDEN SARARIR?"
+  ],
+  "source": "Kaynak: Clemson Üniversitesi",
+  "scenes": [
+    {
+      "say": "Yapraklar sonbaharda neden sararır?",
+      "search": "autumn leaves forest",
+      "highlight": [
+        "sararır"
+      ]
+    },
+    {
+      "say": "Yazın yaprakları klorofil yeşil gösterir.",
+      "search": "green leaves sunlight",
+      "highlight": [
+        "klorofil"
+      ],
+      "chip": "KLOROFİL"
+    },
+    {
+      "say": "Klorofil, güneş ışığıyla besin üretir.",
+      "search": "sunlight through leaves",
+      "highlight": [
+        "besin"
+      ]
+    },
+    {
+      "say": "Sonbaharda ışık azalır, hava soğur.",
+      "search": "autumn foggy morning",
+      "highlight": [
+        "ışık",
+        "azalır"
+      ]
+    },
+    {
+      "say": "Ağaç klorofil üretmeyi yavaşlatır, yeşil solar.",
+      "search": "leaf turning yellow",
+      "highlight": [
+        "yeşil",
+        "solar"
+      ]
+    },
+    {
+      "say": "Sarı ve turuncu renkler aslında hep oradaydı.",
+      "search": "yellow leaves",
+      "highlight": [
+        "hep",
+        "oradaydı"
+      ],
+      "callout": {
+        "big": "SÜRPRİZ",
+        "small": "SARI HEP ORADAYDI",
+        "color": [
+          255,
+          210,
+          60
+        ]
+      }
+    },
+    {
+      "say": "Yeşil, onları sadece gizliyordu.",
+      "search": "orange autumn leaves",
+      "highlight": [
+        "gizliyordu"
+      ]
+    },
+    {
+      "say": "Bu renkleri karotenoidler verir. Havuçtaki gibi.",
+      "search": "carrots",
+      "highlight": [
+        "karotenoidler"
+      ],
+      "chip": "KAROTENOİD"
+    },
+    {
+      "say": "Kırmızılar ise sonbaharda yeni üretilir.",
+      "search": "red maple leaves",
+      "highlight": [
+        "Kırmızılar"
+      ]
+    },
+    {
+      "say": "Kahverengiyi de tanen denen maddeler verir.",
+      "search": "brown fallen leaves",
+      "highlight": [
+        "tanen"
+      ]
+    },
+    {
+      "say": "Sıradaki ne olsun? Yoruma yaz!",
+      "search": "autumn park leaves",
+      "highlight": [
+        "Sıradaki",
+        "Yoruma"
+      ]
+    }
+  ],
+  "post_caption": "Yapraklar sonbaharda neden sararır? 🍂 Sarı renk aslında hep oradaydı!\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #sonbahar #doğa #bilim #ilginçbilgiler #keşfet #neden"
+}

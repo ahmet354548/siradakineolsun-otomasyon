@@ -1,0 +1,147 @@
+{
+  "id": "022-dunyanin-en-uzun-10-nehri",
+  "template": "ranking",
+  "visual": "bar",
+  "header": "DÜNYANIN EN UZUN 10 NEHRİ",
+  "title": [
+    "DÜNYANIN",
+    "EN UZUN",
+    "10 NEHRİ"
+  ],
+  "unit": "km",
+  "metric_label": "UZUNLUK",
+  "reference": {
+    "label": "Nil",
+    "value": 6650
+  },
+  "intro_say": "Dünyanın en uzun on nehri. İlk ikisi arasındaki fark çok az.",
+  "items": [
+    {
+      "rank": 10,
+      "name": "Amur",
+      "value": 4444,
+      "place": "Rusya / Çin",
+      "color": [
+        110,
+        170,
+        210
+      ],
+      "say": "Onuncu, Amur. Rusya ile Çin arasında akar."
+    },
+    {
+      "rank": 9,
+      "name": "Kongo",
+      "value": 4700,
+      "place": "Afrika",
+      "color": [
+        80,
+        180,
+        140
+      ],
+      "say": "Dokuzuncu, Kongo. Orta Afrika'nın dev nehri."
+    },
+    {
+      "rank": 8,
+      "name": "Parana",
+      "value": 4880,
+      "place": "Güney Amerika",
+      "color": [
+        100,
+        160,
+        220
+      ],
+      "say": "Sekizinci, Parana. Güney Amerika'da."
+    },
+    {
+      "rank": 7,
+      "name": "Ob-İrtiş",
+      "value": 5410,
+      "place": "Rusya / Asya",
+      "color": [
+        90,
+        150,
+        200
+      ],
+      "say": "Yedinci, Ob-İrtiş. Sibirya'dan geçer."
+    },
+    {
+      "rank": 6,
+      "name": "Sarı Nehir",
+      "value": 5464,
+      "place": "Çin",
+      "color": [
+        200,
+        170,
+        90
+      ],
+      "say": "Altıncı, Sarı Nehir. Çin'in ikinci uzun nehri."
+    },
+    {
+      "rank": 5,
+      "name": "Yenisey",
+      "value": 5540,
+      "place": "Rusya",
+      "color": [
+        120,
+        150,
+        220
+      ],
+      "say": "Beşinci, Yenisey. O da Sibirya'da."
+    },
+    {
+      "rank": 4,
+      "name": "Mississippi",
+      "value": 5971,
+      "place": "ABD",
+      "color": [
+        90,
+        140,
+        210
+      ],
+      "say": "Dördüncü, Mississippi-Missouri. Kuzey Amerika'nın en uzunu."
+    },
+    {
+      "rank": 3,
+      "name": "Yangtze",
+      "value": 6300,
+      "place": "Çin",
+      "color": [
+        80,
+        170,
+        160
+      ],
+      "say": "Üçüncü, Yangtze. Asya'nın en uzun nehri."
+    },
+    {
+      "rank": 2,
+      "name": "Amazon",
+      "value": 6400,
+      "place": "Güney Amerika",
+      "color": [
+        70,
+        160,
+        110
+      ],
+      "say": "İkinci, Amazon. Nil'in hemen arkasında."
+    },
+    {
+      "rank": 1,
+      "name": "Nil",
+      "value": 6650,
+      "place": "Afrika",
+      "color": [
+        60,
+        120,
+        190
+      ],
+      "say": "Ve birinci, Nil. Afrika'nın kuzeyine doğru akar."
+    }
+  ],
+  "outro": {
+    "top": "NİL İLE AMAZON ARASINDAKİ FARK:",
+    "big": "250 KM",
+    "sub": "Britannica verilerine göre.",
+    "say": "Nil ile Amazon arasındaki fark sadece iki yüz elli kilometre. Sıradaki ne olsun? Yoruma yaz!"
+  },
+  "post_caption": "Dünyanın en uzun 10 nehri 🌍 İlk ikisi arasındaki fark sadece 250 km!\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #nehir #coğrafya #dünya #ilginçbilgiler #keşfet #top10"
+}

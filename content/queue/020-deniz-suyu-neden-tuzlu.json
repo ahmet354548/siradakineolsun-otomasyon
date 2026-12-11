@@ -1,0 +1,117 @@
+{
+  "id": "020-deniz-suyu-neden-tuzlu",
+  "template": "explainer",
+  "hook_lines": [
+    "DENİZ SUYU",
+    "*NEDEN",
+    "*TUZLU?"
+  ],
+  "source": "Kaynak: USGS, Woods Hole Oşinografi Enstitüsü",
+  "scenes": [
+    {
+      "say": "Nehirler tatlı, peki denizler neden tuzlu?",
+      "search": "ocean waves aerial",
+      "highlight": [
+        "tuzlu"
+      ]
+    },
+    {
+      "say": "Tuzun asıl kaynağı karadaki kayalar.",
+      "search": "rocky mountain landscape",
+      "highlight": [
+        "kayalar"
+      ]
+    },
+    {
+      "say": "Yağmur suyu çok hafif asidiktir.",
+      "search": "rain drops close up",
+      "highlight": [
+        "asidiktir"
+      ]
+    },
+    {
+      "say": "Bu yağmur kayaları yavaş yavaş aşındırır.",
+      "search": "rain on rocks",
+      "highlight": [
+        "aşındırır"
+      ]
+    },
+    {
+      "say": "Kopan mineraller nehirlerle denize taşınır.",
+      "search": "river flowing to sea",
+      "highlight": [
+        "nehirlerle"
+      ]
+    },
+    {
+      "say": "Deniz tabanındaki sıcak su bacaları da mineral ekler.",
+      "search": "hydrothermal vent deep sea",
+      "highlight": [
+        "sıcak",
+        "su",
+        "bacaları"
+      ],
+      "chip": "DENİZ TABANI"
+    },
+    {
+      "say": "Sodyum ve klorür denizde birikip kalır.",
+      "search": "sea salt crystals",
+      "highlight": [
+        "Sodyum",
+        "klorür"
+      ]
+    },
+    {
+      "say": "Milyonlarca yıl boyunca tuz oranı böyle yükseldi.",
+      "search": "ocean horizon sunset",
+      "highlight": [
+        "Milyonlarca",
+        "yıl"
+      ]
+    },
+    {
+      "say": "Bugün deniz suyunun yaklaşık yüzde üç buçuğu tuz.",
+      "show": "Bugün deniz suyunun yaklaşık %3,5'i tuz.",
+      "search": "glass of sea water",
+      "highlight": [
+        "%3,5'i"
+      ],
+      "callout": {
+        "big": "%3,5",
+        "small": "DENİZ SUYUNDAKİ TUZ",
+        "color": [
+          255,
+          255,
+          255
+        ]
+      }
+    },
+    {
+      "say": "Bu tuz karaya serilseydi, yüz elli metreden kalın olurdu.",
+      "show": "Bu tuz karaya serilseydi, 150 metreden kalın olurdu.",
+      "search": "salt flat landscape",
+      "highlight": [
+        "150",
+        "metreden"
+      ],
+      "callout": {
+        "big": "150+ METRE",
+        "small": "TÜM KARALARI KAPLARDI",
+        "color": [
+          120,
+          210,
+          255
+        ]
+      }
+    },
+    {
+      "say": "Sıradaki ne olsun? Yoruma yaz!",
+      "search": "beach waves sunny",
+      "highlight": [
+        "Sıradaki",
+        "Yoruma"
+      ]
+    }
+  ],
+  "post_caption": "Nehirler tatlı ama denizler neden tuzlu? 🌊 Tuzun kaynağı aslında karada!\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #deniz #okyanus #bilim #ilginçbilgiler #keşfet #neden"
+}

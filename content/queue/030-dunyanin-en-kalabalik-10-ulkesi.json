@@ -1,0 +1,147 @@
+{
+  "id": "030-dunyanin-en-kalabalik-10-ulkesi",
+  "template": "ranking",
+  "visual": "bar",
+  "header": "DÜNYANIN EN KALABALIK 10 ÜLKESİ",
+  "title": [
+    "DÜNYANIN",
+    "EN KALABALIK",
+    "10 ÜLKESİ"
+  ],
+  "unit": "milyon",
+  "metric_label": "NÜFUS (2024)",
+  "reference": {
+    "label": "Hindistan",
+    "value": 1451
+  },
+  "intro_say": "Dünyanın en kalabalık on ülkesi. Zirvede artık Çin yok.",
+  "items": [
+    {
+      "rank": 10,
+      "name": "Etiyopya",
+      "value": 132,
+      "place": "Afrika",
+      "color": [
+        90,
+        170,
+        120
+      ],
+      "say": "Onuncu, Etiyopya. Yüz otuz iki milyon."
+    },
+    {
+      "rank": 9,
+      "name": "Rusya",
+      "value": 145,
+      "place": "Avrupa / Asya",
+      "color": [
+        120,
+        150,
+        220
+      ],
+      "say": "Dokuzuncu, Rusya. Yüz kırk beş milyon."
+    },
+    {
+      "rank": 8,
+      "name": "Bangladeş",
+      "value": 174,
+      "place": "Asya",
+      "color": [
+        80,
+        170,
+        140
+      ],
+      "say": "Sekizinci, Bangladeş. Küçük ama çok kalabalık."
+    },
+    {
+      "rank": 7,
+      "name": "Brezilya",
+      "value": 212,
+      "place": "Güney Amerika",
+      "color": [
+        90,
+        190,
+        110
+      ],
+      "say": "Yedinci, Brezilya. Güney Amerika'nın en kalabalığı."
+    },
+    {
+      "rank": 6,
+      "name": "Nijerya",
+      "value": 233,
+      "place": "Afrika",
+      "color": [
+        70,
+        160,
+        100
+      ],
+      "say": "Altıncı, Nijerya. Afrika'nın en kalabalığı."
+    },
+    {
+      "rank": 5,
+      "name": "Pakistan",
+      "value": 251,
+      "place": "Asya",
+      "color": [
+        60,
+        150,
+        90
+      ],
+      "say": "Beşinci, Pakistan. İki yüz elli milyonu aştı."
+    },
+    {
+      "rank": 4,
+      "name": "Endonezya",
+      "value": 284,
+      "place": "Asya",
+      "color": [
+        210,
+        100,
+        100
+      ],
+      "say": "Dördüncü, Endonezya. Binlerce adadan oluşur."
+    },
+    {
+      "rank": 3,
+      "name": "ABD",
+      "value": 345,
+      "place": "Kuzey Amerika",
+      "color": [
+        100,
+        140,
+        220
+      ],
+      "say": "Üçüncü, ABD. Üç yüz kırk beş milyon."
+    },
+    {
+      "rank": 2,
+      "name": "Çin",
+      "value": 1419,
+      "place": "Asya",
+      "color": [
+        220,
+        90,
+        90
+      ],
+      "say": "İkinci, Çin. Bir milyar dört yüz milyonu aşkın."
+    },
+    {
+      "rank": 1,
+      "name": "Hindistan",
+      "value": 1451,
+      "place": "Asya",
+      "color": [
+        240,
+        160,
+        70
+      ],
+      "say": "Ve birinci, Hindistan. Artık dünyanın en kalabalığı."
+    }
+  ],
+  "outro": {
+    "top": "İKİSİ BİRLİKTE:",
+    "big": "%35",
+    "sub": "Hindistan ve Çin, dünya nüfusunun üçte birinden fazlası.",
+    "say": "Hindistan ve Çin, dünya nüfusunun üçte birinden fazlası. Sıradaki ne olsun? Yoruma yaz!"
+  },
+  "post_caption": "Dünyanın en kalabalık 10 ülkesi 👥 Zirvede artık Çin yok!\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #nüfus #coğrafya #dünya #ilginçbilgiler #keşfet #top10"
+}

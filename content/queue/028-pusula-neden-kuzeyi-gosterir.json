@@ -1,0 +1,105 @@
+{
+  "id": "028-pusula-neden-kuzeyi-gosterir",
+  "template": "explainer",
+  "hook_lines": [
+    "PUSULA",
+    "*NEDEN HEP",
+    "*KUZEYİ GÖSTERİR?"
+  ],
+  "source": "Kaynak: NOAA Ulusal Çevre Bilgi Merkezleri (NCEI)",
+  "scenes": [
+    {
+      "say": "Pusula neden hep kuzeyi gösterir?",
+      "search": "compass in hand",
+      "highlight": [
+        "kuzeyi"
+      ]
+    },
+    {
+      "say": "Çünkü Dünya dev bir mıknatıs gibi davranır.",
+      "search": "earth from space",
+      "highlight": [
+        "mıknatıs"
+      ]
+    },
+    {
+      "say": "Bu alanın büyük kısmını akışkan dış çekirdek üretir.",
+      "search": "earth core illustration",
+      "highlight": [
+        "dış",
+        "çekirdek"
+      ]
+    },
+    {
+      "say": "Pusulanın iğnesi de küçük bir mıknatıstır.",
+      "search": "compass needle close up",
+      "highlight": [
+        "iğnesi"
+      ]
+    },
+    {
+      "say": "İğne, Dünya'nın manyetik alanına göre hizalanır.",
+      "search": "magnet iron filings",
+      "highlight": [
+        "hizalanır"
+      ]
+    },
+    {
+      "say": "Ama dikkat: manyetik kuzey, coğrafi kuzeyle aynı değil.",
+      "search": "arctic ice",
+      "highlight": [
+        "aynı",
+        "değil"
+      ],
+      "callout": {
+        "big": "2 AYRI KUZEY",
+        "small": "COĞRAFİ VE MANYETİK",
+        "color": [
+          255,
+          255,
+          255
+        ]
+      }
+    },
+    {
+      "say": "Üstelik manyetik kuzey kutbu yerinde durmaz.",
+      "search": "arctic landscape",
+      "highlight": [
+        "durmaz"
+      ]
+    },
+    {
+      "say": "Yılda yaklaşık elli beş kilometre hareket ediyor.",
+      "show": "Yılda yaklaşık 55 kilometre hareket ediyor.",
+      "search": "arctic ocean aerial",
+      "highlight": [
+        "55"
+      ],
+      "callout": {
+        "big": "55 KM",
+        "small": "YILDA",
+        "color": [
+          120,
+          210,
+          255
+        ]
+      }
+    },
+    {
+      "say": "Bu yüzden haritalar düzenli olarak güncellenir.",
+      "search": "map and compass",
+      "highlight": [
+        "güncellenir"
+      ]
+    },
+    {
+      "say": "Sıradaki ne olsun? Yoruma yaz!",
+      "search": "hiking compass mountains",
+      "highlight": [
+        "Sıradaki",
+        "Yoruma"
+      ]
+    }
+  ],
+  "post_caption": "Pusula neden hep kuzeyi gösterir? 🧭 Manyetik kuzey yılda 55 km kayıyor!\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #pusula #dünya #bilim #ilginçbilgiler #keşfet #neden"
+}

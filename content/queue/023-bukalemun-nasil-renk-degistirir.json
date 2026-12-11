@@ -1,0 +1,106 @@
+{
+  "id": "023-bukalemun-nasil-renk-degistirir",
+  "template": "explainer",
+  "hook_lines": [
+    "BUKALEMUN",
+    "*NASIL RENK",
+    "*DEĞİŞTİRİR?"
+  ],
+  "source": "Kaynak: Cenevre Üniversitesi, Nature Communications (2015)",
+  "scenes": [
+    {
+      "say": "Bukalemun rengini nasıl değiştiriyor?",
+      "search": "chameleon close up",
+      "highlight": [
+        "rengini"
+      ]
+    },
+    {
+      "say": "Cevabı, iki bin on beşte Cenevre Üniversitesi buldu.",
+      "show": "Cevabı, 2015'te Cenevre Üniversitesi buldu.",
+      "search": "laboratory microscope",
+      "highlight": [
+        "Cenevre"
+      ],
+      "chip": "2015"
+    },
+    {
+      "say": "Derisinde iridofor denen özel hücreler var.",
+      "search": "chameleon skin texture",
+      "highlight": [
+        "iridofor"
+      ],
+      "chip": "İRİDOFOR"
+    },
+    {
+      "say": "Bu hücrelerde minicik kristaller dizilidir.",
+      "search": "crystal macro",
+      "highlight": [
+        "kristaller"
+      ]
+    },
+    {
+      "say": "Bukalemun sakinken kristaller sık dizilir.",
+      "search": "green chameleon branch",
+      "highlight": [
+        "sakinken",
+        "sık"
+      ]
+    },
+    {
+      "say": "Bu sık dizilim mavi ışığı yansıtır.",
+      "search": "blue light reflection",
+      "highlight": [
+        "mavi"
+      ]
+    },
+    {
+      "say": "Heyecanlanınca kristallerin arası açılır.",
+      "search": "panther chameleon colorful",
+      "highlight": [
+        "arası",
+        "açılır"
+      ]
+    },
+    {
+      "say": "Artık sarı ve kırmızı gibi renkler yansır.",
+      "search": "red chameleon",
+      "highlight": [
+        "sarı",
+        "kırmızı"
+      ],
+      "callout": {
+        "big": "BOYA DEĞİL",
+        "small": "IŞIK YANSIMASI",
+        "color": [
+          255,
+          200,
+          80
+        ]
+      }
+    },
+    {
+      "say": "Panter bukalemun bunu bir iki dakikada yapar.",
+      "search": "panther chameleon",
+      "highlight": [
+        "dakikada"
+      ]
+    },
+    {
+      "say": "Daha derindeki hücreler ise güneşin ısısını yansıtır.",
+      "search": "chameleon in sun",
+      "highlight": [
+        "ısısını"
+      ]
+    },
+    {
+      "say": "Sıradaki ne olsun? Yoruma yaz!",
+      "search": "chameleon on branch",
+      "highlight": [
+        "Sıradaki",
+        "Yoruma"
+      ]
+    }
+  ],
+  "post_caption": "Bukalemun rengini nasıl değiştiriyor? 🦎 Cevap boya değil, minicik kristaller!\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #bukalemun #hayvanlar #bilim #ilginçbilgiler #keşfet #nasıl"
+}

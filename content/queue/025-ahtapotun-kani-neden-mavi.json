@@ -1,0 +1,113 @@
+{
+  "id": "025-ahtapotun-kani-neden-mavi",
+  "template": "explainer",
+  "hook_lines": [
+    "AHTAPOTUN KANI",
+    "*NEDEN",
+    "*MAVİ?"
+  ],
+  "source": "Kaynak: Live Science",
+  "scenes": [
+    {
+      "say": "Ahtapotun kanı neden mavi?",
+      "search": "octopus underwater",
+      "highlight": [
+        "mavi"
+      ]
+    },
+    {
+      "say": "Bizim kanımızda oksijeni hemoglobin taşır.",
+      "search": "red blood cells",
+      "highlight": [
+        "hemoglobin"
+      ]
+    },
+    {
+      "say": "Hemoglobin demir içerir, bu yüzden kanımız kırmızı.",
+      "search": "blood cells microscope",
+      "highlight": [
+        "demir"
+      ]
+    },
+    {
+      "say": "Ahtapotta ise bu işi hemosiyanin yapar.",
+      "search": "octopus close up",
+      "highlight": [
+        "hemosiyanin"
+      ],
+      "chip": "HEMOSİYANİN"
+    },
+    {
+      "say": "Hemosiyanin demir değil, bakır içerir.",
+      "search": "copper metal",
+      "highlight": [
+        "bakır"
+      ],
+      "callout": {
+        "big": "BAKIR",
+        "small": "KANI MAVİ YAPAN",
+        "color": [
+          90,
+          180,
+          255
+        ]
+      }
+    },
+    {
+      "say": "Oksijenle birleşince kan maviye döner.",
+      "search": "blue ocean water",
+      "highlight": [
+        "maviye"
+      ]
+    },
+    {
+      "say": "Üstelik ahtapotun tam üç kalbi var.",
+      "show": "Üstelik ahtapotun tam 3 kalbi var.",
+      "search": "octopus swimming",
+      "highlight": [
+        "3",
+        "kalbi"
+      ],
+      "callout": {
+        "big": "3 KALP",
+        "small": "AHTAPOTUN",
+        "color": [
+          255,
+          120,
+          140
+        ]
+      }
+    },
+    {
+      "say": "İki kalp, kanı solungaçlara pompalar.",
+      "search": "octopus tentacles",
+      "highlight": [
+        "solungaçlara"
+      ]
+    },
+    {
+      "say": "Üçüncüsü kanı tüm vücuda dağıtır.",
+      "search": "octopus reef",
+      "highlight": [
+        "tüm",
+        "vücuda"
+      ]
+    },
+    {
+      "say": "Yüzerken kalpleri kısa süre durur. Bu yüzden sürünmeyi sever.",
+      "search": "octopus crawling seabed",
+      "highlight": [
+        "sürünmeyi"
+      ]
+    },
+    {
+      "say": "Sıradaki ne olsun? Yoruma yaz!",
+      "search": "octopus ocean",
+      "highlight": [
+        "Sıradaki",
+        "Yoruma"
+      ]
+    }
+  ],
+  "post_caption": "Ahtapotun kanı neden mavi? 🐙 Üstelik tam 3 kalbi var!\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #ahtapot #hayvanlar #deniz #ilginçbilgiler #keşfet #neden"
+}

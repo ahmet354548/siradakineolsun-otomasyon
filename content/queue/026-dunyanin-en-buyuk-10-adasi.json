@@ -1,0 +1,147 @@
+{
+  "id": "026-dunyanin-en-buyuk-10-adasi",
+  "template": "ranking",
+  "visual": "bar",
+  "header": "DÜNYANIN EN BÜYÜK 10 ADASI",
+  "title": [
+    "DÜNYANIN",
+    "EN BÜYÜK",
+    "10 ADASI"
+  ],
+  "unit": "km²",
+  "metric_label": "YÜZÖLÇÜMÜ",
+  "reference": {
+    "label": "Grönland",
+    "value": 2166086
+  },
+  "intro_say": "Dünyanın en büyük on adası. Birincisi Türkiye'den bile büyük.",
+  "items": [
+    {
+      "rank": 10,
+      "name": "Ellesmere",
+      "value": 196236,
+      "place": "Kanada",
+      "color": [
+        150,
+        190,
+        230
+      ],
+      "say": "Onuncu, Ellesmere. Kanada'nın kuzeyinde."
+    },
+    {
+      "rank": 9,
+      "name": "Büyük Britanya",
+      "value": 209331,
+      "place": "Avrupa",
+      "color": [
+        110,
+        150,
+        210
+      ],
+      "say": "Dokuzuncu, Büyük Britanya. Avrupa'nın en büyük adası."
+    },
+    {
+      "rank": 8,
+      "name": "Victoria Adası",
+      "value": 217291,
+      "place": "Kanada",
+      "color": [
+        130,
+        170,
+        220
+      ],
+      "say": "Sekizinci, Victoria Adası. O da Kanada'da."
+    },
+    {
+      "rank": 7,
+      "name": "Honşu",
+      "value": 227898,
+      "place": "Japonya",
+      "color": [
+        220,
+        120,
+        130
+      ],
+      "say": "Yedinci, Honşu. Japonya'nın ana adası."
+    },
+    {
+      "rank": 6,
+      "name": "Sumatra",
+      "value": 480793,
+      "place": "Endonezya",
+      "color": [
+        80,
+        180,
+        120
+      ],
+      "say": "Altıncı, Sumatra. Endonezya'da."
+    },
+    {
+      "rank": 5,
+      "name": "Baffin",
+      "value": 507451,
+      "place": "Kanada",
+      "color": [
+        140,
+        180,
+        230
+      ],
+      "say": "Beşinci, Baffin. Kanada'nın en büyük adası."
+    },
+    {
+      "rank": 4,
+      "name": "Madagaskar",
+      "value": 591896,
+      "place": "Afrika",
+      "color": [
+        200,
+        160,
+        90
+      ],
+      "say": "Dördüncü, Madagaskar. Afrika'nın açıklarında."
+    },
+    {
+      "rank": 3,
+      "name": "Borneo",
+      "value": 755000,
+      "place": "Asya",
+      "color": [
+        70,
+        170,
+        110
+      ],
+      "say": "Üçüncü, Borneo. Üç ülke paylaşıyor."
+    },
+    {
+      "rank": 2,
+      "name": "Yeni Gine",
+      "value": 821400,
+      "place": "Okyanusya",
+      "color": [
+        90,
+        160,
+        130
+      ],
+      "say": "İkinci, Yeni Gine. İki ülke paylaşıyor."
+    },
+    {
+      "rank": 1,
+      "name": "Grönland",
+      "value": 2166086,
+      "place": "Kuzey Amerika",
+      "color": [
+        200,
+        225,
+        245
+      ],
+      "say": "Ve birinci, Grönland. Büyük kısmı buzla kaplı."
+    }
+  ],
+  "outro": {
+    "top": "TÜRKİYE İLE KIYASLA:",
+    "big": "3 KATA YAKIN",
+    "sub": "Grönland, Türkiye'nin neredeyse 3 katı.",
+    "say": "Grönland, Türkiye'nin neredeyse üç katı. Sıradaki ne olsun? Yoruma yaz!"
+  },
+  "post_caption": "Dünyanın en büyük 10 adası 🏝️ Birincisi Türkiye'nin neredeyse 3 katı!\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #ada #coğrafya #dünya #ilginçbilgiler #keşfet #top10"
+}
