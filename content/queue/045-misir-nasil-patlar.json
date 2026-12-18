@@ -1,0 +1,121 @@
+{
+  "id": "045-misir-nasil-patlar",
+  "template": "explainer",
+  "hook_lines": [
+    "MISIR",
+    "*NASIL",
+    "*PATLAR?"
+  ],
+  "source": "Kaynak: Popcorn Board, Royal Society Interface (2015)",
+  "scenes": [
+    {
+      "say": "Mısır taneleri nasıl patlayıp patlamış mısır olur?",
+      "search": "popcorn popping",
+      "highlight": [
+        "patlayıp"
+      ]
+    },
+    {
+      "say": "Her tanenin içinde minik bir damla su var.",
+      "search": "corn kernels close up",
+      "highlight": [
+        "damla"
+      ]
+    },
+    {
+      "say": "Tanenin yaklaşık yüzde on dördü sudur.",
+      "show": "Tanenin yaklaşık %14'ü sudur.",
+      "search": "dried corn kernels",
+      "highlight": [
+        "%14'ü"
+      ]
+    },
+    {
+      "say": "Dışını ise sert bir kabuk sarar.",
+      "search": "corn kernels macro",
+      "highlight": [
+        "kabuk"
+      ]
+    },
+    {
+      "say": "Isınınca su buhara dönüşür ama kabuktan çıkamaz.",
+      "search": "pan on stove",
+      "highlight": [
+        "buhara"
+      ]
+    },
+    {
+      "say": "İçerideki basınç dokuz atmosferi aşar.",
+      "show": "İçerideki basınç 9 atmosferi aşar.",
+      "search": "steam pot",
+      "highlight": [
+        "9"
+      ],
+      "callout": {
+        "big": "9 ATM",
+        "small": "İÇ BASINÇ",
+        "color": [
+          255,
+          150,
+          60
+        ]
+      }
+    },
+    {
+      "say": "Yaklaşık yüz seksen derecede kabuk dayanamaz ve çatlar.",
+      "show": "Yaklaşık 180 derecede kabuk dayanamaz ve çatlar.",
+      "search": "popcorn pan",
+      "highlight": [
+        "180"
+      ],
+      "callout": {
+        "big": "180°C",
+        "small": "PATLAMA ANI",
+        "color": [
+          255,
+          90,
+          70
+        ]
+      }
+    },
+    {
+      "say": "İçindeki nişasta köpük gibi kabarıp dışarı fışkırır.",
+      "search": "popcorn slow motion",
+      "highlight": [
+        "köpük"
+      ]
+    },
+    {
+      "say": "Soğuyunca bu köpük sertleşir ve beyaz mısır olur.",
+      "search": "popcorn bowl",
+      "highlight": [
+        "sertleşir"
+      ]
+    },
+    {
+      "say": "Hacmi kırk ila elli kat büyüyebilir.",
+      "show": "Hacmi 40 ila 50 kat büyüyebilir.",
+      "search": "popcorn machine",
+      "highlight": [
+        "40",
+        "50"
+      ]
+    },
+    {
+      "say": "Bilim insanları pıt sesinin kaçan buhardan geldiğini düşünüyor.",
+      "search": "popcorn movie",
+      "highlight": [
+        "buhardan"
+      ]
+    },
+    {
+      "say": "Sıradaki ne olsun? Yoruma yaz!",
+      "search": "popcorn cinema",
+      "highlight": [
+        "Sıradaki",
+        "Yoruma"
+      ]
+    }
+  ],
+  "post_caption": "Mısır nasıl patlıyor? 🍿 İçinde minik bir sır var!\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #patlamışmısır #bilim #mutfak #ilginçbilgiler #keşfet #nasıl"
+}

@@ -1,0 +1,112 @@
+{
+  "id": "034-ucaklar-neden-beyaz-iz-birakir",
+  "template": "explainer",
+  "hook_lines": [
+    "UÇAKLAR NEDEN",
+    "*BEYAZ İZ",
+    "*BIRAKIR?"
+  ],
+  "source": "Kaynak: FAA, NASA GLOBE",
+  "scenes": [
+    {
+      "say": "Uçaklar gökyüzünde neden beyaz çizgi bırakır?",
+      "search": "airplane contrail blue sky",
+      "highlight": [
+        "beyaz",
+        "çizgi"
+      ]
+    },
+    {
+      "say": "Bu izler duman değil, aslında buzdan oluşur.",
+      "search": "contrails sky",
+      "highlight": [
+        "buzdan"
+      ],
+      "callout": {
+        "big": "BUZ",
+        "small": "DUMAN DEĞİL",
+        "color": [
+          90,
+          190,
+          255
+        ]
+      }
+    },
+    {
+      "say": "Jet motoru yakıt yakarken su buharı da çıkarır.",
+      "search": "jet engine close up",
+      "highlight": [
+        "buharı"
+      ]
+    },
+    {
+      "say": "Bu izler genelde sekiz kilometrenin üstünde oluşur.",
+      "show": "Bu izler genelde 8 kilometrenin üstünde oluşur.",
+      "search": "airplane cruising above clouds",
+      "highlight": [
+        "8"
+      ]
+    },
+    {
+      "say": "Orada hava eksi kırk derecenin altındadır.",
+      "show": "Orada hava -40 derecenin altındadır.",
+      "search": "frozen sky high altitude",
+      "highlight": [
+        "-40"
+      ],
+      "callout": {
+        "big": "-40°C",
+        "small": "VE DAHA SOĞUK",
+        "color": [
+          90,
+          190,
+          255
+        ]
+      }
+    },
+    {
+      "say": "Sıcak buhar bu soğukta hemen donar.",
+      "search": "ice crystals frost macro",
+      "highlight": [
+        "donar"
+      ]
+    },
+    {
+      "say": "Böylece minik buz kristallerinden bir iz oluşur.",
+      "search": "airplane white trail sky",
+      "highlight": [
+        "kristallerinden"
+      ]
+    },
+    {
+      "say": "Hava kuruysa iz birkaç saniyede kaybolur.",
+      "search": "short contrail plane",
+      "highlight": [
+        "kaybolur"
+      ]
+    },
+    {
+      "say": "Hava nemliyse iz saatlerce kalabilir.",
+      "search": "many contrails sky",
+      "highlight": [
+        "saatlerce"
+      ]
+    },
+    {
+      "say": "Hatta yayılıp ince bir bulut gibi gökyüzünü kaplar.",
+      "search": "cirrus clouds sky",
+      "highlight": [
+        "bulut"
+      ]
+    },
+    {
+      "say": "Sıradaki ne olsun? Yoruma yaz!",
+      "search": "airplane sunset sky",
+      "highlight": [
+        "Sıradaki",
+        "Yoruma"
+      ]
+    }
+  ],
+  "post_caption": "Uçakların arkasındaki beyaz çizgiler duman değil! ✈️ Peki ne?\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #uçak #havacılık #bilim #ilginçbilgiler #keşfet #neden"
+}

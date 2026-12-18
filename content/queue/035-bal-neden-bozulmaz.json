@@ -1,0 +1,117 @@
+{
+  "id": "035-bal-neden-bozulmaz",
+  "template": "explainer",
+  "hook_lines": [
+    "BAL NEDEN",
+    "*HİÇ",
+    "*BOZULMAZ?"
+  ],
+  "source": "Kaynak: FAO, Smithsonian Dergisi",
+  "scenes": [
+    {
+      "say": "Bal neden yıllarca bozulmadan kalabilir?",
+      "search": "honey jar",
+      "highlight": [
+        "bozulmadan"
+      ]
+    },
+    {
+      "say": "Sır, balın içindeki çok az suda.",
+      "search": "honey dripping spoon",
+      "highlight": [
+        "az"
+      ]
+    },
+    {
+      "say": "Arıların topladığı nektarın çoğu sudur.",
+      "search": "bee on flower",
+      "highlight": [
+        "nektarın"
+      ]
+    },
+    {
+      "say": "Arılar kanat çırparak bu suyu buharlaştırır.",
+      "search": "bees honeycomb",
+      "highlight": [
+        "buharlaştırır"
+      ]
+    },
+    {
+      "say": "Sonunda balda yalnızca yüzde on yedi kadar su kalır.",
+      "show": "Sonunda balda yalnızca %17 kadar su kalır.",
+      "search": "golden honey macro",
+      "highlight": [
+        "%17"
+      ],
+      "callout": {
+        "big": "%17",
+        "small": "SU ORANI",
+        "color": [
+          255,
+          200,
+          60
+        ]
+      }
+    },
+    {
+      "say": "Geri kalanının neredeyse tamamı şekerdir.",
+      "search": "honeycomb close up",
+      "highlight": [
+        "şekerdir"
+      ]
+    },
+    {
+      "say": "Bu kadar şekerli ortamda mikroplar çoğalamaz.",
+      "search": "bacteria microscope",
+      "highlight": [
+        "çoğalamaz"
+      ]
+    },
+    {
+      "say": "Bal ayrıca asitlidir, bu da mikropları durdurur.",
+      "search": "honey pouring",
+      "highlight": [
+        "asitlidir"
+      ]
+    },
+    {
+      "say": "Arıların eklediği bir enzim de koruma sağlar.",
+      "search": "beekeeper honeycomb frame",
+      "highlight": [
+        "enzim"
+      ]
+    },
+    {
+      "say": "Mısır mezarlarında binlerce yıllık bal bulundu.",
+      "search": "egyptian pyramids",
+      "highlight": [
+        "binlerce"
+      ],
+      "callout": {
+        "big": "BİNLERCE YIL",
+        "small": "MISIR MEZARLARINDA",
+        "color": [
+          255,
+          150,
+          60
+        ]
+      }
+    },
+    {
+      "say": "Tek şart: Kapağı kapalı tut, nem almasın.",
+      "search": "honey jar lid",
+      "highlight": [
+        "kapalı"
+      ]
+    },
+    {
+      "say": "Sıradaki ne olsun? Yoruma yaz!",
+      "search": "honey bee flower",
+      "highlight": [
+        "Sıradaki",
+        "Yoruma"
+      ]
+    }
+  ],
+  "post_caption": "Bal neden hiç bozulmaz? 🍯 Sırrı arılarda!\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #bal #arı #bilim #ilginçbilgiler #keşfet #neden"
+}

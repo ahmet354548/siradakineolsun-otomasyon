@@ -1,0 +1,147 @@
+{
+  "id": "040-dunyanin-en-buyuk-10-colu",
+  "template": "ranking",
+  "visual": "circle",
+  "header": "DÜNYANIN EN BÜYÜK 10 ÇÖLÜ",
+  "title": [
+    "DÜNYANIN",
+    "EN BÜYÜK",
+    "10 ÇÖLÜ"
+  ],
+  "unit": "bin km²",
+  "metric_label": "YÜZÖLÇÜMÜ (YAKLAŞIK)",
+  "reference": {
+    "label": "Antarktika",
+    "value": 14200
+  },
+  "intro_say": "Dünyanın en büyük on çölü. Birinci sıra seni şaşırtacak.",
+  "items": [
+    {
+      "rank": 10,
+      "name": "Büyük Havza",
+      "value": 492,
+      "place": "Kuzey Amerika",
+      "color": [
+        200,
+        160,
+        110
+      ],
+      "say": "Onuncu, Büyük Havza Çölü. ABD'de."
+    },
+    {
+      "rank": 9,
+      "name": "Suriye Çölü",
+      "value": 500,
+      "place": "Orta Doğu",
+      "color": [
+        215,
+        175,
+        120
+      ],
+      "say": "Dokuzuncu, Suriye Çölü. Beş yüz bin kilometrekare."
+    },
+    {
+      "rank": 8,
+      "name": "Büyük Victoria",
+      "value": 647,
+      "place": "Avustralya",
+      "color": [
+        220,
+        120,
+        70
+      ],
+      "say": "Sekizinci, Büyük Victoria Çölü. Avustralya'da."
+    },
+    {
+      "rank": 7,
+      "name": "Patagonya",
+      "value": 673,
+      "place": "Güney Amerika",
+      "color": [
+        170,
+        160,
+        130
+      ],
+      "say": "Yedinci, Patagonya Çölü. Güney Amerika'da."
+    },
+    {
+      "rank": 6,
+      "name": "Kalahari",
+      "value": 900,
+      "place": "Afrika",
+      "color": [
+        210,
+        140,
+        80
+      ],
+      "say": "Altıncı, Kalahari. Afrika'nın güneyinde."
+    },
+    {
+      "rank": 5,
+      "name": "Gobi",
+      "value": 1295,
+      "place": "Asya",
+      "color": [
+        190,
+        170,
+        120
+      ],
+      "say": "Beşinci, Gobi. Çin ve Moğolistan'da."
+    },
+    {
+      "rank": 4,
+      "name": "Arap Çölü",
+      "value": 2330,
+      "place": "Orta Doğu",
+      "color": [
+        230,
+        190,
+        120
+      ],
+      "say": "Dördüncü, Arap Çölü. İki milyon kilometrekareyi aşar."
+    },
+    {
+      "rank": 3,
+      "name": "Sahra",
+      "value": 9200,
+      "place": "Afrika",
+      "color": [
+        240,
+        180,
+        90
+      ],
+      "say": "Üçüncü, Sahra. Dünyanın en büyük sıcak çölü."
+    },
+    {
+      "rank": 2,
+      "name": "Arktik",
+      "value": 13900,
+      "place": "Kuzey Kutbu",
+      "color": [
+        180,
+        215,
+        240
+      ],
+      "say": "İkinci, Arktik Çölü. Evet, buzlarla kaplı."
+    },
+    {
+      "rank": 1,
+      "name": "Antarktika",
+      "value": 14200,
+      "place": "Güney Kutbu",
+      "color": [
+        225,
+        240,
+        255
+      ],
+      "say": "Ve birinci, Antarktika. Dünyanın en büyük çölü."
+    }
+  ],
+  "outro": {
+    "top": "ÇÖLÜ ÇÖL YAPAN:",
+    "big": "AZ YAĞIŞ",
+    "sub": "Sıcaklık değil, düşen yağış miktarı belirler.",
+    "say": "Bir yeri çöl yapan sıcaklık değil, az yağış almasıdır. Sıradaki ne olsun? Yoruma yaz!"
+  },
+  "post_caption": "Dünyanın en büyük çölü Sahra değil! 🏜️ Birinci sıra şaşırtıyor.\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #çöl #coğrafya #dünya #ilginçbilgiler #keşfet #top10"
+}

@@ -1,0 +1,101 @@
+{
+  "id": "043-yildizlar-neden-goz-kirpar",
+  "template": "explainer",
+  "hook_lines": [
+    "YILDIZLAR NEDEN",
+    "*GÖZ",
+    "*KIRPAR?"
+  ],
+  "source": "Kaynak: NASA, Hong Kong Gözlemevi",
+  "scenes": [
+    {
+      "say": "Yıldızlar neden göz kırpar gibi titrer?",
+      "search": "starry night sky",
+      "highlight": [
+        "titrer"
+      ]
+    },
+    {
+      "say": "Aslında yıldızların ışığı titremez.",
+      "search": "star field space",
+      "highlight": [
+        "titremez"
+      ]
+    },
+    {
+      "say": "Suçlu, Dünya'nın atmosferi.",
+      "search": "earth atmosphere from space",
+      "highlight": [
+        "atmosferi"
+      ]
+    },
+    {
+      "say": "Havada sıcak ve soğuk katmanlar sürekli hareket eder.",
+      "search": "heat haze",
+      "highlight": [
+        "sıcak",
+        "soğuk"
+      ]
+    },
+    {
+      "say": "Bu katmanlar ışığı farklı açılarla büker.",
+      "search": "light refraction",
+      "highlight": [
+        "büker"
+      ]
+    },
+    {
+      "say": "Yıldızlar çok uzak, bize tek bir nokta gibi görünür.",
+      "search": "bright star night",
+      "highlight": [
+        "nokta"
+      ]
+    },
+    {
+      "say": "O ince ışık kolayca sağa sola kayar ve titrer.",
+      "search": "twinkling stars",
+      "highlight": [
+        "kayar"
+      ]
+    },
+    {
+      "say": "Gezegenler küçük bir disk gibi, o yüzden daha az titrer.",
+      "search": "planet night sky",
+      "highlight": [
+        "disk"
+      ]
+    },
+    {
+      "say": "Ufka yakın yıldızlar daha çok titrer, ışık daha çok hava geçer.",
+      "search": "stars horizon night",
+      "highlight": [
+        "Ufka"
+      ]
+    },
+    {
+      "say": "Uzaydaki Hubble için yıldızlar hiç titremez.",
+      "search": "Hubble space telescope",
+      "highlight": [
+        "Hubble"
+      ],
+      "callout": {
+        "big": "HUBBLE",
+        "small": "TİTREME YOK",
+        "color": [
+          90,
+          190,
+          255
+        ]
+      }
+    },
+    {
+      "say": "Sıradaki ne olsun? Yoruma yaz!",
+      "search": "milky way night",
+      "highlight": [
+        "Sıradaki",
+        "Yoruma"
+      ]
+    }
+  ],
+  "post_caption": "Yıldızlar neden göz kırpıyor? ✨ Suçlu yıldızlar değil!\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #uzay #yıldızlar #bilim #ilginçbilgiler #keşfet #neden"
+}

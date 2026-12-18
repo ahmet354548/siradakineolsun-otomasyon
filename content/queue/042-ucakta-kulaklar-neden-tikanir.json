@@ -1,0 +1,118 @@
+{
+  "id": "042-ucakta-kulaklar-neden-tikanir",
+  "template": "explainer",
+  "hook_lines": [
+    "UÇAKTA KULAKLAR",
+    "*NEDEN",
+    "*TIKANIR?"
+  ],
+  "source": "Kaynak: Mayo Clinic, CDC",
+  "scenes": [
+    {
+      "say": "Uçakta kulaklarımız neden tıkanır?",
+      "search": "airplane passenger window",
+      "highlight": [
+        "tıkanır"
+      ]
+    },
+    {
+      "say": "Sebep, hava basıncının hızla değişmesi.",
+      "search": "airplane takeoff",
+      "highlight": [
+        "basıncının"
+      ]
+    },
+    {
+      "say": "Kabin içi, iki bin metre civarı bir dağ tepesi gibidir.",
+      "show": "Kabin içi, 2.000 metre civarı bir dağ tepesi gibidir.",
+      "search": "mountain top view",
+      "highlight": [
+        "2.000"
+      ],
+      "callout": {
+        "big": "~2.000 M",
+        "small": "KABİN YÜKSEKLİĞİ",
+        "color": [
+          90,
+          190,
+          255
+        ]
+      }
+    },
+    {
+      "say": "Kulak zarının arkasında havayla dolu orta kulak var.",
+      "search": "ear close up",
+      "highlight": [
+        "orta"
+      ]
+    },
+    {
+      "say": "Orayı boğaza östaki borusu bağlar.",
+      "search": "human ear",
+      "highlight": [
+        "östaki"
+      ],
+      "chip": "ÖSTAKİ BORUSU"
+    },
+    {
+      "say": "Bu boru kurşun kalem ucu kadar incedir.",
+      "search": "pencil tip",
+      "highlight": [
+        "incedir"
+      ]
+    },
+    {
+      "say": "Basınç çok hızlı değişince boru yetişemez.",
+      "search": "airplane descending",
+      "highlight": [
+        "yetişemez"
+      ]
+    },
+    {
+      "say": "Kulak zarı gerilir, kulak dolu gibi hissedilir.",
+      "search": "person holding ear",
+      "highlight": [
+        "dolu"
+      ]
+    },
+    {
+      "say": "Genelde inişte daha çok hissedilir.",
+      "search": "airplane landing",
+      "highlight": [
+        "inişte"
+      ]
+    },
+    {
+      "say": "Yutkunmak, esnemek ya da sakız çiğnemek boruyu açar.",
+      "search": "chewing gum",
+      "highlight": [
+        "sakız"
+      ],
+      "callout": {
+        "big": "SAKIZ ÇİĞNE",
+        "small": "YA DA ESNE",
+        "color": [
+          255,
+          200,
+          60
+        ]
+      }
+    },
+    {
+      "say": "O tanıdık pıt sesi, basıncın eşitlendiğini gösterir.",
+      "search": "airplane window clouds",
+      "highlight": [
+        "pıt"
+      ]
+    },
+    {
+      "say": "Sıradaki ne olsun? Yoruma yaz!",
+      "search": "airplane wing clouds",
+      "highlight": [
+        "Sıradaki",
+        "Yoruma"
+      ]
+    }
+  ],
+  "post_caption": "Uçakta kulakların neden tıkanıyor? ✈️👂 Çözümü çok basit!\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #uçak #seyahat #insanvücudu #ilginçbilgiler #keşfet #neden"
+}

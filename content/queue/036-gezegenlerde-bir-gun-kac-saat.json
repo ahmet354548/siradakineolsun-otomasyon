@@ -1,0 +1,123 @@
+{
+  "id": "036-gezegenlerde-bir-gun-kac-saat",
+  "template": "ranking",
+  "visual": "bar",
+  "header": "GEZEGENLERDE BİR GÜN",
+  "title": [
+    "GEZEGENLERDE",
+    "BİR GÜN",
+    "KAÇ SAAT?"
+  ],
+  "unit": "saat",
+  "metric_label": "BİR GÜNÜN UZUNLUĞU (DÜNYA SAATİ)",
+  "reference": {
+    "label": "Merkür",
+    "value": 4223
+  },
+  "intro_say": "Gezegenlerde bir gün kaç saat sürer? Birincisi inanılmaz.",
+  "items": [
+    {
+      "rank": 8,
+      "name": "Jüpiter",
+      "value": 10,
+      "place": "Gaz devi",
+      "color": [
+        220,
+        170,
+        120
+      ],
+      "say": "Sekizinci, Jüpiter. Bir gün yalnızca on saat."
+    },
+    {
+      "rank": 7,
+      "name": "Satürn",
+      "value": 11,
+      "place": "Gaz devi",
+      "color": [
+        230,
+        200,
+        130
+      ],
+      "say": "Yedinci, Satürn. Yaklaşık on bir saat."
+    },
+    {
+      "rank": 6,
+      "name": "Neptün",
+      "value": 16,
+      "place": "Buz devi",
+      "color": [
+        80,
+        120,
+        230
+      ],
+      "say": "Altıncı, Neptün. On altı saat."
+    },
+    {
+      "rank": 5,
+      "name": "Uranüs",
+      "value": 17,
+      "place": "Buz devi",
+      "color": [
+        120,
+        210,
+        220
+      ],
+      "say": "Beşinci, Uranüs. On yedi saat, üstelik ters döner."
+    },
+    {
+      "rank": 4,
+      "name": "Dünya",
+      "value": 24,
+      "place": "Kayalık gezegen",
+      "color": [
+        80,
+        150,
+        230
+      ],
+      "say": "Dördüncü, Dünya. Yirmi dört saat."
+    },
+    {
+      "rank": 3,
+      "name": "Mars",
+      "value": 25,
+      "place": "Kayalık gezegen",
+      "color": [
+        220,
+        100,
+        70
+      ],
+      "say": "Üçüncü, Mars. Dünya'dan yaklaşık kırk dakika uzun."
+    },
+    {
+      "rank": 2,
+      "name": "Venüs",
+      "value": 2802,
+      "place": "Kayalık gezegen",
+      "color": [
+        230,
+        180,
+        100
+      ],
+      "say": "İkinci, Venüs. Bir günü yüz on yedi Dünya günü!"
+    },
+    {
+      "rank": 1,
+      "name": "Merkür",
+      "value": 4223,
+      "place": "Kayalık gezegen",
+      "color": [
+        170,
+        160,
+        150
+      ],
+      "say": "Ve birinci, Merkür. Bir günü yüz yetmiş altı Dünya günü!"
+    }
+  ],
+  "outro": {
+    "top": "MERKÜR'DE 1 GÜN:",
+    "big": "176 GÜN",
+    "sub": "Bir gün doğumundan diğerine geçen süre.",
+    "say": "Merkür'de bir gün, Dünya'nın yüz yetmiş altı günü kadar sürer. Sıradaki ne olsun? Yoruma yaz!"
+  },
+  "post_caption": "Gezegenlerde bir gün kaç saat? 🪐 Birincisi aylar sürüyor!\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #uzay #gezegenler #nasa #ilginçbilgiler #keşfet #top10"
+}

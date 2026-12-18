@@ -1,0 +1,120 @@
+{
+  "id": "037-baykuslar-basini-nasil-cevirir",
+  "template": "explainer",
+  "hook_lines": [
+    "BAYKUŞLAR",
+    "*BAŞINI NASIL",
+    "*BU KADAR ÇEVİRİR?"
+  ],
+  "source": "Kaynak: Johns Hopkins Üniversitesi, Science (2013)",
+  "scenes": [
+    {
+      "say": "Baykuşlar başını nasıl bu kadar çevirebilir?",
+      "search": "owl turning head",
+      "highlight": [
+        "çevirebilir"
+      ]
+    },
+    {
+      "say": "Bir baykuş başını iki yüz yetmiş dereceye kadar döndürür.",
+      "show": "Bir baykuş başını 270 dereceye kadar döndürür.",
+      "search": "owl looking back",
+      "highlight": [
+        "270"
+      ],
+      "callout": {
+        "big": "270°",
+        "small": "BAŞ DÖNÜŞÜ",
+        "color": [
+          255,
+          200,
+          60
+        ]
+      }
+    },
+    {
+      "say": "Çünkü gözleri tüp şeklindedir ve yerinden oynamaz.",
+      "search": "owl eyes close up",
+      "highlight": [
+        "oynamaz"
+      ]
+    },
+    {
+      "say": "Etrafını görmek için başını çevirmek zorundadır.",
+      "search": "owl on branch",
+      "highlight": [
+        "zorundadır"
+      ]
+    },
+    {
+      "say": "İnsanın boynunda yedi omur vardır.",
+      "show": "İnsanın boynunda 7 omur vardır.",
+      "search": "human neck",
+      "highlight": [
+        "7"
+      ]
+    },
+    {
+      "say": "Baykuşun boynunda ise tam on dört omur var.",
+      "show": "Baykuşun boynunda ise tam 14 omur var.",
+      "search": "barn owl",
+      "highlight": [
+        "14"
+      ],
+      "callout": {
+        "big": "14 OMUR",
+        "small": "İNSANDA 7",
+        "color": [
+          120,
+          220,
+          160
+        ]
+      }
+    },
+    {
+      "say": "Peki bu kadar dönünce damarlar neden ezilmez?",
+      "search": "snowy owl",
+      "highlight": [
+        "damarlar"
+      ]
+    },
+    {
+      "say": "Damarların geçtiği kemik delikleri çok geniştir.",
+      "search": "owl skeleton",
+      "highlight": [
+        "geniştir"
+      ]
+    },
+    {
+      "say": "Çenenin altında küçük kan depoları bulunur.",
+      "search": "great horned owl",
+      "highlight": [
+        "depoları"
+      ]
+    },
+    {
+      "say": "Böylece beyne ve gözlere kan akmaya devam eder.",
+      "search": "owl face close up",
+      "highlight": [
+        "akmaya"
+      ]
+    },
+    {
+      "say": "Bu sırrı iki bin on üçte Johns Hopkins'li bilim insanları çözdü.",
+      "show": "Bu sırrı 2013'te Johns Hopkins'li bilim insanları çözdü.",
+      "search": "owl night",
+      "highlight": [
+        "2013'te"
+      ]
+    },
+    {
+      "say": "Sıradaki ne olsun? Yoruma yaz!",
+      "search": "owl flying",
+      "highlight": [
+        "Sıradaki",
+        "Yoruma"
+      ]
+    }
+  ],
+  "post_caption": "Baykuş başını nasıl 270 derece çeviriyor? 🦉 Sırrı boynunda!\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #baykuş #hayvanlar #doğa #ilginçbilgiler #keşfet #nasıl"
+}

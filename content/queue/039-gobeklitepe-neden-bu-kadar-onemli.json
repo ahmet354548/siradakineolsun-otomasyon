@@ -1,0 +1,125 @@
+{
+  "id": "039-gobeklitepe-neden-bu-kadar-onemli",
+  "template": "explainer",
+  "hook_lines": [
+    "GÖBEKLİTEPE",
+    "*NEDEN BU KADAR",
+    "*ÖNEMLİ?"
+  ],
+  "source": "Kaynak: UNESCO, Kültür ve Turizm Bakanlığı",
+  "scenes": [
+    {
+      "say": "Göbeklitepe neden bu kadar önemli?",
+      "search": "Gobekli Tepe",
+      "highlight": [
+        "Göbeklitepe"
+      ],
+      "chip": "ŞANLIURFA"
+    },
+    {
+      "say": "Yaklaşık on bir bin beş yüz yıl önce yapıldı.",
+      "show": "Yaklaşık 11.500 yıl önce yapıldı.",
+      "search": "ancient stone pillars",
+      "highlight": [
+        "11.500"
+      ],
+      "callout": {
+        "big": "11.500 YIL",
+        "small": "ÖNCE",
+        "color": [
+          255,
+          200,
+          60
+        ]
+      }
+    },
+    {
+      "say": "Stonehenge'den altı bin yıldan fazla eski.",
+      "show": "Stonehenge'den 6.000 yıldan fazla eski.",
+      "search": "Stonehenge",
+      "highlight": [
+        "6.000"
+      ]
+    },
+    {
+      "say": "Onu çiftçiler değil, avcı toplayıcılar inşa etti.",
+      "search": "ancient stone ruins",
+      "highlight": [
+        "avcı",
+        "toplayıcılar"
+      ]
+    },
+    {
+      "say": "O dönemde tarım, çanak çömlek ve metal yoktu.",
+      "search": "stone age tools",
+      "highlight": [
+        "yoktu"
+      ]
+    },
+    {
+      "say": "Dev T şeklindeki sütunlar beş buçuk metreye ulaşır.",
+      "show": "Dev T şeklindeki sütunlar 5,5 metreye ulaşır.",
+      "search": "Gobekli Tepe pillars",
+      "highlight": [
+        "5,5"
+      ]
+    },
+    {
+      "say": "Sütunlarda tilki, yaban domuzu ve akbaba kabartmaları var.",
+      "search": "ancient stone carving animal",
+      "highlight": [
+        "kabartmaları"
+      ]
+    },
+    {
+      "say": "Alan ilk kez bin dokuz yüz altmış üçte fark edildi.",
+      "show": "Alan ilk kez 1963'te fark edildi.",
+      "search": "archaeological excavation",
+      "highlight": [
+        "1963'te"
+      ]
+    },
+    {
+      "say": "Klaus Schmidt bin dokuz yüz doksan beşte kazılara başladı.",
+      "show": "Klaus Schmidt 1995'te kazılara başladı.",
+      "search": "archaeologist digging",
+      "highlight": [
+        "1995'te"
+      ]
+    },
+    {
+      "say": "İki bin on sekizde UNESCO Dünya Mirası listesine girdi.",
+      "show": "2018'de UNESCO Dünya Mirası listesine girdi.",
+      "search": "Sanliurfa Turkey",
+      "highlight": [
+        "UNESCO"
+      ],
+      "callout": {
+        "big": "2018",
+        "small": "UNESCO DÜNYA MİRASI",
+        "color": [
+          90,
+          190,
+          255
+        ]
+      }
+    },
+    {
+      "say": "Şanlıurfa merkezine yalnızca on yedi kilometre uzakta.",
+      "show": "Şanlıurfa merkezine yalnızca 17 kilometre uzakta.",
+      "search": "Mesopotamia landscape hills",
+      "highlight": [
+        "17"
+      ]
+    },
+    {
+      "say": "Sıradaki ne olsun? Yoruma yaz!",
+      "search": "Gobekli Tepe",
+      "highlight": [
+        "Sıradaki",
+        "Yoruma"
+      ]
+    }
+  ],
+  "post_caption": "Stonehenge'den 6.000 yıl daha eski! 🗿 Göbeklitepe neden bu kadar önemli?\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #göbeklitepe #şanlıurfa #türkiye #tarih #keşfet #unesco"
+}

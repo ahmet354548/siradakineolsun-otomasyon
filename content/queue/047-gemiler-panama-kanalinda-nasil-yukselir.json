@@ -1,0 +1,122 @@
+{
+  "id": "047-gemiler-panama-kanalinda-nasil-yukselir",
+  "template": "explainer",
+  "hook_lines": [
+    "GEMİLER",
+    "*KANALDA NASIL",
+    "*YÜKSELİR?"
+  ],
+  "source": "Kaynak: Panama Kanalı İdaresi, ASME",
+  "scenes": [
+    {
+      "say": "Gemiler Panama Kanalı'nda nasıl yokuş çıkar?",
+      "search": "Panama Canal ship",
+      "highlight": [
+        "yokuş"
+      ]
+    },
+    {
+      "say": "Kanal, Atlas Okyanusu'nu Büyük Okyanus'a bağlar.",
+      "search": "Panama Canal aerial",
+      "highlight": [
+        "Atlas",
+        "Büyük"
+      ]
+    },
+    {
+      "say": "Yaklaşık seksen kilometre uzunluğundadır.",
+      "show": "Yaklaşık 80 kilometre uzunluğundadır.",
+      "search": "cargo ship canal",
+      "highlight": [
+        "80"
+      ]
+    },
+    {
+      "say": "Ortadaki Gatun Gölü, denizden yirmi altı metre yüksekte.",
+      "show": "Ortadaki Gatun Gölü, denizden 26 metre yüksekte.",
+      "search": "Gatun Lake",
+      "highlight": [
+        "26"
+      ],
+      "callout": {
+        "big": "26 METRE",
+        "small": "DENİZDEN YÜKSEK",
+        "color": [
+          90,
+          190,
+          255
+        ]
+      }
+    },
+    {
+      "say": "Gemiler oraya kanal kilidi denen havuzlarla çıkar.",
+      "search": "canal lock",
+      "highlight": [
+        "kilidi"
+      ],
+      "chip": "KANAL KİLİDİ"
+    },
+    {
+      "say": "Gemi havuza girer ve arkasındaki kapılar kapanır.",
+      "search": "canal lock gates",
+      "highlight": [
+        "kapılar"
+      ]
+    },
+    {
+      "say": "Havuz suyla dolar, gemi asansör gibi yükselir.",
+      "search": "ship in canal lock",
+      "highlight": [
+        "asansör"
+      ]
+    },
+    {
+      "say": "Hiç pompa yok, su yerçekimiyle akar.",
+      "search": "water flowing",
+      "highlight": [
+        "yerçekimiyle"
+      ]
+    },
+    {
+      "say": "Her geçişte yaklaşık iki yüz milyon litre tatlı su kullanılır.",
+      "show": "Her geçişte yaklaşık 200 milyon litre tatlı su kullanılır.",
+      "search": "freshwater lake",
+      "highlight": [
+        "200"
+      ],
+      "callout": {
+        "big": "200 MİLYON L",
+        "small": "HER GEÇİŞTE",
+        "color": [
+          120,
+          220,
+          230
+        ]
+      }
+    },
+    {
+      "say": "Gemiler üç basamakta çıkar, üç basamakta iner.",
+      "search": "Panama Canal locks",
+      "highlight": [
+        "üç"
+      ]
+    },
+    {
+      "say": "Kanal bin dokuz yüz on dörtte açıldı.",
+      "show": "Kanal 1914'te açıldı.",
+      "search": "container ship sea",
+      "highlight": [
+        "1914'te"
+      ]
+    },
+    {
+      "say": "Sıradaki ne olsun? Yoruma yaz!",
+      "search": "Panama Canal sunset",
+      "highlight": [
+        "Sıradaki",
+        "Yoruma"
+      ]
+    }
+  ],
+  "post_caption": "Gemiler kanalda nasıl yokuş çıkıyor? 🚢 Panama Kanalı'nın sırrı!\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #gemi #panamakanalı #mühendislik #ilginçbilgiler #keşfet #nasıl"
+}

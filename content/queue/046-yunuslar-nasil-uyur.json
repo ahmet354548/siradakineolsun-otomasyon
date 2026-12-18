@@ -1,0 +1,118 @@
+{
+  "id": "046-yunuslar-nasil-uyur",
+  "template": "explainer",
+  "hook_lines": [
+    "YUNUSLAR",
+    "*NASIL",
+    "*UYUR?"
+  ],
+  "source": "Kaynak: Scientific American, Teksas Üniversitesi",
+  "scenes": [
+    {
+      "say": "Yunuslar denizin ortasında nasıl uyur?",
+      "search": "dolphins swimming",
+      "highlight": [
+        "uyur"
+      ]
+    },
+    {
+      "say": "Biz uyurken nefes almayı düşünmeyiz.",
+      "search": "person sleeping",
+      "highlight": [
+        "düşünmeyiz"
+      ]
+    },
+    {
+      "say": "Ama yunuslar her nefesi bilinçli olarak alır.",
+      "search": "dolphin breathing surface",
+      "highlight": [
+        "bilinçli"
+      ]
+    },
+    {
+      "say": "Tamamen uyusalar nefes alamazlardı.",
+      "search": "dolphin underwater",
+      "highlight": [
+        "alamazlardı"
+      ]
+    },
+    {
+      "say": "Çözüm: Beyinlerinin sadece yarısı uyur.",
+      "search": "dolphin close up",
+      "highlight": [
+        "yarısı"
+      ],
+      "callout": {
+        "big": "YARIM BEYİN",
+        "small": "UYKUSU",
+        "color": [
+          90,
+          190,
+          255
+        ]
+      }
+    },
+    {
+      "say": "Diğer yarısı uyanık kalır ve nefesi yönetir.",
+      "search": "dolphin pod",
+      "highlight": [
+        "uyanık"
+      ]
+    },
+    {
+      "say": "Uyuyan tarafın karşısındaki göz kapalı kalır.",
+      "search": "dolphin eye",
+      "highlight": [
+        "kapalı"
+      ]
+    },
+    {
+      "say": "Açık göz tehlikelere ve gruba göz kulak olur.",
+      "search": "dolphins group ocean",
+      "highlight": [
+        "tehlikelere"
+      ]
+    },
+    {
+      "say": "Yaklaşık iki saat sonra beyin yarıları nöbet değiştirir.",
+      "show": "Yaklaşık 2 saat sonra beyin yarıları nöbet değiştirir.",
+      "search": "dolphin swimming slowly",
+      "highlight": [
+        "nöbet"
+      ]
+    },
+    {
+      "say": "Toplamda günde yaklaşık sekiz saat uyurlar.",
+      "show": "Toplamda günde yaklaşık 8 saat uyurlar.",
+      "search": "dolphins sunset",
+      "highlight": [
+        "8"
+      ],
+      "callout": {
+        "big": "8 SAAT",
+        "small": "GÜNLÜK UYKU",
+        "color": [
+          255,
+          200,
+          60
+        ]
+      }
+    },
+    {
+      "say": "Bazen su yüzeyinde kütük gibi hareketsiz dinlenirler.",
+      "search": "dolphin resting surface",
+      "highlight": [
+        "kütük"
+      ]
+    },
+    {
+      "say": "Sıradaki ne olsun? Yoruma yaz!",
+      "search": "dolphins jumping",
+      "highlight": [
+        "Sıradaki",
+        "Yoruma"
+      ]
+    }
+  ],
+  "post_caption": "Yunuslar nasıl uyuyor? 🐬 Beyninin sadece yarısı!\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #yunus #hayvanlar #deniz #ilginçbilgiler #keşfet #nasıl"
+}

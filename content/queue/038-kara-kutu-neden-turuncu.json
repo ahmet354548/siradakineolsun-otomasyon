@@ -1,0 +1,113 @@
+{
+  "id": "038-kara-kutu-neden-turuncu",
+  "template": "explainer",
+  "hook_lines": [
+    "KARA KUTU",
+    "*ASLINDA",
+    "*TURUNCU!"
+  ],
+  "source": "Kaynak: NTSB, ATSB",
+  "scenes": [
+    {
+      "say": "Uçaklardaki kara kutu aslında neden turuncu?",
+      "search": "airplane flying sky",
+      "highlight": [
+        "turuncu"
+      ]
+    },
+    {
+      "say": "Adı kara kutu ama parlak turuncuya boyanır.",
+      "search": "orange device",
+      "highlight": [
+        "parlak"
+      ]
+    },
+    {
+      "say": "Amaç, gerektiğinde kolayca bulunabilmesi.",
+      "search": "aircraft hangar",
+      "highlight": [
+        "kolayca"
+      ]
+    },
+    {
+      "say": "İçinde iki cihaz var: ses ve uçuş verisi kaydedici.",
+      "search": "cockpit pilots",
+      "highlight": [
+        "ses",
+        "uçuş"
+      ],
+      "chip": "CVR + FDR"
+    },
+    {
+      "say": "Ses kaydedici kokpitteki konuşmaları kaydeder.",
+      "search": "airplane cockpit",
+      "highlight": [
+        "konuşmaları"
+      ]
+    },
+    {
+      "say": "Veri kaydedici hız, irtifa ve yön bilgilerini tutar.",
+      "search": "cockpit instruments",
+      "highlight": [
+        "irtifa"
+      ]
+    },
+    {
+      "say": "Uçağın en sağlam yeri olan kuyruğa yerleştirilir.",
+      "search": "airplane tail",
+      "highlight": [
+        "kuyruğa"
+      ]
+    },
+    {
+      "say": "Yerçekiminin üç bin dört yüz katı darbeye dayanır.",
+      "show": "Yerçekiminin 3.400 katı darbeye dayanır.",
+      "search": "airplane landing runway",
+      "highlight": [
+        "3.400"
+      ],
+      "callout": {
+        "big": "3.400 G",
+        "small": "DARBE DAYANIMI",
+        "color": [
+          255,
+          150,
+          60
+        ]
+      }
+    },
+    {
+      "say": "Bin yüz derecelik ateşe bir saat dayanır.",
+      "show": "1.100 derecelik ateşe 1 saat dayanır.",
+      "search": "fire flames",
+      "highlight": [
+        "1.100"
+      ],
+      "callout": {
+        "big": "1.100°C",
+        "small": "1 SAAT ATEŞ",
+        "color": [
+          255,
+          90,
+          70
+        ]
+      }
+    },
+    {
+      "say": "Suya düşerse sinyal yayarak yerini bildirir.",
+      "search": "deep ocean underwater",
+      "highlight": [
+        "sinyal"
+      ]
+    },
+    {
+      "say": "Sıradaki ne olsun? Yoruma yaz!",
+      "search": "airplane sunset",
+      "highlight": [
+        "Sıradaki",
+        "Yoruma"
+      ]
+    }
+  ],
+  "post_caption": "Kara kutu aslında kara değil! 🟧 Peki neden turuncu?\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #uçak #havacılık #teknoloji #ilginçbilgiler #keşfet #neden"
+}

@@ -1,0 +1,117 @@
+{
+  "id": "041-denizaltilar-nasil-dalar",
+  "template": "explainer",
+  "hook_lines": [
+    "DENİZALTILAR",
+    "*NASIL DALAR,",
+    "*NASIL ÇIKAR?"
+  ],
+  "source": "Kaynak: OpenStax (Rice Üniversitesi), PBS NOVA",
+  "scenes": [
+    {
+      "say": "Denizaltılar nasıl dalıp yeniden yüzeye çıkar?",
+      "search": "submarine ocean surface",
+      "highlight": [
+        "dalıp"
+      ]
+    },
+    {
+      "say": "Sır, balast tankı denen büyük depolarda.",
+      "search": "submarine hull",
+      "highlight": [
+        "balast"
+      ],
+      "chip": "BALAST TANKI"
+    },
+    {
+      "say": "Yüzeydeyken bu tanklar havayla doludur.",
+      "search": "submarine at sea",
+      "highlight": [
+        "havayla"
+      ]
+    },
+    {
+      "say": "Denizaltı sudan hafif olur ve yüzer.",
+      "search": "submarine harbor",
+      "highlight": [
+        "yüzer"
+      ]
+    },
+    {
+      "say": "Dalmak için vanalar açılır, tanklara su dolar.",
+      "search": "water rushing",
+      "highlight": [
+        "dolar"
+      ]
+    },
+    {
+      "say": "Denizaltı ağırlaşır ve batmaya başlar.",
+      "search": "submarine diving underwater",
+      "highlight": [
+        "batmaya"
+      ]
+    },
+    {
+      "say": "Küçük kanatçıklar burnu aşağı ya da yukarı yönlendirir.",
+      "search": "submarine underwater",
+      "highlight": [
+        "kanatçıklar"
+      ]
+    },
+    {
+      "say": "Ayar tanklarıyla istenen derinlikte sabit kalır.",
+      "search": "deep blue ocean",
+      "highlight": [
+        "sabit"
+      ]
+    },
+    {
+      "say": "Çıkmak için basınçlı hava suyu dışarı atar.",
+      "search": "air bubbles underwater",
+      "highlight": [
+        "basınçlı"
+      ],
+      "callout": {
+        "big": "HAVA İÇERİ",
+        "small": "SU DIŞARI",
+        "color": [
+          90,
+          190,
+          255
+        ]
+      }
+    },
+    {
+      "say": "Denizaltı yeniden hafifler ve yüzeye çıkar.",
+      "search": "submarine surfacing",
+      "highlight": [
+        "hafifler"
+      ]
+    },
+    {
+      "say": "Hepsinin temelinde Arşimet prensibi var.",
+      "search": "ocean waves",
+      "highlight": [
+        "Arşimet"
+      ],
+      "callout": {
+        "big": "ARŞİMET",
+        "small": "KALDIRMA KUVVETİ",
+        "color": [
+          255,
+          200,
+          60
+        ]
+      }
+    },
+    {
+      "say": "Sıradaki ne olsun? Yoruma yaz!",
+      "search": "submarine sunset",
+      "highlight": [
+        "Sıradaki",
+        "Yoruma"
+      ]
+    }
+  ],
+  "post_caption": "Koca denizaltı nasıl batıp yeniden çıkıyor? 🌊 Cevap çok basit!\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #denizaltı #gemi #mühendislik #ilginçbilgiler #keşfet #nasıl"
+}
