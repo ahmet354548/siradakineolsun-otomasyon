@@ -8,8 +8,9 @@ Komutlar:
   python src/youtube.py exchange KOD                # giriş kodunu token'a çevir ve şifreli kaydet
   python src/youtube.py check                       # bağlantıyı test et (kanal adını yazar)
   python src/youtube.py upload video.mp4 metin.txt  # videoyu YouTube'a yükle
+  python src/youtube.py backlog [--dry]             # sıradaki eski videoyu yükle
 """
-import json, os, re, subprocess, sys, time, urllib.parse, urllib.request
+import json, os, re, subprocess, sys, tempfile, time, urllib.parse, urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ENC = os.path.join(ROOT, "secrets", "youtube.enc")
@@ -20,6 +21,7 @@ SCOPES = "https://www.googleapis.com/auth/youtube.upload https://www.googleapis.
 TOKEN_URL = "https://oauth2.googleapis.com/token"
 API = "https://www.googleapis.com/youtube/v3"
 UPLOAD = "https://www.googleapis.com/upload/youtube/v3/videos"
+RAW = "https://raw.githubusercontent.com/ahmet354548/siradakineolsun-otomasyon/videolar/videos"
 PRIVACY = os.environ.get("YT_PRIVACY", "public")  # public / unlisted / private
 
 
@@ -95,7 +97,9 @@ def metadata(video, caption_file):
     body = re.sub(r"\s*#\w+", "", caption).strip()
     first = next((l for l in body.splitlines() if l.strip()), "") or vid.split("-", 1)[-1].replace("-", " ").capitalize()
     title = re.sub(r"[<>]", "", first).strip()
-    if len(title) > 90: title = title[:89].rstrip() + "…"
+    if len(title) > 90:  # önce tam cümlede kes, olmazsa üç nokta
+        cut = [m.end() for m in re.finditer(r"[?!.](?=\s)", title) if 15 <= m.end() <= 90]
+        title = title[:cut[-1]] if cut else title[:89].rstrip() + "…"
     title += " #Shorts"
     desc = body
     if topic.get("source"): desc += "\n\n📚 " + topic["source"]
@@ -127,9 +131,54 @@ def upload(video, caption_file=None):
             if e.code >= 500 and attempt < 2: print("  tekrar deneniyor:", e.code); time.sleep(10); continue
             raise SystemExit(f"YouTube yükleme hatası ({e.code}): {msg}")
     st = res.get("status", {})
+    if not res.get("id"): raise SystemExit(f"YouTube video kimliği dönmedi: {res}")
     print(f"YouTube'a yüklendi ✓ https://youtube.com/shorts/{res['id']}  (durum: {st.get('privacyStatus')})")
     if PRIVACY == "public" and st.get("privacyStatus") != "public":
         print("::warning::Video herkese açık kaydedilmedi. YouTube Studio'da videonun görünürlüğünü ve kanal ayarlarını kontrol et.")
+    return res["id"]
+
+
+def channel_titles():
+    """Kanaldaki tüm yüklemelerin başlıkları (aynı videoyu iki kez yüklememek için)."""
+    h = {"Authorization": f"Bearer {fresh_access()}"}
+    ch = http("GET", f"{API}/channels?part=contentDetails&mine=true", headers=h)
+    if not ch.get("items"): raise SystemExit("Kanal bulunamadı, yükleme yapılmadı")
+    pl = ch["items"][0]["contentDetails"]["relatedPlaylists"]["uploads"]
+    titles, page = set(), ""
+    while True:
+        r = http("GET", f"{API}/playlistItems?part=snippet&maxResults=50&playlistId={pl}&pageToken={page}", headers=h)
+        titles |= {i["snippet"]["title"].strip() for i in r.get("items", [])}
+        page = r.get("nextPageToken", "")
+        if not page: return titles
+
+
+def backlog(dry=False):
+    """content/youtube_eski.json listesinden sıradaki TEK eski videoyu yükler."""
+    path = os.path.join(ROOT, "content", "youtube_eski.json")
+    st = json.load(open(path, encoding="utf-8"))
+    def save():
+        with open(path, "w", encoding="utf-8") as f: json.dump(st, f, ensure_ascii=False, indent=1)
+    titles = channel_titles()
+    print("Kanaldaki video sayısı:", len(titles))
+    with tempfile.TemporaryDirectory() as tmp:
+        while st["bekleyen"]:
+            vid = st["bekleyen"][0]
+            files = []
+            for ext in ("txt", "mp4"):
+                dst = os.path.join(tmp, f"{vid}.{ext}")
+                if ext == "mp4":
+                    title = metadata(dst, files[0])["snippet"]["title"]
+                    if title in titles:
+                        print("Zaten kanalda, atlanıyor:", title); break
+                urllib.request.urlretrieve(f"{RAW}/{vid}.{ext}", dst); files.append(dst)
+            else:
+                if dry: print("DENEME, yüklenmedi:", vid, "|", title, "|", os.path.getsize(files[1]), "bayt"); return
+                yid = upload(files[1], files[0])
+                st["bekleyen"].pop(0); st["yuklenen"][vid] = yid; save()
+                print("Kalan eski video:", len(st["bekleyen"])); return
+            st["bekleyen"].pop(0); st["yuklenen"][vid] = "zaten-kanalda"
+            if not dry: save()
+    print("Eski videoların hepsi tamamlandı.")
 
 
 if __name__ == "__main__":
@@ -139,4 +188,5 @@ if __name__ == "__main__":
     elif cmd == "exchange": exchange(urllib.parse.unquote(sys.argv[2].strip())); print("YouTube bağlandı ✓")
     elif cmd == "check": check()
     elif cmd == "upload": upload(sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else None)
+    elif cmd == "backlog": backlog("--dry" in sys.argv)
     else: print(__doc__)

@@ -1,0 +1,57 @@
+name: YouTube eski videolar
+
+# Eski videoları günde 3 tane, en eskiden başlayarak yükler. Liste: content/youtube_eski.json
+# Liste bitince kendini kapatır.
+on:
+  schedule:
+    - cron: "17 7 * * *"    # 10:17 TR
+    - cron: "43 12 * * *"   # 15:43 TR
+    - cron: "7 15 * * *"    # 18:07 TR
+  workflow_dispatch:
+    inputs:
+      deneme:
+        description: "Deneme (yükleme yapma, sadece sıradakini göster)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: youtube-eski
+  cancel-in-progress: false
+
+jobs:
+  yukle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Deneme
+        if: inputs.deneme == true
+        run: python3 src/youtube.py backlog --dry
+      - name: Sıradaki eski videoyu yükle
+        if: inputs.deneme != true
+        run: python3 src/youtube.py backlog
+      - name: Listeyi kaydet
+        if: inputs.deneme != true
+        run: |
+          git config user.name "siradakineolsun-bot"
+          git config user.email "siradakineolsun-bot@users.noreply.github.com"
+          git add content/youtube_eski.json
+          git diff --cached --quiet && exit 0
+          git commit -q -m "YouTube: eski video yüklendi"
+          for i in 1 2 3 4 5; do git pull --rebase -q origin main && git push -q && exit 0; sleep 5; done
+          exit 1
+      - name: Bittiyse kendini kapat
+        if: inputs.deneme != true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$(jq '.bekleyen|length' content/youtube_eski.json)" = "0" ]; then gh workflow disable youtube-eski.yml; fi
