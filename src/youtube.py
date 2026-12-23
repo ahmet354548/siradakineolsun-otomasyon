@@ -138,7 +138,7 @@ def upload(video, caption_file=None):
     return res["id"]
 
 
-def channel_titles():
+def channel_titles(show=False):
     """Kanaldaki tüm yüklemelerin başlıkları (aynı videoyu iki kez yüklememek için)."""
     h = {"Authorization": f"Bearer {fresh_access()}"}
     ch = http("GET", f"{API}/channels?part=contentDetails&mine=true", headers=h)
@@ -146,8 +146,12 @@ def channel_titles():
     pl = ch["items"][0]["contentDetails"]["relatedPlaylists"]["uploads"]
     titles, page = set(), ""
     while True:
-        r = http("GET", f"{API}/playlistItems?part=snippet&maxResults=50&playlistId={pl}&pageToken={page}", headers=h)
+        r = http("GET", f"{API}/playlistItems?part=snippet,status&maxResults=50&playlistId={pl}&pageToken={page}", headers=h)
         titles |= {i["snippet"]["title"].strip() for i in r.get("items", [])}
+        if show:  # kayıtlar herkese açık: gizli videoların başlığını yazma
+            for i in r.get("items", []):
+                pub = i.get("status", {}).get("privacyStatus") == "public"
+                print("  -", i["snippet"]["publishedAt"][:16], i["snippet"]["title"] if pub else "(herkese açık değil)")
         page = r.get("nextPageToken", "")
         if not page: return titles
 
@@ -158,7 +162,7 @@ def backlog(dry=False):
     st = json.load(open(path, encoding="utf-8"))
     def save():
         with open(path, "w", encoding="utf-8") as f: json.dump(st, f, ensure_ascii=False, indent=1)
-    titles = channel_titles()
+    titles = channel_titles(show=dry)
     print("Kanaldaki video sayısı:", len(titles))
     with tempfile.TemporaryDirectory() as tmp:
         while st["bekleyen"]:
