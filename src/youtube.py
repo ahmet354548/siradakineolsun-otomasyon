@@ -129,7 +129,7 @@ def upload(video, caption_file=None):
     st = res.get("status", {})
     print(f"YouTube'a yüklendi ✓ https://youtube.com/shorts/{res['id']}  (durum: {st.get('privacyStatus')})")
     if PRIVACY == "public" and st.get("privacyStatus") != "public":
-        print("::warning::Video gizli olarak kaydedildi. Google API projesi denetimden geçene kadar YouTube bunu otomatik yapar.")
+        print("::warning::Video herkese açık kaydedilmedi. YouTube Studio'da videonun görünürlüğünü ve kanal ayarlarını kontrol et.")
 
 
 if __name__ == "__main__":
