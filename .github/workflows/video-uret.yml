@@ -8,7 +8,7 @@ on:
         type: boolean
         default: true
       paylas:
-        description: "Instagram'a paylaş + TikTok'a taslak gönder"
+        description: "Instagram + YouTube'a paylaş, TikTok'a taslak gönder"
         type: boolean
         default: false
       dosya:
@@ -104,6 +104,12 @@ jobs:
           TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
           TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
         run: python src/tiktok.py upload "/tmp/pub/${VIDEO_FILE}" || echo "::warning::TikTok gönderimi başarısız"
+      - name: YouTube'a yükle
+        if: env.BOS != 'true' && env.PAYLAS == 'true' && hashFiles('secrets/youtube.enc') != ''
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+        run: python src/youtube.py upload "/tmp/pub/${VIDEO_FILE}" "$CAPTION_FILE" || echo "::warning::YouTube yüklemesi başarısız"
       - name: Kuyruğu ve token dosyasını güncelle
         if: env.BOS != 'true'
         run: |
