@@ -99,12 +99,28 @@ def verify(text, wav):
     import difflib
     try:
         segs, _ = _asr().transcribe(wav, language="tr", beam_size=1, vad_filter=False)
+        segs = list(segs)
         heard = " ".join(sg.text for sg in segs)
+        lp = min([sg.avg_logprob for sg in segs], default=0.0)
     except Exception as e:
-        print("  ASR hata:", e); return 1.0, ""
+        print("  ASR hata:", e); return 1.0, "", 0.0
     a, b = _letters(text), _letters(heard)
-    if not a: return 1.0, heard
-    return difflib.SequenceMatcher(None, a, b).ratio(), heard
+    if not a: return 1.0, heard, lp
+    return difflib.SequenceMatcher(None, a, b).ratio(), heard, lp
+
+def roughness(wav):
+    """Pürüz ölçüsü: sesli kısımlarda 5 kHz üstü enerji oranı (dB) ve ani sıçramalar."""
+    import numpy as np
+    with wave.open(wav) as wf:
+        sr = wf.getframerate(); x = np.frombuffer(wf.readframes(wf.getnframes()), dtype=np.int16).astype(np.float32) / 32768
+    fr = int(0.03 * sr)
+    if len(x) < fr * 4: return -99.0, 0.0
+    F = x[: len(x) // fr * fr].reshape(-1, fr)
+    e = (F ** 2).mean(1); voiced = e > np.percentile(e, 50)
+    S = np.abs(np.fft.rfft(F * np.hanning(fr), axis=1)) ** 2; f = np.fft.rfftfreq(fr, 1 / sr)
+    hf = 10 * np.log10(S[voiced][:, f > 5000].sum(1) / (S[voiced].sum(1) + 1e-12) + 1e-12)
+    jumps = float((np.abs(np.diff(x)) > 0.25).mean() * 1000)
+    return float(np.percentile(hf, 90)), jumps
 
 def synthesize_clone(text, out_base, speed=1.0, sr=44100, exaggeration=None, cfg_weight=None, temperature=None, denoise=None):
     import torchaudio as ta
@@ -139,14 +155,21 @@ def synthesize_clone(text, out_base, speed=1.0, sr=44100, exaggeration=None, cfg
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", raw, "-af", af, "-ac", "1", "-ar", str(sr), wav], check=True)
         if not check:
             best = (1.0, None); break
-        score, heard = verify(text, wav)
-        print(f"  kontrol {attempt + 1}: benzerlik {score:.2f} | duyulan: {heard[:70]}")
-        if best is None or score > best[0]:
-            best = (score, attempt); shutil.copy(wav, wav + ".best")
-        if score >= thr: break
+        score, heard, lp = verify(text, wav)
+        hf90, jumps = roughness(wav) if cfg.get("strict", False) else (-99.0, 0.0)
+        if cfg.get("strict", False) and "base_hf" not in _CLONE:
+            _CLONE["base_hf"] = roughness(_ref_path())[0]  # kendi kaydının tiz seviyesi = temiz referans
+            print(f"  referans tiz90: {_CLONE['base_hf']:.1f} dB")
+        hf_lim = _CLONE.get("base_hf", -36.0) + cfg.get("hf_margin_db", 8.0)
+        rough = cfg.get("strict", False) and (lp < cfg.get("min_logprob", -0.55) or hf90 > hf_lim or jumps > cfg.get("max_jumps", 0.3))
+        total = score - (0.15 if rough else 0.0)
+        print(f"  kontrol {attempt + 1}: benzerlik {score:.2f} güven {lp:.2f} tiz90 {hf90:.1f}dB sıçrama {jumps:.2f} {'PÜRÜZLÜ' if rough else 'temiz'} | {heard[:60]}")
+        if best is None or total > best[0]:
+            best = (total, attempt); shutil.copy(wav, wav + ".best")
+        if score >= thr and not rough: break
     if check:
         shutil.copy(wav + ".best", wav)
-        if best[0] < thr - 0.15:  # klon başaramadı: bu cümleyi temiz Microsoft sesiyle oku
+        if best[0] < thr - 0.15 and not cfg.get("strict", False) or best[0] < thr - 0.2:  # klon başaramadı: bu cümleyi temiz Microsoft sesiyle oku
             print("  klon başarısız, yedek sese geçiliyor")
             return synthesize(text, out_base + "_ms", voice=cfg.get("fallback_voice", "tr-TR-AhmetNeural"), rate="+8%", sr=sr)
     dur = _probe_duration(wav)

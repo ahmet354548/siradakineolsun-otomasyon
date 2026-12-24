@@ -1,9 +1,9 @@
 {
   "account": "@siradakineolsun",
-  "voice": "clone",
-  "rate": "+0%",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+8%",
   "fps": 30,
-  "music": null,
+  "music": "generated",
   "instagram_user_id": "17841478279117035",
   "instagram_username": "siradakineolsun1",
   "clone": {
@@ -11,6 +11,10 @@
     "cfg_weight": 0.5,
     "temperature": 0.55,
     "denoise": false,
-    "verify": true
+    "verify": true,
+    "strict": true,
+    "min_logprob": -0.55,
+    "max_jumps": 0.3,
+    "hf_margin_db": 8.0
   }
 }

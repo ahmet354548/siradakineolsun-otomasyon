@@ -176,6 +176,10 @@ def build(data, path, dry=False, keep_queue=False):
                         "acompressor=threshold=-22dB:ratio=2:attack=15:release=200,loudnorm=I=-16:TP=-2:LRA=11",
                         "-ar", str(sr), clean], check=True)
         voice_wav = clean
+    if CFG.get("music") == "generated":  # telifsiz, kodla üretilen fon müziği
+        import music, zlib
+        mixed = os.path.join(work, "voice_music.wav")
+        voice_wav = music.mix(voice_wav, mixed, seed=zlib.crc32(vid.encode()) % 10000)
 
     # 2) klipler
     used = set(); clips = []

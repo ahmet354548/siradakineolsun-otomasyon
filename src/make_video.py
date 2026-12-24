@@ -343,6 +343,10 @@ def build(path, dry=False, keep_queue=False):
                         "acompressor=threshold=-22dB:ratio=2:attack=15:release=200,loudnorm=I=-16:TP=-2:LRA=11",
                         "-ar", str(sr), clean], check=True)
         voice_wav = clean
+    if CFG.get("music") == "generated":  # telifsiz, kodla üretilen fon müziği
+        import music, zlib
+        mixed = os.path.join(work, "voice_music.wav")
+        voice_wav = music.mix(voice_wav, mixed, seed=zlib.crc32(vid.encode()) % 10000)
 
     # 2) kareler
     chunks = build_chunks(words)
@@ -350,7 +354,7 @@ def build(path, dry=False, keep_queue=False):
     music = CFG.get("music")
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
            "-r", str(FPS), "-i", "-", "-i", voice_wav]
-    if music and os.path.exists(os.path.join(ROOT, music)):
+    if music and music != "generated" and os.path.exists(os.path.join(ROOT, music)):
         cmd += ["-stream_loop", "-1", "-i", os.path.join(ROOT, music), "-filter_complex",
                 "[2:a]volume=0.12[m];[1:a][m]amix=inputs=2:duration=first[a]", "-map", "0:v", "-map", "[a]"]
     else:
