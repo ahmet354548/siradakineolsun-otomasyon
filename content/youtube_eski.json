@@ -1,6 +1,5 @@
 {
  "bekleyen": [
-  "001-dunyanin-en-yuksek-10-dagi",
   "002-gezegenlerin-buyukluk-sirasi",
   "003-dunyanin-en-yuksek-10-binasi",
   "004-yuzolcumu-en-buyuk-10-ulke",
@@ -41,5 +40,7 @@
   "040-dunyanin-en-buyuk-10-colu",
   "041-denizaltilar-nasil-dalar"
  ],
- "yuklenen": {}
+ "yuklenen": {
+  "001-dunyanin-en-yuksek-10-dagi": "0eR4Whainv4"
+ }
 }
