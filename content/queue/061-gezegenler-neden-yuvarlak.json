@@ -1,0 +1,118 @@
+{
+  "id": "061-gezegenler-neden-yuvarlak",
+  "template": "explainer",
+  "hook_lines": [
+    "GEZEGENLER",
+    "*NEDEN",
+    "*YUVARLAK?"
+  ],
+  "source": "Kaynak: NASA Space Place, Scientific American",
+  "scenes": [
+    {
+      "say": "Neden hiç küp ya da üçgen gezegen yok?",
+      "search": "planets solar system",
+      "highlight": [
+        "küp"
+      ]
+    },
+    {
+      "say": "Sebebi yerçekimi.",
+      "search": "earth from space",
+      "highlight": [
+        "yerçekimi"
+      ]
+    },
+    {
+      "say": "Yerçekimi her şeyi merkeze doğru çeker.",
+      "search": "planet rotating",
+      "highlight": [
+        "merkeze"
+      ]
+    },
+    {
+      "say": "Hem de her yönden eşit şekilde.",
+      "search": "jupiter planet",
+      "highlight": [
+        "eşit"
+      ]
+    },
+    {
+      "say": "Çıkıntılar aşağı çekilir, çukurlar dolar.",
+      "search": "mountains aerial",
+      "highlight": [
+        "Çıkıntılar"
+      ]
+    },
+    {
+      "say": "Sonunda ortaya en dengeli şekil çıkar: küre.",
+      "search": "glass sphere",
+      "highlight": [
+        "küre"
+      ],
+      "callout": {
+        "big": "KÜRE",
+        "small": "EN DENGELİ ŞEKİL",
+        "color": [
+          90,
+          190,
+          255
+        ]
+      }
+    },
+    {
+      "say": "Küçük cisimlerde çekim bu işe yetmez.",
+      "search": "asteroid",
+      "highlight": [
+        "yetmez"
+      ]
+    },
+    {
+      "say": "Yirmi kilometrelik asteroitler patates gibi şekilsiz kalır.",
+      "show": "20 kilometrelik asteroitler patates gibi şekilsiz kalır.",
+      "search": "potato",
+      "highlight": [
+        "patates"
+      ]
+    },
+    {
+      "say": "Dönen gezegenler ise ortadan biraz şişer.",
+      "search": "saturn planet",
+      "highlight": [
+        "şişer"
+      ]
+    },
+    {
+      "say": "Satürn ortadan yüzde on bir kadar daha kalındır.",
+      "show": "Satürn ortadan %11 kadar daha kalındır.",
+      "search": "saturn rings",
+      "highlight": [
+        "%11"
+      ],
+      "callout": {
+        "big": "%11",
+        "small": "SATÜRN'ÜN ŞİŞKİNLİĞİ",
+        "color": [
+          255,
+          200,
+          60
+        ]
+      }
+    },
+    {
+      "say": "Dünya'da bu fark sadece binde üç.",
+      "search": "blue planet earth",
+      "highlight": [
+        "binde"
+      ]
+    },
+    {
+      "say": "Sıradaki ne olsun? Yoruma yaz!",
+      "search": "planets space",
+      "highlight": [
+        "Sıradaki",
+        "Yoruma"
+      ]
+    }
+  ],
+  "post_caption": "Neden hiç küp şeklinde gezegen yok? 🪐\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #gezegen #uzay #astronomi #bilim #yerçekimi #keşfet"
+}

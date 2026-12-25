@@ -1,0 +1,110 @@
+{
+  "id": "048-buz-neden-suda-yuzer",
+  "template": "explainer",
+  "hook_lines": [
+    "BUZ",
+    "*NEDEN SUDA",
+    "*YÜZER?"
+  ],
+  "source": "Kaynak: HyperPhysics (GSU), Texas Üniversitesi",
+  "scenes": [
+    {
+      "say": "Buz katı ama neden suyun dibine batmaz?",
+      "search": "ice cubes in water glass",
+      "highlight": [
+        "batmaz"
+      ]
+    },
+    {
+      "say": "Çoğu madde katılaşınca sıkışır ve yoğunlaşır.",
+      "search": "metal casting",
+      "highlight": [
+        "sıkışır"
+      ]
+    },
+    {
+      "say": "Su ise tam tersini yapar: donunca genleşir.",
+      "search": "water freezing",
+      "highlight": [
+        "genleşir"
+      ]
+    },
+    {
+      "say": "Su molekülleri hidrojen bağlarıyla birbirine tutunur.",
+      "search": "water molecules",
+      "highlight": [
+        "hidrojen"
+      ],
+      "chip": "HİDROJEN BAĞI"
+    },
+    {
+      "say": "Donarken altıgen ve boşluklu bir kafes kurarlar.",
+      "search": "snowflake macro",
+      "highlight": [
+        "altıgen"
+      ]
+    },
+    {
+      "say": "Bu boşluklar yüzünden buz, sudan yaklaşık yüzde dokuz daha hafiftir.",
+      "show": "Bu boşluklar yüzünden buz, sudan yaklaşık %9 daha hafiftir.",
+      "search": "ice floating",
+      "highlight": [
+        "%9"
+      ],
+      "callout": {
+        "big": "%9",
+        "small": "DAHA HAFİF",
+        "color": [
+          90,
+          190,
+          255
+        ]
+      }
+    },
+    {
+      "say": "Daha hafif olan da yüzer.",
+      "search": "iceberg ocean",
+      "highlight": [
+        "yüzer"
+      ]
+    },
+    {
+      "say": "Su en yoğun hâline yaklaşık dört derecede ulaşır.",
+      "show": "Su en yoğun hâline yaklaşık 4 °C'de ulaşır.",
+      "search": "thermometer cold",
+      "highlight": [
+        "4"
+      ]
+    },
+    {
+      "say": "Bu yüzden göller yukarıdan aşağı doğru donar.",
+      "search": "frozen lake",
+      "highlight": [
+        "yukarıdan"
+      ]
+    },
+    {
+      "say": "Buzun altında su sıvı kalır, balıklar yaşamaya devam eder.",
+      "search": "fish under ice",
+      "highlight": [
+        "balıklar"
+      ]
+    },
+    {
+      "say": "Buz batsaydı göller dipten donar, hayat zorlaşırdı.",
+      "search": "winter lake landscape",
+      "highlight": [
+        "dipten"
+      ]
+    },
+    {
+      "say": "Sıradaki ne olsun? Yoruma yaz!",
+      "search": "ice crystals",
+      "highlight": [
+        "Sıradaki",
+        "Yoruma"
+      ]
+    }
+  ],
+  "post_caption": "Buz neden suda yüzer? 🧊 Suyun tuhaf bir sırrı var!\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #buz #su #bilim #fizik #ilginçbilgiler #keşfet"
+}

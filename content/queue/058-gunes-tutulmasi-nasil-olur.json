@@ -1,0 +1,113 @@
+{
+  "id": "058-gunes-tutulmasi-nasil-olur",
+  "template": "explainer",
+  "hook_lines": [
+    "GÜNEŞ TUTULMASI",
+    "*NASIL",
+    "*OLUR?"
+  ],
+  "source": "Kaynak: NASA, UCAR",
+  "scenes": [
+    {
+      "say": "Minik Ay koca Güneş'i nasıl tamamen kapatır?",
+      "search": "solar eclipse",
+      "highlight": [
+        "kapatır"
+      ]
+    },
+    {
+      "say": "Güneş, Ay'dan yaklaşık dört yüz kat büyüktür.",
+      "show": "Güneş, Ay'dan yaklaşık 400 kat büyüktür.",
+      "search": "sun surface",
+      "highlight": [
+        "400"
+      ]
+    },
+    {
+      "say": "Ama bize yaklaşık dört yüz kat daha uzaktır.",
+      "show": "Ama bize yaklaşık 400 kat daha uzaktır.",
+      "search": "moon night",
+      "highlight": [
+        "uzaktır"
+      ],
+      "callout": {
+        "big": "400×",
+        "small": "BÜYÜK VE UZAK",
+        "color": [
+          255,
+          200,
+          60
+        ]
+      }
+    },
+    {
+      "say": "Bu yüzden gökyüzünde neredeyse aynı boyda görünürler.",
+      "search": "sun and moon sky",
+      "highlight": [
+        "aynı"
+      ]
+    },
+    {
+      "say": "Ay, Dünya ile Güneş'in arasına girince gölgesi düşer.",
+      "search": "eclipse shadow",
+      "highlight": [
+        "gölgesi"
+      ]
+    },
+    {
+      "say": "Tam tutulmada Güneş'in dış atmosferi korona görünür.",
+      "search": "solar corona",
+      "highlight": [
+        "korona"
+      ],
+      "chip": "KORONA"
+    },
+    {
+      "say": "Tam tutulma en fazla yedi buçuk dakika sürebilir.",
+      "show": "Tam tutulma en fazla 7,5 dakika sürebilir.",
+      "search": "eclipse watching",
+      "highlight": [
+        "7,5"
+      ]
+    },
+    {
+      "say": "Peki neden her ay olmuyor?",
+      "search": "crescent moon",
+      "highlight": [
+        "her"
+      ]
+    },
+    {
+      "say": "Ay'ın yörüngesi yaklaşık beş derece eğik.",
+      "show": "Ay'ın yörüngesi yaklaşık 5° eğik.",
+      "search": "moon orbit",
+      "highlight": [
+        "5"
+      ]
+    },
+    {
+      "say": "Dünyada bir yerde ortalama on sekiz ayda bir tam tutulma olur.",
+      "show": "Dünyada bir yerde ortalama 18 ayda bir tam tutulma olur.",
+      "search": "people eclipse glasses",
+      "highlight": [
+        "18"
+      ]
+    },
+    {
+      "say": "Güneş'e asla korumasız gözle bakma!",
+      "search": "eclipse glasses",
+      "highlight": [
+        "asla"
+      ]
+    },
+    {
+      "say": "Sıradaki ne olsun? Yoruma yaz!",
+      "search": "total solar eclipse",
+      "highlight": [
+        "Sıradaki",
+        "Yoruma"
+      ]
+    }
+  ],
+  "post_caption": "Minik Ay koca Güneş'i nasıl kapatıyor? 🌑 Tesadüf mü dersin!\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #güneştutulması #uzay #astronomi #güneş #ay #keşfet"
+}

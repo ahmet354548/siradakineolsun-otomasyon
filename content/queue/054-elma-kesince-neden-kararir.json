@@ -1,0 +1,117 @@
+{
+  "id": "054-elma-kesince-neden-kararir",
+  "template": "explainer",
+  "hook_lines": [
+    "ELMA KESİNCE",
+    "*NEDEN",
+    "*KARARIR?"
+  ],
+  "source": "Kaynak: Wisconsin-Madison Üniversitesi, Scientific American",
+  "scenes": [
+    {
+      "say": "Kestiğin elma birkaç dakikada neden kararır?",
+      "search": "sliced apple",
+      "highlight": [
+        "kararır"
+      ]
+    },
+    {
+      "say": "Bıçak elmanın hücrelerini parçalar.",
+      "search": "knife cutting apple",
+      "highlight": [
+        "hücrelerini"
+      ]
+    },
+    {
+      "say": "Hücrelerde saklı bir enzim serbest kalır.",
+      "search": "apple close up",
+      "highlight": [
+        "enzim"
+      ]
+    },
+    {
+      "say": "Adı polifenol oksidaz.",
+      "search": "science laboratory",
+      "highlight": [
+        "polifenol"
+      ],
+      "chip": "POLİFENOL OKSİDAZ"
+    },
+    {
+      "say": "Bu enzim havadaki oksijenle buluşur.",
+      "search": "fresh air apple tree",
+      "highlight": [
+        "oksijenle"
+      ],
+      "callout": {
+        "big": "O₂",
+        "small": "OKSİJEN",
+        "color": [
+          90,
+          190,
+          255
+        ]
+      }
+    },
+    {
+      "say": "Elmadaki polifenolleri kahverengi bir pigmente çevirir.",
+      "search": "brown apple",
+      "highlight": [
+        "kahverengi"
+      ]
+    },
+    {
+      "say": "Bu pigmentler melaninler ailesindendir.",
+      "search": "apple slices browning",
+      "highlight": [
+        "melaninler"
+      ]
+    },
+    {
+      "say": "Bilim insanları bunun bir savunma tepkisi olduğunu düşünüyor.",
+      "search": "apple orchard",
+      "highlight": [
+        "savunma"
+      ]
+    },
+    {
+      "say": "Peki nasıl önlenir? Limon suyu sürebilirsin.",
+      "search": "lemon juice",
+      "highlight": [
+        "Limon"
+      ],
+      "callout": {
+        "big": "LİMON",
+        "small": "KARARMAYI YAVAŞLATIR",
+        "color": [
+          255,
+          200,
+          60
+        ]
+      }
+    },
+    {
+      "say": "Asit ve antioksidanlar enzimi yavaşlatır.",
+      "search": "lemon slices",
+      "highlight": [
+        "yavaşlatır"
+      ]
+    },
+    {
+      "say": "Şeker şurubu da oksijenin girişini azaltır.",
+      "search": "honey syrup",
+      "highlight": [
+        "şurubu"
+      ]
+    },
+    {
+      "say": "Sıradaki ne olsun? Yoruma yaz!",
+      "search": "red apples",
+      "highlight": [
+        "Sıradaki",
+        "Yoruma"
+      ]
+    }
+  ],
+  "post_caption": "Elma kesince neden kararıyor? 🍎 Suçlu bir enzim!\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #elma #mutfak #bilim #ilginçbilgiler #mutfaksırları #keşfet"
+}

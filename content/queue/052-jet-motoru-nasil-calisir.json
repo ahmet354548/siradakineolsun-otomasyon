@@ -1,0 +1,102 @@
+{
+  "id": "052-jet-motoru-nasil-calisir",
+  "template": "explainer",
+  "hook_lines": [
+    "JET MOTORU",
+    "*NASIL",
+    "*ÇALIŞIR?"
+  ],
+  "source": "Kaynak: NASA Glenn Araştırma Merkezi",
+  "scenes": [
+    {
+      "say": "Dev uçakları jet motoru nasıl uçurur?",
+      "search": "jet engine airplane",
+      "highlight": [
+        "jet"
+      ]
+    },
+    {
+      "say": "Önce öndeki dev fan havayı içeri emer.",
+      "search": "jet engine fan close up",
+      "highlight": [
+        "emer"
+      ]
+    },
+    {
+      "say": "Kompresör bu havayı sıkıştırıp basıncını artırır.",
+      "search": "turbine blades",
+      "highlight": [
+        "sıkıştırıp"
+      ],
+      "chip": "KOMPRESÖR"
+    },
+    {
+      "say": "Sıkışan havaya yakıt püskürtülür ve ateşlenir.",
+      "search": "fire flame burner",
+      "highlight": [
+        "ateşlenir"
+      ]
+    },
+    {
+      "say": "Oluşan sıcak gazlar büyük bir hızla genleşir.",
+      "search": "jet engine exhaust",
+      "highlight": [
+        "genleşir"
+      ]
+    },
+    {
+      "say": "Gazlar türbini döndürür, türbin de kompresörü.",
+      "search": "turbine spinning",
+      "highlight": [
+        "türbini"
+      ]
+    },
+    {
+      "say": "Sonra gaz motorun arkasından fışkırır.",
+      "search": "airplane takeoff",
+      "highlight": [
+        "fışkırır"
+      ]
+    },
+    {
+      "say": "Gaz geriye gidince uçak ileri itilir.",
+      "search": "airplane flying sky",
+      "highlight": [
+        "ileri"
+      ],
+      "callout": {
+        "big": "ETKİ = TEPKİ",
+        "small": "NEWTON'UN 3. YASASI",
+        "color": [
+          255,
+          200,
+          60
+        ]
+      }
+    },
+    {
+      "say": "Yolcu uçaklarında havanın çoğu çekirdeğin etrafından geçer.",
+      "search": "airliner engine",
+      "highlight": [
+        "etrafından"
+      ]
+    },
+    {
+      "say": "Turbojet motorun patentini Frank Whittle bin dokuz yüz otuzda aldı.",
+      "show": "Turbojet motorun patentini Frank Whittle 1930'da aldı.",
+      "search": "vintage airplane",
+      "highlight": [
+        "1930'da"
+      ]
+    },
+    {
+      "say": "Sıradaki ne olsun? Yoruma yaz!",
+      "search": "airplane sunset",
+      "highlight": [
+        "Sıradaki",
+        "Yoruma"
+      ]
+    }
+  ],
+  "post_caption": "Jet motoru nasıl çalışır? ✈️ Em, sıkıştır, yak, üfle!\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #uçak #havacılık #jetmotoru #mühendislik #nasıl #keşfet"
+}

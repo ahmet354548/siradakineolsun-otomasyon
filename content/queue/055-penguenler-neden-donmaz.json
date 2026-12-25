@@ -1,0 +1,120 @@
+{
+  "id": "055-penguenler-neden-donmaz",
+  "template": "explainer",
+  "hook_lines": [
+    "PENGUENLER",
+    "*NEDEN",
+    "*DONMAZ?"
+  ],
+  "source": "Kaynak: Avustralya Antarktika Dairesi, WWF",
+  "scenes": [
+    {
+      "say": "İmparator penguenler buzların üstünde neden donmaz?",
+      "search": "emperor penguins",
+      "highlight": [
+        "donmaz"
+      ]
+    },
+    {
+      "say": "Antarktika'da sıcaklık eksi elli dereceye iner.",
+      "show": "Antarktika'da sıcaklık -50 °C'ye iner.",
+      "search": "antarctica ice",
+      "highlight": [
+        "-50"
+      ],
+      "callout": {
+        "big": "-50 °C",
+        "small": "ANTARKTİKA KIŞI",
+        "color": [
+          90,
+          190,
+          255
+        ]
+      }
+    },
+    {
+      "say": "Rüzgâr saatte iki yüz kilometreye ulaşabilir.",
+      "show": "Rüzgâr saatte 200 km'ye ulaşabilir.",
+      "search": "blizzard snow",
+      "highlight": [
+        "200"
+      ]
+    },
+    {
+      "say": "İlk silahları kat kat sık tüyleri.",
+      "search": "penguin feathers close up",
+      "highlight": [
+        "tüyleri"
+      ]
+    },
+    {
+      "say": "Derilerinin altında da kalın bir yağ tabakası var.",
+      "search": "penguin colony",
+      "highlight": [
+        "yağ"
+      ]
+    },
+    {
+      "say": "Asıl sır ise birbirlerine sokulmaları.",
+      "search": "penguins huddle",
+      "highlight": [
+        "sokulmaları"
+      ],
+      "chip": "SOKULMA"
+    },
+    {
+      "say": "Binlerce penguen sıkışarak ısı kaybını yarıya indirir.",
+      "search": "penguin group",
+      "highlight": [
+        "yarıya"
+      ]
+    },
+    {
+      "say": "Grubun içi yirmi dört dereceye kadar ısınabilir.",
+      "show": "Grubun içi +24 °C'ye kadar ısınabilir.",
+      "search": "penguins together",
+      "highlight": [
+        "+24"
+      ],
+      "callout": {
+        "big": "+24 °C",
+        "small": "GRUBUN İÇİ",
+        "color": [
+          255,
+          200,
+          60
+        ]
+      }
+    },
+    {
+      "say": "Sırayla dışarı çıkıp içeri girerek nöbet tutarlar.",
+      "search": "penguins walking",
+      "highlight": [
+        "nöbet"
+      ]
+    },
+    {
+      "say": "Ayaklarına giden kan yolda soğur, ısı boşa gitmez.",
+      "search": "penguin feet ice",
+      "highlight": [
+        "kan"
+      ]
+    },
+    {
+      "say": "Ayaklarındaki özel yağlar da donmayı önler.",
+      "search": "penguin standing",
+      "highlight": [
+        "özel"
+      ]
+    },
+    {
+      "say": "Sıradaki ne olsun? Yoruma yaz!",
+      "search": "penguin chick",
+      "highlight": [
+        "Sıradaki",
+        "Yoruma"
+      ]
+    }
+  ],
+  "post_caption": "Penguenler eksi 50 derecede neden donmaz? 🐧\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #penguen #antarktika #hayvanlar #doğa #ilginçbilgiler #keşfet"
+}

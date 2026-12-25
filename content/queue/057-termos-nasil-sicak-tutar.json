@@ -1,0 +1,110 @@
+{
+  "id": "057-termos-nasil-sicak-tutar",
+  "template": "explainer",
+  "hook_lines": [
+    "TERMOS",
+    "*NASIL SICAK",
+    "*TUTAR?"
+  ],
+  "source": "Kaynak: Royal Institution, Vikipedi",
+  "scenes": [
+    {
+      "say": "Termos çayını saatlerce nasıl sıcak tutar?",
+      "search": "thermos tea",
+      "highlight": [
+        "sıcak"
+      ]
+    },
+    {
+      "say": "Isı üç yolla kaçar: iletim, taşınım ve ışıma.",
+      "search": "steam hot drink",
+      "highlight": [
+        "üç"
+      ]
+    },
+    {
+      "say": "Termosun iç içe geçmiş iki duvarı vardır.",
+      "search": "vacuum flask",
+      "highlight": [
+        "iki"
+      ],
+      "chip": "ÇİFT DUVAR"
+    },
+    {
+      "say": "Duvarların arasındaki havası boşaltılmıştır.",
+      "search": "stainless steel bottle",
+      "highlight": [
+        "boşaltılmıştır"
+      ],
+      "callout": {
+        "big": "VAKUM",
+        "small": "HAVASIZ BOŞLUK",
+        "color": [
+          90,
+          190,
+          255
+        ]
+      }
+    },
+    {
+      "say": "Hava olmayınca ısı iletimle ve taşınımla geçemez.",
+      "search": "empty glass",
+      "highlight": [
+        "geçemez"
+      ]
+    },
+    {
+      "say": "Gümüş kaplı yüzeyler ışımayı geri yansıtır.",
+      "search": "mirror reflection",
+      "highlight": [
+        "yansıtır"
+      ]
+    },
+    {
+      "say": "Isının en çok kaçtığı yer ağız ve kapak kısmıdır.",
+      "search": "bottle cap",
+      "highlight": [
+        "kapak"
+      ]
+    },
+    {
+      "say": "Aynı yöntem soğuk içecekleri de soğuk tutar.",
+      "search": "iced drink",
+      "highlight": [
+        "soğuk"
+      ]
+    },
+    {
+      "say": "Termosu bin sekiz yüz doksan ikide James Dewar icat etti.",
+      "show": "Termosu 1892'de James Dewar icat etti.",
+      "search": "old laboratory",
+      "highlight": [
+        "1892'de"
+      ]
+    },
+    {
+      "say": "Amacı sıvılaştırılmış gazları soğuk saklamaktı.",
+      "search": "liquid nitrogen",
+      "highlight": [
+        "gazları"
+      ]
+    },
+    {
+      "say": "Bin dokuz yüz dörtte iki Alman cam ustası onu ticari ürüne çevirdi.",
+      "show": "1904'te iki Alman cam ustası onu ticari ürüne çevirdi.",
+      "search": "glassblower",
+      "highlight": [
+        "1904'te"
+      ]
+    },
+    {
+      "say": "Sıradaki ne olsun? Yoruma yaz!",
+      "search": "tea cup steam",
+      "highlight": [
+        "Sıradaki",
+        "Yoruma"
+      ]
+    }
+  ],
+  "post_caption": "Termos çayını saatlerce nasıl sıcak tutuyor? ☕\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #termos #çay #bilim #fizik #icatlar #keşfet"
+}

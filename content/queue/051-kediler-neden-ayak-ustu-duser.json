@@ -1,0 +1,111 @@
+{
+  "id": "051-kediler-neden-ayak-ustu-duser",
+  "template": "explainer",
+  "hook_lines": [
+    "KEDİLER",
+    "*NEDEN AYAK",
+    "*ÜSTÜ DÜŞER?"
+  ],
+  "source": "Kaynak: Vikipedi (kedi doğrulma refleksi)",
+  "scenes": [
+    {
+      "say": "Kediler düşerken neden hep ayak üstü iner?",
+      "search": "cat jumping",
+      "highlight": [
+        "ayak"
+      ]
+    },
+    {
+      "say": "Bunun adı doğrulma refleksi.",
+      "search": "cat portrait",
+      "highlight": [
+        "refleksi"
+      ],
+      "chip": "DOĞRULMA REFLEKSİ"
+    },
+    {
+      "say": "Yavru kedilerde üç dört haftalıkken ortaya çıkar.",
+      "show": "Yavru kedilerde 3-4 haftalıkken ortaya çıkar.",
+      "search": "kitten playing",
+      "highlight": [
+        "3-4"
+      ]
+    },
+    {
+      "say": "Altı ile dokuz hafta arasında kusursuz hâle gelir.",
+      "show": "6-9 hafta arasında kusursuz hâle gelir.",
+      "search": "kittens",
+      "highlight": [
+        "6-9"
+      ]
+    },
+    {
+      "say": "Sırrı, son derece esnek omurgaları.",
+      "search": "cat stretching",
+      "highlight": [
+        "esnek"
+      ]
+    },
+    {
+      "say": "Üstelik işlevsel bir köprücük kemikleri yok.",
+      "search": "cat walking",
+      "highlight": [
+        "köprücük"
+      ]
+    },
+    {
+      "say": "Düşerken gövdelerini ortadan büker.",
+      "search": "cat in air",
+      "highlight": [
+        "büker"
+      ]
+    },
+    {
+      "say": "Ön yarı doksan dereceye kadar döner, arka yarı çok az.",
+      "show": "Ön yarı 90°'ye kadar döner, arka yarı çok az.",
+      "search": "cat twisting",
+      "highlight": [
+        "90°'ye"
+      ],
+      "callout": {
+        "big": "90°",
+        "small": "ÖN GÖVDE DÖNÜŞÜ",
+        "color": [
+          255,
+          200,
+          60
+        ]
+      }
+    },
+    {
+      "say": "Bu hareketi tekrarlayıp tamamen ters dönerler.",
+      "search": "cat landing",
+      "highlight": [
+        "ters"
+      ]
+    },
+    {
+      "say": "Kuyruk yardımcı olur ama kuyruksuz kediler de yapabilir.",
+      "search": "cat tail",
+      "highlight": [
+        "kuyruksuz"
+      ]
+    },
+    {
+      "say": "Yine de yüksekten düşmek kediler için tehlikelidir.",
+      "search": "cat on balcony",
+      "highlight": [
+        "tehlikelidir"
+      ]
+    },
+    {
+      "say": "Sıradaki ne olsun? Yoruma yaz!",
+      "search": "cute cat",
+      "highlight": [
+        "Sıradaki",
+        "Yoruma"
+      ]
+    }
+  ],
+  "post_caption": "Kediler neden hep ayak üstü düşer? 🐱 Omurgalarının sırrı!\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #kedi #kediler #hayvanlar #ilginçbilgiler #bilim #keşfet"
+}

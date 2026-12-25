@@ -1,0 +1,110 @@
+{
+  "id": "053-istanbul-bogazinda-akinti-neden-iki-yonlu",
+  "template": "explainer",
+  "hook_lines": [
+    "İSTANBUL BOĞAZI'NDA",
+    "*İKİ TERS",
+    "*AKINTI!"
+  ],
+  "source": "Kaynak: Karadeniz Çevre Programı, Oceanography dergisi",
+  "scenes": [
+    {
+      "say": "İstanbul Boğazı'nda su aynı anda iki yöne akar!",
+      "search": "Bosphorus Istanbul",
+      "highlight": [
+        "iki"
+      ]
+    },
+    {
+      "say": "Üstte Karadeniz'den Marmara'ya doğru bir akıntı var.",
+      "search": "Bosphorus bridge",
+      "highlight": [
+        "Karadeniz'den"
+      ]
+    },
+    {
+      "say": "Altta ise Marmara'dan Karadeniz'e ters bir akıntı.",
+      "search": "underwater sea",
+      "highlight": [
+        "ters"
+      ],
+      "chip": "ALT AKINTI"
+    },
+    {
+      "say": "Sebebi tuzluluk farkı.",
+      "search": "sea salt",
+      "highlight": [
+        "tuzluluk"
+      ]
+    },
+    {
+      "say": "Karadeniz'e çok sayıda nehir dökülür, suyu az tuzludur.",
+      "search": "Black Sea coast",
+      "highlight": [
+        "nehir"
+      ]
+    },
+    {
+      "say": "Yüzey suyunun her kilosunda on sekiz gram kadar tuz var.",
+      "show": "Yüzey suyunun her kilosunda 18 gram kadar tuz var.",
+      "search": "sea waves",
+      "highlight": [
+        "18"
+      ]
+    },
+    {
+      "say": "Akdeniz kökenli suda bu oran iki katına çıkar.",
+      "search": "Mediterranean sea",
+      "highlight": [
+        "iki"
+      ],
+      "callout": {
+        "big": "2 KAT",
+        "small": "DAHA TUZLU",
+        "color": [
+          120,
+          220,
+          230
+        ]
+      }
+    },
+    {
+      "say": "Tuzlu su ağırdır, dipten Karadeniz'e süzülür.",
+      "search": "deep blue water",
+      "highlight": [
+        "ağırdır"
+      ]
+    },
+    {
+      "say": "Hafif ve tatlıya yakın su ise üstten Marmara'ya akar.",
+      "search": "ferry Istanbul",
+      "highlight": [
+        "üstten"
+      ]
+    },
+    {
+      "say": "Bunu ilk açıklayan Luigi Marsigli oldu.",
+      "search": "old map",
+      "highlight": [
+        "Marsigli"
+      ]
+    },
+    {
+      "say": "Bin altı yüz seksen birde basit bir kutuyla deneyini yayımladı.",
+      "show": "1681'de basit bir kutuyla deneyini yayımladı.",
+      "search": "glass box water",
+      "highlight": [
+        "1681'de"
+      ]
+    },
+    {
+      "say": "Sıradaki ne olsun? Yoruma yaz!",
+      "search": "Istanbul sunset",
+      "highlight": [
+        "Sıradaki",
+        "Yoruma"
+      ]
+    }
+  ],
+  "post_caption": "İstanbul Boğazı'nda su aynı anda iki yöne akıyor! 🌊\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #istanbul #istanbulboğazı #deniz #türkiye #ilginçbilgiler #keşfet"
+}

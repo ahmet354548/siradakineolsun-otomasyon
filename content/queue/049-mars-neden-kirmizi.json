@@ -1,0 +1,117 @@
+{
+  "id": "049-mars-neden-kirmizi",
+  "template": "explainer",
+  "hook_lines": [
+    "MARS",
+    "*NEDEN",
+    "*KIRMIZI?"
+  ],
+  "source": "Kaynak: NASA, ESA (2025)",
+  "scenes": [
+    {
+      "say": "Mars'a neden Kızıl Gezegen denir?",
+      "search": "mars planet",
+      "highlight": [
+        "Kızıl"
+      ]
+    },
+    {
+      "say": "Gece gökyüzünde bile kırmızımsı parlar.",
+      "search": "night sky stars",
+      "highlight": [
+        "kırmızımsı"
+      ]
+    },
+    {
+      "say": "Sebebi tanıdık bir şey: pas!",
+      "search": "rusty metal",
+      "highlight": [
+        "pas"
+      ],
+      "callout": {
+        "big": "PAS",
+        "small": "DEMİR OKSİT",
+        "color": [
+          255,
+          110,
+          90
+        ]
+      }
+    },
+    {
+      "say": "Mars'ın kayalarındaki demir mineralleri paslanmış.",
+      "search": "red rocks desert",
+      "highlight": [
+        "demir"
+      ]
+    },
+    {
+      "say": "Bu pas, demir oksit adı verilen kırmızı bir tozdur.",
+      "search": "red dust",
+      "highlight": [
+        "oksit"
+      ]
+    },
+    {
+      "say": "Rüzgârlar bu tozu bütün gezegene yaymış.",
+      "search": "dust storm",
+      "highlight": [
+        "Rüzgârlar"
+      ]
+    },
+    {
+      "say": "Bu yüzden Mars'ın yüzeyi baştan sona kızıl görünür.",
+      "search": "mars surface",
+      "highlight": [
+        "kızıl"
+      ]
+    },
+    {
+      "say": "Yeni bir çalışma tozda ferrihidrit buldu.",
+      "search": "laboratory scientist",
+      "highlight": [
+        "ferrihidrit"
+      ]
+    },
+    {
+      "say": "Bu mineral serin su varken hızla oluşur.",
+      "search": "cold water stream",
+      "highlight": [
+        "su"
+      ]
+    },
+    {
+      "say": "Yani Mars bir zamanlar suya sahip olmuş olabilir.",
+      "search": "mars rover",
+      "highlight": [
+        "suya"
+      ],
+      "callout": {
+        "big": "SU İZİ",
+        "small": "ESKİ MARS",
+        "color": [
+          90,
+          190,
+          255
+        ]
+      }
+    },
+    {
+      "say": "Çalışma iki bin yirmi beşte yayımlandı.",
+      "show": "Çalışma 2025'te yayımlandı.",
+      "search": "space telescope",
+      "highlight": [
+        "2025'te"
+      ]
+    },
+    {
+      "say": "Sıradaki ne olsun? Yoruma yaz!",
+      "search": "mars planet space",
+      "highlight": [
+        "Sıradaki",
+        "Yoruma"
+      ]
+    }
+  ],
+  "post_caption": "Mars neden kırmızı? 🔴 Cevap: koca bir gezegen dolusu pas!\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #mars #uzay #astronomi #bilim #nasa #keşfet"
+}

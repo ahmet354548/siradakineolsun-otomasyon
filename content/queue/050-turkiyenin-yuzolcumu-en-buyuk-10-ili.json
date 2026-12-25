@@ -1,0 +1,147 @@
+{
+  "id": "050-turkiyenin-yuzolcumu-en-buyuk-10-ili",
+  "template": "ranking",
+  "visual": "bar",
+  "header": "YÜZÖLÇÜMÜ EN BÜYÜK 10 İL",
+  "title": [
+    "TÜRKİYE'NİN",
+    "EN BÜYÜK",
+    "10 İLİ"
+  ],
+  "unit": "km²",
+  "metric_label": "YÜZÖLÇÜMÜ (YAKLAŞIK)",
+  "reference": {
+    "label": "Konya",
+    "value": 40838
+  },
+  "intro_say": "Türkiye'nin yüzölçümü en büyük on ili. Bakalım senin ilin listede mi?",
+  "items": [
+    {
+      "rank": 10,
+      "name": "Diyarbakır",
+      "value": 15168,
+      "place": "Güneydoğu Anadolu",
+      "color": [
+        200,
+        120,
+        90
+      ],
+      "say": "Onuncu, Diyarbakır. On beş bin kilometrekareyi aşar."
+    },
+    {
+      "rank": 9,
+      "name": "Mersin",
+      "value": 16010,
+      "place": "Akdeniz",
+      "color": [
+        90,
+        170,
+        220
+      ],
+      "say": "Dokuzuncu, Mersin. Akdeniz kıyısında."
+    },
+    {
+      "rank": 8,
+      "name": "Kayseri",
+      "value": 16970,
+      "place": "İç Anadolu",
+      "color": [
+        170,
+        150,
+        220
+      ],
+      "say": "Sekizinci, Kayseri. Erciyes'in şehri."
+    },
+    {
+      "rank": 7,
+      "name": "Şanlıurfa",
+      "value": 19242,
+      "place": "Güneydoğu Anadolu",
+      "color": [
+        230,
+        170,
+        90
+      ],
+      "say": "Yedinci, Şanlıurfa."
+    },
+    {
+      "rank": 6,
+      "name": "Antalya",
+      "value": 20177,
+      "place": "Akdeniz",
+      "color": [
+        80,
+        200,
+        200
+      ],
+      "say": "Altıncı, Antalya. Yirmi bin kilometrekareyi geçer."
+    },
+    {
+      "rank": 5,
+      "name": "Van",
+      "value": 20921,
+      "place": "Doğu Anadolu",
+      "color": [
+        110,
+        160,
+        240
+      ],
+      "say": "Beşinci, Van."
+    },
+    {
+      "rank": 4,
+      "name": "Erzurum",
+      "value": 25006,
+      "place": "Doğu Anadolu",
+      "color": [
+        180,
+        200,
+        230
+      ],
+      "say": "Dördüncü, Erzurum."
+    },
+    {
+      "rank": 3,
+      "name": "Ankara",
+      "value": 25632,
+      "place": "İç Anadolu",
+      "color": [
+        230,
+        90,
+        90
+      ],
+      "say": "Üçüncü, başkent Ankara."
+    },
+    {
+      "rank": 2,
+      "name": "Sivas",
+      "value": 28164,
+      "place": "İç Anadolu",
+      "color": [
+        200,
+        140,
+        200
+      ],
+      "say": "İkinci, Sivas. Yirmi sekiz bin kilometrekare."
+    },
+    {
+      "rank": 1,
+      "name": "Konya",
+      "value": 40838,
+      "place": "İç Anadolu",
+      "color": [
+        255,
+        200,
+        60
+      ],
+      "say": "Ve birinci, Konya. Kırk bin kilometrekareyi aşar."
+    }
+  ],
+  "outro": {
+    "top": "KONYA'YA SIĞAR:",
+    "big": "~50 YALOVA",
+    "sub": "En küçük il Yalova, Konya ondan yaklaşık 50 kat büyük.",
+    "say": "En küçük il Yalova. Konya ondan yaklaşık elli kat büyük. Sıradaki ne olsun? Yoruma yaz!"
+  },
+  "post_caption": "Türkiye'nin en büyük ili hangisi? 🇹🇷 Birinci açık ara önde!\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #türkiye #coğrafya #iller #ilginçbilgiler #keşfet #top10"
+}

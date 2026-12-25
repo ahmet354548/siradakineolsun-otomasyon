@@ -1,0 +1,103 @@
+{
+  "id": "056-gelgit-nasil-olusur",
+  "template": "explainer",
+  "hook_lines": [
+    "GELGİT",
+    "*NASIL",
+    "*OLUŞUR?"
+  ],
+  "source": "Kaynak: NOAA (ABD Ulusal Okyanus ve Atmosfer İdaresi)",
+  "scenes": [
+    {
+      "say": "Deniz neden günde iki kez yükselip alçalır?",
+      "search": "low tide beach",
+      "highlight": [
+        "yükselip"
+      ]
+    },
+    {
+      "say": "Bunun sorumlusu Ay.",
+      "search": "full moon night",
+      "highlight": [
+        "Ay"
+      ]
+    },
+    {
+      "say": "Ay'ın çekimi okyanusları kendine doğru şişirir.",
+      "search": "ocean waves",
+      "highlight": [
+        "şişirir"
+      ]
+    },
+    {
+      "say": "Dünya'nın tam arka tarafında da bir şişkinlik oluşur.",
+      "search": "earth from space",
+      "highlight": [
+        "arka"
+      ]
+    },
+    {
+      "say": "Dünya dönerken kıyılar bu şişkinliklerden geçer.",
+      "search": "coastline aerial",
+      "highlight": [
+        "şişkinliklerden"
+      ]
+    },
+    {
+      "say": "Böylece çoğu kıyıda günde iki kabarma, iki çekilme olur.",
+      "search": "tide coming in",
+      "highlight": [
+        "iki"
+      ],
+      "chip": "MED-CEZİR"
+    },
+    {
+      "say": "Bir tam döngü yirmi dört saat elli dakika sürer.",
+      "show": "Bir tam döngü 24 saat 50 dakika sürer.",
+      "search": "clock time lapse",
+      "highlight": [
+        "24"
+      ]
+    },
+    {
+      "say": "Güneş de gelgit yaratır ama etkisi daha küçüktür.",
+      "search": "sun over sea",
+      "highlight": [
+        "Güneş"
+      ]
+    },
+    {
+      "say": "Ay ve Güneş hizalanınca gelgitler en güçlü hâline gelir.",
+      "search": "new moon sky",
+      "highlight": [
+        "hizalanınca"
+      ]
+    },
+    {
+      "say": "Kanada'daki Fundy Körfezi'nde su on altı metre yükselebilir.",
+      "show": "Kanada'daki Fundy Körfezi'nde su 16 metre yükselebilir.",
+      "search": "Bay of Fundy",
+      "highlight": [
+        "16"
+      ],
+      "callout": {
+        "big": "16 METRE",
+        "small": "FUNDY KÖRFEZİ",
+        "color": [
+          120,
+          220,
+          230
+        ]
+      }
+    },
+    {
+      "say": "Sıradaki ne olsun? Yoruma yaz!",
+      "search": "moon over ocean",
+      "highlight": [
+        "Sıradaki",
+        "Yoruma"
+      ]
+    }
+  ],
+  "post_caption": "Deniz neden günde iki kez yükselip alçalıyor? 🌊 Suçlu: Ay!\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #gelgit #ay #deniz #okyanus #bilim #keşfet"
+}

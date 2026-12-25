@@ -1,0 +1,116 @@
+{
+  "id": "059-zurafanin-boynunda-kac-kemik-var",
+  "template": "explainer",
+  "hook_lines": [
+    "ZÜRAFANIN",
+    "*BOYNUNDA KAÇ",
+    "*KEMİK VAR?"
+  ],
+  "source": "Kaynak: San Diego Hayvanat Bahçesi, Zürafa Koruma Vakfı",
+  "scenes": [
+    {
+      "say": "Zürafanın upuzun boynunda kaç kemik var dersin?",
+      "search": "giraffe",
+      "highlight": [
+        "kaç"
+      ]
+    },
+    {
+      "say": "Cevap: sadece yedi. Tıpkı senin boynun gibi!",
+      "show": "Cevap: sadece 7. Tıpkı senin boynun gibi!",
+      "search": "giraffe neck close up",
+      "highlight": [
+        "7"
+      ],
+      "callout": {
+        "big": "7 OMUR",
+        "small": "İNSANLA AYNI",
+        "color": [
+          255,
+          200,
+          60
+        ]
+      }
+    },
+    {
+      "say": "Farkı, her omurun çok uzun olması.",
+      "search": "giraffe head",
+      "highlight": [
+        "uzun"
+      ]
+    },
+    {
+      "say": "Tek bir omur yirmi beş santimetreyi bulabilir.",
+      "show": "Tek bir omur 25 santimetreyi bulabilir.",
+      "search": "ruler measuring",
+      "highlight": [
+        "25"
+      ]
+    },
+    {
+      "say": "Boyun yaklaşık bir metre seksen uzunluğunda.",
+      "show": "Boyun yaklaşık 1,8 metre uzunluğunda.",
+      "search": "giraffe eating leaves",
+      "highlight": [
+        "1,8"
+      ]
+    },
+    {
+      "say": "Ve iki yüz yetmiş kilo kadar ağırlığında!",
+      "show": "Ve 270 kilo kadar ağırlığında!",
+      "search": "giraffe walking savanna",
+      "highlight": [
+        "270"
+      ]
+    },
+    {
+      "say": "Erkek zürafaların boyu beş buçuk metreyi bulur.",
+      "show": "Erkek zürafaların boyu 5,5 metreyi bulur.",
+      "search": "tall giraffe",
+      "highlight": [
+        "5,5"
+      ]
+    },
+    {
+      "say": "Kanı o yüksekliğe pompalayan kalp on bir kilo gelir.",
+      "show": "Kanı o yüksekliğe pompalayan kalp 11 kilo gelir.",
+      "search": "giraffe drinking water",
+      "highlight": [
+        "11"
+      ],
+      "callout": {
+        "big": "11 KG",
+        "small": "KALP",
+        "color": [
+          255,
+          110,
+          90
+        ]
+      }
+    },
+    {
+      "say": "Dilleri de yaklaşık kırk beş santimetre uzunluğunda.",
+      "show": "Dilleri de yaklaşık 45 santimetre uzunluğunda.",
+      "search": "giraffe tongue",
+      "highlight": [
+        "45"
+      ]
+    },
+    {
+      "say": "Erkekler boyunlarını birbirine savurarak dövüşür.",
+      "search": "giraffes fighting",
+      "highlight": [
+        "dövüşür"
+      ]
+    },
+    {
+      "say": "Sıradaki ne olsun? Yoruma yaz!",
+      "search": "giraffe sunset",
+      "highlight": [
+        "Sıradaki",
+        "Yoruma"
+      ]
+    }
+  ],
+  "post_caption": "Zürafanın boynunda kaç kemik var? 🦒 Cevap seni şaşırtacak!\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #zürafa #hayvanlar #doğa #vahşiyaşam #ilginçbilgiler #keşfet"
+}

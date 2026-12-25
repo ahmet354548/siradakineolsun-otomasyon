@@ -1,0 +1,100 @@
+{
+  "id": "060-ates-neden-yukari-dogru-yanar",
+  "template": "explainer",
+  "hook_lines": [
+    "ATEŞ",
+    "*NEDEN YUKARI",
+    "*DOĞRU YANAR?"
+  ],
+  "source": "Kaynak: NASA, Scientific American",
+  "scenes": [
+    {
+      "say": "Mumu ters çevirsen de alev neden yukarı bakar?",
+      "search": "candle flame",
+      "highlight": [
+        "yukarı"
+      ]
+    },
+    {
+      "say": "Alevdeki sıcak gazlar genleşir ve hafifler.",
+      "search": "fire flames",
+      "highlight": [
+        "hafifler"
+      ]
+    },
+    {
+      "say": "Hafif gazlar, sıcak hava balonu gibi yükselir.",
+      "search": "hot air balloon",
+      "highlight": [
+        "yükselir"
+      ]
+    },
+    {
+      "say": "Alttan da oksijenli taze hava gelir.",
+      "search": "campfire",
+      "highlight": [
+        "oksijenli"
+      ]
+    },
+    {
+      "say": "Bu döngü alevi damla şeklinde yukarı uzatır.",
+      "search": "candle close up",
+      "highlight": [
+        "damla"
+      ]
+    },
+    {
+      "say": "Peki yerçekimi olmayan uzayda ne olur?",
+      "search": "space station",
+      "highlight": [
+        "uzayda"
+      ]
+    },
+    {
+      "say": "Sıcak gaz yükselmez, çünkü yukarı diye bir yön yok.",
+      "search": "astronaut floating",
+      "highlight": [
+        "yükselmez"
+      ]
+    },
+    {
+      "say": "Alev top gibi yuvarlak olur.",
+      "search": "blue flame",
+      "highlight": [
+        "yuvarlak"
+      ],
+      "callout": {
+        "big": "KÜRE",
+        "small": "UZAYDA ALEV",
+        "color": [
+          90,
+          190,
+          255
+        ]
+      }
+    },
+    {
+      "say": "Üstelik is olmadığı için mavi yanar.",
+      "search": "gas stove blue flame",
+      "highlight": [
+        "mavi"
+      ]
+    },
+    {
+      "say": "NASA bu alevleri Uluslararası Uzay İstasyonu'nda inceliyor.",
+      "search": "international space station",
+      "highlight": [
+        "NASA"
+      ]
+    },
+    {
+      "say": "Sıradaki ne olsun? Yoruma yaz!",
+      "search": "fire sparks",
+      "highlight": [
+        "Sıradaki",
+        "Yoruma"
+      ]
+    }
+  ],
+  "post_caption": "Uzayda ateş nasıl yanar? 🔥 Alev yukarı değil, top gibi!\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #ateş #uzay #nasa #bilim #fizik #keşfet"
+}
