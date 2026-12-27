@@ -1,12 +1,8 @@
 name: YouTube eski videolar
 
-# Eski videoları günde 3 tane, en eskiden başlayarak yükler. Liste: content/youtube_eski.json
+# DURDURULDU (27.12.2026): eski videolar artık otomatik yüklenmiyor. Eskiden: günde 3 tane, en eskiden başlayarak yükler. Liste: content/youtube_eski.json
 # Liste bitince kendini kapatır.
 on:
-  schedule:
-    - cron: "17 7 * * *"    # 10:17 TR
-    - cron: "43 12 * * *"   # 15:43 TR
-    - cron: "7 15 * * *"    # 18:07 TR
   workflow_dispatch:
     inputs:
       deneme:
