@@ -30,7 +30,10 @@ def _fit(img):
 
 
 def _lines(data):
-    lines = data.get("hook_lines") or [data.get("title", "")]
+    lines = data.get("hook_lines") or data.get("title") or [""]
+    if isinstance(lines, str): lines = [lines]
+    if not data.get("hook_lines") and len(lines) > 1:  # sıralama şablonu: son satır sarı
+        lines = list(lines[:-1]) + ["*" + lines[-1].lstrip("*")]
     return [(l[1:], True) if l.startswith("*") else (l, False) for l in lines if l.strip()]
 
 
