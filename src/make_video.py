@@ -396,4 +396,11 @@ if __name__ == "__main__":
     a = ap.parse_args()
     path = a.file or pick_next()
     if not path: print("Kuyrukta konu yok."); sys.exit(0)
-    build(path, dry=a.dry, keep_queue=a.keep_queue)
+    data = json.load(open(path, encoding="utf-8"))
+    out = build(path, dry=a.dry, keep_queue=a.keep_queue)
+    if out and not a.dry:
+        try:
+            import cover
+            cover.render(data, out[:-4] + ".jpg", video=out)
+        except Exception as e:
+            print("::warning::Kapak üretilemedi:", e)

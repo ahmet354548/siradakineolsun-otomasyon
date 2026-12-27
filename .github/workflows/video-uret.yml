@@ -142,7 +142,8 @@ jobs:
           sleep 20
           python src/publish_instagram.py \
             --video-url "https://raw.githubusercontent.com/${{ github.repository }}/videolar/videos/${VIDEO_FILE}" \
-            --caption-file "$CAPTION_FILE"
+            --caption-file "$CAPTION_FILE" \
+            $( [ -f "/tmp/pub/${VIDEO_FILE%.mp4}.jpg" ] && echo --cover-url "https://raw.githubusercontent.com/${{ github.repository }}/videolar/videos/${VIDEO_FILE%.mp4}.jpg" )
       - name: Paylaşım metni (TikTok için kopyala)
         if: env.BOS != 'true' && env.PAYLAS == 'true'
         run: cat "$CAPTION_FILE"

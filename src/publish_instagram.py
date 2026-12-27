@@ -69,12 +69,13 @@ def find_account(token, want=os.environ.get("IG_USERNAME", "siradakineolsun1")):
 def me(token):
     return find_account(token)
 
-def publish(token, video_url, caption):
+def publish(token, video_url, caption, cover_url=None):
     info = find_account(token)
     ig_id = info["id"]
     print(f"Hesap: @{info.get('username')} (API: {info['api']})")
     c = call("POST", f"{ig_id}/media", {"media_type": "REELS", "video_url": video_url,
-                                         "caption": caption, "share_to_feed": "true", "access_token": token})
+                                         "caption": caption, "share_to_feed": "true", "access_token": token,
+                                         **({"cover_url": cover_url} if cover_url else {})})
     cid = c["id"]; print("Konteyner:", cid)
     for _ in range(60):  # en fazla ~10 dk bekle
         st = call("GET", cid, {"fields": "status_code,status", "access_token": token})
@@ -101,7 +102,7 @@ if __name__ == "__main__":
     ap.add_argument("--check", action="store_true")
     ap.add_argument("--list", action="store_true")
     ap.add_argument("--refresh", action="store_true")
-    ap.add_argument("--video-url"); ap.add_argument("--caption-file")
+    ap.add_argument("--video-url"); ap.add_argument("--caption-file"); ap.add_argument("--cover-url")
     a = ap.parse_args()
     token = os.environ.get("IG_TOKEN", "").strip()
     if not token: raise SystemExit("IG_TOKEN tanımlı değil (GitHub > Settings > Secrets > Actions)")
@@ -123,4 +124,4 @@ if __name__ == "__main__":
     if a.refresh:
         r = refresh(token); print("Token yenilendi, kalan süre (sn):", r.get("expires_in")); sys.exit(0)
     caption = open(a.caption_file, encoding="utf-8").read() if a.caption_file else ""
-    publish(token, a.video_url, caption)
+    publish(token, a.video_url, caption, a.cover_url)
