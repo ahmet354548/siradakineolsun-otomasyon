@@ -1,0 +1,158 @@
+{
+  "id": "044-anim-demo-uzay-istasyonu",
+  "template": "explainer",
+  "hook_lines": [
+    "UZAY İSTASYONU",
+    "*NEDEN",
+    "*DÜŞMEZ?"
+  ],
+  "source": "Kaynak: NASA, ESA",
+  "scenes": [
+    {
+      "say": "Uzay istasyonu neden Dünya'ya düşmez?",
+      "search": "International Space Station",
+      "highlight": [
+        "düşmez"
+      ]
+    },
+    {
+      "say": "İstasyon yaklaşık dört yüz kilometre yükseklikte.",
+      "show": "İstasyon yaklaşık 400 kilometre yükseklikte.",
+      "search": "space station orbit earth",
+      "highlight": [
+        "400"
+      ],
+      "anim": {
+        "type": "orbit",
+        "altitude": "400 KM",
+        "period": 5
+      }
+    },
+    {
+      "say": "Orada yerçekimi, yeryüzündekinin yüzde doksanı kadar.",
+      "show": "Orada yerçekimi, yeryüzündekinin %90'ı kadar.",
+      "search": "earth from space",
+      "highlight": [
+        "%90"
+      ],
+      "anim": {
+        "type": "bars",
+        "items": [
+          [
+            "YERDE",
+            100
+          ],
+          [
+            "400 KM'DE",
+            90
+          ]
+        ]
+      }
+    },
+    {
+      "say": "Yani istasyon aslında sürekli düşüyor.",
+      "search": "planet earth space",
+      "highlight": [
+        "düşüyor"
+      ],
+      "anim": {
+        "type": "fall_curve",
+        "v_label": "",
+        "g_label": "YERÇEKİMİ"
+      }
+    },
+    {
+      "say": "Ama yana doğru saatte yirmi sekiz bin kilometre hızla gidiyor.",
+      "show": "Ama yana doğru saatte 28.000 kilometre hızla gidiyor.",
+      "search": "space station flying",
+      "highlight": [
+        "28.000"
+      ],
+      "anim": {
+        "type": "fall_curve",
+        "v_label": "28.000 KM/SA",
+        "g_label": "YERÇEKİMİ"
+      }
+    },
+    {
+      "say": "Düştükçe Dünya'nın eğrisi de altından kaçıyor.",
+      "search": "earth curvature space",
+      "highlight": [
+        "eğrisi"
+      ],
+      "anim": {
+        "type": "newton",
+        "labels": [
+          "YAVAŞ",
+          "HIZLI",
+          "YETERİNCE HIZLI"
+        ]
+      }
+    },
+    {
+      "say": "Böylece hiç çarpmadan Dünya'nın etrafını dolanır.",
+      "search": "satellite orbit earth",
+      "highlight": [
+        "dolanır"
+      ],
+      "anim": {
+        "type": "orbit",
+        "period": 3.5
+      }
+    },
+    {
+      "say": "Bir turu yaklaşık doksan dakika sürer.",
+      "show": "Bir turu yaklaşık 90 dakika sürer.",
+      "search": "earth rotating space",
+      "highlight": [
+        "90"
+      ],
+      "anim": {
+        "type": "orbit",
+        "period": 4,
+        "timer_min": 90,
+        "timer_label": "BİR TUR"
+      }
+    },
+    {
+      "say": "Günde on altı kez gün doğumu görür.",
+      "show": "Günde 16 kez gün doğumu görür.",
+      "search": "sunrise from space",
+      "highlight": [
+        "16"
+      ],
+      "anim": {
+        "type": "sunrise",
+        "count": 16,
+        "label": "GÜN DOĞUMU / GÜN"
+      }
+    },
+    {
+      "say": "Astronotlar da istasyonla birlikte düştüğü için süzülür.",
+      "search": "astronaut floating",
+      "highlight": [
+        "süzülür"
+      ],
+      "anim": {
+        "type": "float",
+        "label": "İKİSİ BİRLİKTE DÜŞÜYOR"
+      }
+    },
+    {
+      "say": "Sürtünme onu yavaşça alçaltır, motorlarla yeniden yükseltilir.",
+      "search": "spacecraft thrusters",
+      "highlight": [
+        "motorlarla"
+      ]
+    },
+    {
+      "say": "Sıradaki ne olsun? Yoruma yaz!",
+      "search": "space station earth night",
+      "highlight": [
+        "Sıradaki",
+        "Yoruma"
+      ]
+    }
+  ],
+  "post_caption": "Uzay istasyonu aslında sürekli düşüyor! 🛰️ Peki neden yere çarpmıyor?\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #uzay #nasa #bilim #ilginçbilgiler #keşfet #neden"
+}

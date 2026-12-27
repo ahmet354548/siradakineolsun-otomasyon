@@ -184,7 +184,7 @@ def build(data, path, dry=False, keep_queue=False):
     # 2) klipler
     used = set(); clips = []
     for k, sc in enumerate(scenes):
-        q = sc.get("search")
+        q = None if sc.get("anim") else sc.get("search")
         p = None if dry or not q else find_media(q, seed=k, used=used)
         if q and not p and not dry and len(q.split()) > 1:
             p = find_media(" ".join(q.split()[:2]), seed=k + 50, used=used)  # daha genel arama
@@ -199,7 +199,11 @@ def build(data, path, dry=False, keep_queue=False):
     fi = 0
     for (k, s0, sd) in timeline:
         sc = scenes[k]
-        reader = ClipReader(clips[k], sd, k)
+        if sc.get("anim"):
+            import anim
+            reader = anim.AnimReader(sc["anim"], sd)
+        else:
+            reader = ClipReader(clips[k], sd, k)
         nfr = int(round((s0 + sd) * FPS)) - fi
         for _ in range(nfr):
             t = fi / FPS; lt = t - s0
