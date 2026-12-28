@@ -401,6 +401,7 @@ if __name__ == "__main__":
     if out and not a.dry:
         try:
             import cover
-            cover.render(data, out[:-4] + ".jpg", video=out)
+            jpg = cover.render(data, out[:-4] + ".jpg", video=out)
+            if jpg: cover.prepend(out, jpg)
         except Exception as e:
             print("::warning::Kapak üretilemedi:", e)

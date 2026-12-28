@@ -82,6 +82,21 @@ def render(data, out_path, video=None):
     return out_path
 
 
+def prepend(video, cover_jpg, seconds=0.1, fps=30):
+    """Kapağı videonun ilk karelerine koyar (TikTok/YouTube varsayılan kapağı ilk kareden seçer)."""
+    tmp = video[:-4] + ".kapakli.mp4"
+    ms = int(seconds * 1000)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", video,
+                    "-loop", "1", "-framerate", str(fps), "-t", str(seconds), "-i", cover_jpg,
+                    "-filter_complex",
+                    f"[1:v]scale={W}:{H},setsar=1,fps={fps},format=yuv420p[c];[0:v]setsar=1,format=yuv420p[v];"
+                    f"[c][v]concat=n=2:v=1:a=0[ov];[0:a]adelay={ms}:all=1[oa]",
+                    "-map", "[ov]", "-map", "[oa]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
+                    "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", tmp], check=True)
+    os.replace(tmp, video)
+    print("Kapak videonun başına eklendi")
+
+
 if __name__ == "__main__":
     import sys, json
     data = json.load(open(sys.argv[1], encoding="utf-8"))

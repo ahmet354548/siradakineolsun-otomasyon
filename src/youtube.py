@@ -135,7 +135,22 @@ def upload(video, caption_file=None):
     print(f"YouTube'a yüklendi ✓ https://youtube.com/shorts/{res['id']}  (durum: {st.get('privacyStatus')})")
     if PRIVACY == "public" and st.get("privacyStatus") != "public":
         print("::warning::Video herkese açık kaydedilmedi. YouTube Studio'da videonun görünürlüğünü ve kanal ayarlarını kontrol et.")
+    set_thumbnail(res["id"], video[:-4] + ".jpg", at)
     return res["id"]
+
+
+def set_thumbnail(vid, jpg, at):
+    """Özel kapak yükler. Kanalın telefonla doğrulanmış olması gerekir; olmazsa sadece uyarı verir."""
+    if not os.path.exists(jpg): return
+    data = open(jpg, "rb").read()
+    req = urllib.request.Request(f"https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId={vid}", data=data,
+                                 method="POST", headers={"Authorization": f"Bearer {at}", "Content-Type": "image/jpeg",
+                                                         "Content-Length": str(len(data))})
+    try:
+        with urllib.request.urlopen(req, timeout=120) as r: r.read()
+        print("YouTube kapağı ayarlandı ✓")
+    except urllib.error.HTTPError as e:
+        print(f"::warning::YouTube kapağı ayarlanamadı ({e.code}): {e.read().decode(errors='replace')[:300]}")
 
 
 def channel_titles(show=False):
