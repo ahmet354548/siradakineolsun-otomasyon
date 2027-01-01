@@ -1,0 +1,113 @@
+{
+  "id": "070-arilar-bal-nasil-yapar",
+  "template": "explainer",
+  "hook_lines": [
+    "ARILAR",
+    "*BALI NASIL",
+    "*YAPAR?"
+  ],
+  "source": "Kaynak: Londra Doğa Tarihi Müzesi, NC State Üniversitesi",
+  "scenes": [
+    {
+      "say": "Çiçekteki nektar nasıl bala dönüşür?",
+      "search": "bee on flower",
+      "highlight": [
+        "bala"
+      ]
+    },
+    {
+      "say": "Bir arı günde iki bin kadar çiçeği ziyaret edebilir.",
+      "show": "Bir arı günde 2.000 kadar çiçeği ziyaret edebilir.",
+      "search": "bee flying flowers",
+      "highlight": [
+        "2.000"
+      ],
+      "callout": {
+        "big": "2.000",
+        "small": "ÇİÇEK / GÜN",
+        "color": [
+          255,
+          200,
+          60
+        ]
+      }
+    },
+    {
+      "say": "Nektarı, bal midesi denen özel bir keseye toplar.",
+      "search": "honey bee close up",
+      "highlight": [
+        "midesi"
+      ]
+    },
+    {
+      "say": "Kovanda nektarı, işçi arıların ağzına aktarır.",
+      "search": "bees in hive",
+      "highlight": [
+        "işçi"
+      ]
+    },
+    {
+      "say": "İşçiler bir enzim ekleyerek şekeri parçalar.",
+      "search": "bees honeycomb",
+      "highlight": [
+        "enzim"
+      ]
+    },
+    {
+      "say": "Ama nektarın yüzde yetmişi su, çok sulu.",
+      "show": "Ama nektarın %70'i su, çok sulu.",
+      "search": "nectar drop flower",
+      "highlight": [
+        "%70'i"
+      ]
+    },
+    {
+      "say": "Arılar kanatlarını çırparak suyu buharlaştırır.",
+      "search": "bee wings flapping",
+      "highlight": [
+        "kanatlarını"
+      ]
+    },
+    {
+      "say": "Su oranı yüzde on sekize inince bal hazırdır.",
+      "show": "Su oranı %18'e inince bal hazırdır.",
+      "search": "honey dripping",
+      "highlight": [
+        "%18'e"
+      ],
+      "callout": {
+        "big": "%18",
+        "small": "SU ORANI",
+        "color": [
+          110,
+          220,
+          140
+        ]
+      }
+    },
+    {
+      "say": "Son olarak petek gözünü balmumuyla kapatırlar.",
+      "search": "honeycomb wax capped",
+      "highlight": [
+        "balmumuyla"
+      ]
+    },
+    {
+      "say": "Böylece bal uzun süre güvenle saklanır.",
+      "search": "honey jar",
+      "highlight": [
+        "güvenle"
+      ]
+    },
+    {
+      "say": "Sıradaki ne olsun? Yoruma yaz!",
+      "search": "bees flowers sunny",
+      "highlight": [
+        "Sıradaki",
+        "Yoruma"
+      ]
+    }
+  ],
+  "post_caption": "Arılar balı nasıl yapar? 🐝🍯 Kanat çırparak kurutuyorlar!\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #arı #bal #hayvanlar #doğa #ilginçbilgiler #keşfet",
+  "cover_url": "https://d8j0ntlcm91z4.cloudfront.net/user_306VMyP4UIxHIhMgzIyP1fiHrGX/hf_20270101_114956_980b2405-c393-44e7-822b-7d173f5aafd4.png"
+}

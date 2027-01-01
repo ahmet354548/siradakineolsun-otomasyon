@@ -1,0 +1,108 @@
+{
+  "id": "065-kuslar-elektrik-telinde-neden-carpilmaz",
+  "template": "explainer",
+  "hook_lines": [
+    "KUŞLAR",
+    "*ELEKTRİK TELİNDE",
+    "*NEDEN ÇARPILMAZ?"
+  ],
+  "source": "Kaynak: MIT, Washington State Üniversitesi",
+  "scenes": [
+    {
+      "say": "Kuşlar yüksek gerilim hattında nasıl rahatça oturur?",
+      "search": "birds on power line",
+      "highlight": [
+        "rahatça"
+      ]
+    },
+    {
+      "say": "Elektrik akmak için bir farka ihtiyaç duyar.",
+      "search": "electric sparks",
+      "highlight": [
+        "farka"
+      ]
+    },
+    {
+      "say": "Yüksek gerilimden, düşük gerilime doğru akar.",
+      "search": "high voltage tower",
+      "highlight": [
+        "düşük"
+      ]
+    },
+    {
+      "say": "Tek tele konan kuşun iki ayağı aynı gerilimde olur.",
+      "search": "bird perched wire close up",
+      "highlight": [
+        "aynı"
+      ]
+    },
+    {
+      "say": "Fark yoksa, kuşun içinden akım geçmez.",
+      "search": "sparrow on wire",
+      "highlight": [
+        "geçmez"
+      ],
+      "callout": {
+        "big": "0 AKIM",
+        "small": "FARK YOK",
+        "color": [
+          110,
+          220,
+          140
+        ]
+      }
+    },
+    {
+      "say": "Ama kuş aynı anda iki tele dokunursa, iş değişir.",
+      "search": "power lines sky",
+      "highlight": [
+        "iki"
+      ]
+    },
+    {
+      "say": "Akım kuşun vücudunu yol olarak kullanır.",
+      "search": "electricity lightning",
+      "highlight": [
+        "yol"
+      ]
+    },
+    {
+      "say": "Direğe ve tele birlikte dokunmak da tehlikeli.",
+      "search": "utility pole",
+      "highlight": [
+        "Direğe"
+      ]
+    },
+    {
+      "say": "Çünkü direk toprağa bağlı, akım oradan kaçar.",
+      "search": "ground soil",
+      "highlight": [
+        "toprağa"
+      ]
+    },
+    {
+      "say": "Bu yüzden direklerde tel ile direk arasında yalıtkanlar var.",
+      "search": "power line insulators",
+      "highlight": [
+        "yalıtkanlar"
+      ]
+    },
+    {
+      "say": "İnsanlar ise neredeyse hep toprağa temas eder. Asla denemeyin!",
+      "search": "danger high voltage sign",
+      "highlight": [
+        "Asla"
+      ]
+    },
+    {
+      "say": "Sıradaki ne olsun? Yoruma yaz!",
+      "search": "birds flying sunset",
+      "highlight": [
+        "Sıradaki",
+        "Yoruma"
+      ]
+    }
+  ],
+  "post_caption": "Kuşlar elektrik telinde neden çarpılmıyor? ⚡🐦\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #elektrik #kuşlar #fizik #bilim #ilginçbilgiler #keşfet",
+  "cover_url": "https://d8j0ntlcm91z4.cloudfront.net/user_306VMyP4UIxHIhMgzIyP1fiHrGX/hf_20270101_114954_e7025dff-6ac3-408d-ab29-f4e7653877f1.png"
+}

@@ -1,0 +1,116 @@
+{
+  "id": "074-mavi-balina-ne-kadar-buyuk",
+  "template": "explainer",
+  "hook_lines": [
+    "MAVİ BALİNA",
+    "*NE KADAR",
+    "*BÜYÜK?"
+  ],
+  "source": "Kaynak: NOAA, WWF",
+  "scenes": [
+    {
+      "say": "Yaşamış en büyük hayvan ne kadar büyük?",
+      "search": "blue whale underwater",
+      "highlight": [
+        "büyük"
+      ]
+    },
+    {
+      "say": "Mavi balina otuz metreyi aşan boya ulaşabilir.",
+      "show": "Mavi balina 30 metreyi aşan boya ulaşabilir.",
+      "search": "blue whale swimming",
+      "highlight": [
+        "30"
+      ],
+      "callout": {
+        "big": "30+ M",
+        "small": "UZUNLUK",
+        "color": [
+          90,
+          190,
+          255
+        ]
+      }
+    },
+    {
+      "say": "Bu, arka arkaya dizilmiş üç okul otobüsü kadar.",
+      "show": "Bu, arka arkaya dizilmiş 3 okul otobüsü kadar.",
+      "search": "school bus",
+      "highlight": [
+        "3"
+      ]
+    },
+    {
+      "say": "Ağırlığı ise iki yüz tona kadar çıkabilir.",
+      "show": "Ağırlığı ise 200 tona kadar çıkabilir.",
+      "search": "whale tail ocean",
+      "highlight": [
+        "200"
+      ],
+      "callout": {
+        "big": "200 TON",
+        "small": "AĞIRLIK",
+        "color": [
+          255,
+          200,
+          60
+        ]
+      }
+    },
+    {
+      "say": "Kalbi yaklaşık yüz seksen kilo, bir piyano kadar.",
+      "search": "grand piano",
+      "highlight": [
+        "piyano"
+      ]
+    },
+    {
+      "say": "Aort damarı o kadar geniş ki içinden insan sürünebilir.",
+      "search": "tunnel pipe",
+      "highlight": [
+        "aort"
+      ]
+    },
+    {
+      "say": "Bu dev, minik karideslerle, yani krille beslenir.",
+      "search": "krill",
+      "highlight": [
+        "krille"
+      ]
+    },
+    {
+      "say": "Günde yaklaşık üç buçuk ton kril yiyebilir.",
+      "show": "Günde yaklaşık 3,5 ton kril yiyebilir.",
+      "search": "whale feeding ocean",
+      "highlight": [
+        "3,5"
+      ]
+    },
+    {
+      "say": "Yavrusu doğduğunda bile yedi tondan ağırdır.",
+      "show": "Yavrusu doğduğunda bile 7 tondan ağırdır.",
+      "search": "whale calf mother",
+      "highlight": [
+        "7"
+      ]
+    },
+    {
+      "say": "Sesi yüz seksen sekiz desibele ulaşır, jet motorundan yüksek!",
+      "show": "Sesi 188 desibele ulaşır, jet motorundan yüksek!",
+      "search": "jet engine",
+      "highlight": [
+        "188"
+      ]
+    },
+    {
+      "say": "Sıradaki ne olsun? Yoruma yaz!",
+      "search": "ocean whale",
+      "highlight": [
+        "Sıradaki",
+        "Yoruma"
+      ]
+    }
+  ],
+  "post_caption": "Mavi balinanın kalbi bir piyano kadar! 🐋\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #balina #hayvanlar #okyanus #doğa #ilginçbilgiler #keşfet",
+  "cover_url": "https://d8j0ntlcm91z4.cloudfront.net/user_306VMyP4UIxHIhMgzIyP1fiHrGX/hf_20270101_115802_52f88a4b-1169-43d7-8979-b22312fbc01e.png"
+}

@@ -1,0 +1,92 @@
+{
+  "id": "071-dokunmatik-ekran-nasil-calisir",
+  "template": "explainer",
+  "hook_lines": [
+    "DOKUNMATİK EKRAN",
+    "*PARMAĞINI",
+    "*NASIL HİSSEDER?"
+  ],
+  "source": "Kaynak: MIT, Explain That Stuff",
+  "scenes": [
+    {
+      "say": "Telefon ekranı parmağının nereye dokunduğunu nasıl bilir?",
+      "search": "finger touching smartphone screen",
+      "highlight": [
+        "nereye"
+      ]
+    },
+    {
+      "say": "Çoğu telefonda kapasitif ekran kullanılır.",
+      "search": "smartphone close up",
+      "highlight": [
+        "kapasitif"
+      ]
+    },
+    {
+      "say": "Camın altında görünmez bir elektrot ızgarası var.",
+      "search": "circuit board macro",
+      "highlight": [
+        "ızgarası"
+      ]
+    },
+    {
+      "say": "Bu ızgara ekranda zayıf bir elektrik alanı oluşturur.",
+      "search": "electric blue light abstract",
+      "highlight": [
+        "alanı"
+      ]
+    },
+    {
+      "say": "İnsan vücudu elektriği iyi ileten bir iletkendir.",
+      "search": "hand reaching",
+      "highlight": [
+        "iletkendir"
+      ]
+    },
+    {
+      "say": "Parmağın ekrana değince bu alanı değiştirir.",
+      "search": "tapping phone screen",
+      "highlight": [
+        "değiştirir"
+      ]
+    },
+    {
+      "say": "Küçük bir işlemci değişimin yerini hesaplar.",
+      "search": "microchip close up",
+      "highlight": [
+        "yerini"
+      ]
+    },
+    {
+      "say": "Bu yüzden aynı anda birden çok parmağı algılar.",
+      "search": "pinch zoom phone",
+      "highlight": [
+        "birden"
+      ]
+    },
+    {
+      "say": "Plastik kalem ise işe yaramaz, çünkü yalıtkandır.",
+      "search": "plastic pen",
+      "highlight": [
+        "yalıtkandır"
+      ]
+    },
+    {
+      "say": "Elektriği iletmediği için alanı değiştiremez.",
+      "search": "stylus tablet",
+      "highlight": [
+        "iletmediği"
+      ]
+    },
+    {
+      "say": "Sıradaki ne olsun? Yoruma yaz!",
+      "search": "smartphone glowing",
+      "highlight": [
+        "Sıradaki",
+        "Yoruma"
+      ]
+    }
+  ],
+  "post_caption": "Ekran parmağını nasıl hissediyor? 📱 Sır vücudundaki elektrikte!\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #teknoloji #telefon #elektronik #bilim #ilginçbilgiler #keşfet",
+  "cover_url": "https://d8j0ntlcm91z4.cloudfront.net/user_306VMyP4UIxHIhMgzIyP1fiHrGX/hf_20270101_114959_0937fdff-2bb3-4d7a-877c-aafda18031cd.png"
+}

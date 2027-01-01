@@ -1,0 +1,110 @@
+{
+  "id": "067-ucaklar-neden-bu-kadar-yuksekte-ucar",
+  "template": "explainer",
+  "hook_lines": [
+    "UÇAKLAR",
+    "*NEDEN BU KADAR",
+    "*YÜKSEKTE UÇAR?"
+  ],
+  "source": "Kaynak: Military & Aerospace Electronics, ScienceABC",
+  "scenes": [
+    {
+      "say": "Yolcu uçakları neden bu kadar yükseğe tırmanır?",
+      "search": "airplane above clouds",
+      "highlight": [
+        "yükseğe"
+      ]
+    },
+    {
+      "say": "Genelde yaklaşık on bir kilometrede seyrederler.",
+      "show": "Genelde yaklaşık 11 kilometrede seyrederler.",
+      "search": "airplane cruising sky",
+      "highlight": [
+        "11"
+      ],
+      "callout": {
+        "big": "~11 KM",
+        "small": "SEYİR İRTİFASI",
+        "color": [
+          90,
+          190,
+          255
+        ]
+      }
+    },
+    {
+      "say": "Sebep bir: yükseldikçe hava incelir.",
+      "search": "thin clouds sky high",
+      "highlight": [
+        "incelir"
+      ]
+    },
+    {
+      "say": "İnce hava, uçağa daha az direnç gösterir.",
+      "search": "airplane wing clouds",
+      "highlight": [
+        "direnç"
+      ]
+    },
+    {
+      "say": "Daha az direnç, daha az yakıt demek.",
+      "search": "jet engine close up",
+      "highlight": [
+        "yakıt"
+      ]
+    },
+    {
+      "say": "Sebep iki: fırtına bulutlarının çoğu aşağıda kalır.",
+      "search": "storm clouds from above",
+      "highlight": [
+        "fırtına"
+      ]
+    },
+    {
+      "say": "Sebep üç: orası eksi elli beş derece kadar soğuk.",
+      "show": "Sebep üç: orası -55 derece kadar soğuk.",
+      "search": "frozen airplane window",
+      "highlight": [
+        "-55"
+      ]
+    },
+    {
+      "say": "Soğuk hava, jet motorlarının verimini artırır.",
+      "search": "jet engine",
+      "highlight": [
+        "verimini"
+      ]
+    },
+    {
+      "say": "Peki neden daha da yükseğe çıkmıyorlar?",
+      "search": "airplane climbing",
+      "highlight": [
+        "yükseğe"
+      ]
+    },
+    {
+      "say": "Çok ince havada kanatlar yeterince kaldırma üretemez.",
+      "search": "airplane wing",
+      "highlight": [
+        "kaldırma"
+      ]
+    },
+    {
+      "say": "Motorlar da itme gücünü kaybeder. Bu yüzden altın orta yol bu.",
+      "search": "airplane sunset",
+      "highlight": [
+        "orta"
+      ]
+    },
+    {
+      "say": "Sıradaki ne olsun? Yoruma yaz!",
+      "search": "airplane flying clouds",
+      "highlight": [
+        "Sıradaki",
+        "Yoruma"
+      ]
+    }
+  ],
+  "post_caption": "Uçaklar neden 11 km yükseklikte uçar? ✈️ 3 sebebi var!\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #uçak #havacılık #pilot #bilim #ilginçbilgiler #keşfet",
+  "cover_url": "https://d8j0ntlcm91z4.cloudfront.net/user_306VMyP4UIxHIhMgzIyP1fiHrGX/hf_20270101_115002_17da2af5-e758-4dd9-ad9d-fa2095533998.png"
+}

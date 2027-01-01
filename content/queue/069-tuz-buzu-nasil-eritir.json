@@ -1,0 +1,111 @@
+{
+  "id": "069-tuz-buzu-nasil-eritir",
+  "template": "explainer",
+  "hook_lines": [
+    "TUZ",
+    "*BUZU NASIL",
+    "*ERİTİR?"
+  ],
+  "source": "Kaynak: Scientific American, PBS",
+  "scenes": [
+    {
+      "say": "Kışın yollara neden tuz dökülür?",
+      "search": "salt truck winter road",
+      "highlight": [
+        "tuz"
+      ]
+    },
+    {
+      "say": "Aslında tuz, buzu doğrudan eritmez.",
+      "search": "ice crystals close up",
+      "highlight": [
+        "eritmez"
+      ]
+    },
+    {
+      "say": "Saf su sıfır derecede donar.",
+      "show": "Saf su 0 derecede donar.",
+      "search": "water freezing",
+      "highlight": [
+        "0"
+      ]
+    },
+    {
+      "say": "Donarken su molekülleri düzenli bir yapı kurar.",
+      "search": "ice cube macro",
+      "highlight": [
+        "düzenli"
+      ]
+    },
+    {
+      "say": "Suda çözünen tuz, bu düzeni bozar.",
+      "search": "salt dissolving water",
+      "highlight": [
+        "bozar"
+      ]
+    },
+    {
+      "say": "Tuzlu su bu yüzden sıfırın altında bile donmaz.",
+      "show": "Tuzlu su bu yüzden 0'ın altında bile donmaz.",
+      "search": "slush road",
+      "highlight": [
+        "donmaz"
+      ]
+    },
+    {
+      "say": "Ama tuzun çalışması için biraz sıvı su gerekir.",
+      "search": "melting ice",
+      "highlight": [
+        "sıvı"
+      ]
+    },
+    {
+      "say": "Güneş ya da araç lastikleri buzu biraz eritince devreye girer.",
+      "search": "car driving snowy road",
+      "highlight": [
+        "lastikleri"
+      ]
+    },
+    {
+      "say": "Çok dondurucu soğukta ise tuz işe yaramaz.",
+      "search": "frozen road winter",
+      "highlight": [
+        "dondurucu"
+      ]
+    },
+    {
+      "say": "Yaklaşık eksi dokuz derecenin altında tuzlu su da donar.",
+      "show": "Yaklaşık -9 derecenin altında tuzlu su da donar.",
+      "search": "thermometer cold",
+      "highlight": [
+        "-9"
+      ],
+      "callout": {
+        "big": "-9°C",
+        "small": "TUZUN SINIRI",
+        "color": [
+          90,
+          190,
+          255
+        ]
+      }
+    },
+    {
+      "say": "Kum ise buzu eritmez, sadece kaymayı önler.",
+      "search": "sand on icy road",
+      "highlight": [
+        "Kum"
+      ]
+    },
+    {
+      "say": "Sıradaki ne olsun? Yoruma yaz!",
+      "search": "snowy street",
+      "highlight": [
+        "Sıradaki",
+        "Yoruma"
+      ]
+    }
+  ],
+  "post_caption": "Tuz aslında buzu eritmiyor! 🧂❄️ Peki ne yapıyor?\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #kış #tuz #kimya #bilim #ilginçbilgiler #keşfet",
+  "cover_url": "https://d8j0ntlcm91z4.cloudfront.net/user_306VMyP4UIxHIhMgzIyP1fiHrGX/hf_20270101_115608_53c3fb74-9e44-4a62-8bdd-0c8dacb7fe37.png"
+}

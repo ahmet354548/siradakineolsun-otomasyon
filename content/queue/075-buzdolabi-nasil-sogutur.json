@@ -1,0 +1,99 @@
+{
+  "id": "075-buzdolabi-nasil-sogutur",
+  "template": "explainer",
+  "hook_lines": [
+    "BUZDOLABI",
+    "*NASIL",
+    "*SOĞUTUR?"
+  ],
+  "source": "Kaynak: Penn State Üniversitesi, Danfoss",
+  "scenes": [
+    {
+      "say": "Buzdolabı içini nasıl soğuk tutar?",
+      "search": "open refrigerator",
+      "highlight": [
+        "soğuk"
+      ]
+    },
+    {
+      "say": "Sürpriz: buzdolabı soğuk üretmez.",
+      "search": "refrigerator kitchen",
+      "highlight": [
+        "üretmez"
+      ]
+    },
+    {
+      "say": "İçerideki ısıyı alıp dışarı taşır.",
+      "search": "heat waves",
+      "highlight": [
+        "taşır"
+      ]
+    },
+    {
+      "say": "Bu işi soğutucu akışkan denen özel bir sıvı yapar.",
+      "search": "copper pipes",
+      "highlight": [
+        "akışkan"
+      ]
+    },
+    {
+      "say": "Akışkan, dolabın içindeki borularda buharlaşır.",
+      "search": "steam vapor",
+      "highlight": [
+        "buharlaşır"
+      ]
+    },
+    {
+      "say": "Buharlaşırken yiyeceklerin ısısını emer.",
+      "search": "vegetables in fridge",
+      "highlight": [
+        "emer"
+      ]
+    },
+    {
+      "say": "Sonra kompresör bu gazı sıkıştırır ve ısıtır.",
+      "search": "compressor machine",
+      "highlight": [
+        "kompresör"
+      ]
+    },
+    {
+      "say": "Sıcak gaz arkadaki borulardan ısısını mutfağa verir.",
+      "search": "refrigerator coils back",
+      "highlight": [
+        "mutfağa"
+      ]
+    },
+    {
+      "say": "Soğuyan gaz tekrar sıvıya dönüşür.",
+      "search": "liquid drops",
+      "highlight": [
+        "sıvıya"
+      ]
+    },
+    {
+      "say": "Döngü tekrar tekrar sürer, ısı hep dışarı atılır.",
+      "search": "kitchen interior",
+      "highlight": [
+        "döngü"
+      ]
+    },
+    {
+      "say": "Buzdolabının arkası bu yüzden ılıktır.",
+      "search": "hand touching fridge",
+      "highlight": [
+        "ılıktır"
+      ]
+    },
+    {
+      "say": "Sıradaki ne olsun? Yoruma yaz!",
+      "search": "cold drinks fridge",
+      "highlight": [
+        "Sıradaki",
+        "Yoruma"
+      ]
+    }
+  ],
+  "post_caption": "Buzdolabı aslında soğuk üretmiyor! ❄️ Peki nasıl çalışıyor?\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #buzdolabı #teknoloji #fizik #bilim #ilginçbilgiler #keşfet",
+  "cover_url": "https://d8j0ntlcm91z4.cloudfront.net/user_306VMyP4UIxHIhMgzIyP1fiHrGX/hf_20270101_115802_d4035c28-30e1-4498-a2a4-37cb1cd77d3d.png"
+}

@@ -1,0 +1,111 @@
+{
+  "id": "073-gemilerin-burnundaki-topuz-ne-ise-yarar",
+  "template": "explainer",
+  "hook_lines": [
+    "GEMİLERİN BURNUNDAKİ",
+    "*TOPUZ NE",
+    "*İŞE YARAR?"
+  ],
+  "source": "Kaynak: Vikipedi (Bulbous bow)",
+  "scenes": [
+    {
+      "say": "Dev gemilerin burnunda su altında bir topuz var. Neden?",
+      "search": "cargo ship bow",
+      "highlight": [
+        "topuz"
+      ]
+    },
+    {
+      "say": "Denizcilikte adı: balb.",
+      "search": "ship bow dry dock",
+      "highlight": [
+        "balb"
+      ]
+    },
+    {
+      "say": "Gemi ilerlerken önünde büyük bir dalga oluşturur.",
+      "search": "ship bow wave",
+      "highlight": [
+        "dalga"
+      ]
+    },
+    {
+      "say": "Bu dalgayı itmek çok fazla yakıt harcatır.",
+      "search": "ship engine room",
+      "highlight": [
+        "yakıt"
+      ]
+    },
+    {
+      "say": "Topuz ise kendi küçük dalgasını oluşturur.",
+      "search": "ocean waves",
+      "highlight": [
+        "kendi"
+      ]
+    },
+    {
+      "say": "Topuzun dalga çukuru, burun dalgasının tepesine denk gelir.",
+      "search": "waves crashing",
+      "highlight": [
+        "denk"
+      ]
+    },
+    {
+      "say": "İki dalga birbirini söndürür ve su direnci azalır.",
+      "search": "calm sea ship",
+      "highlight": [
+        "söndürür"
+      ]
+    },
+    {
+      "say": "Büyük gemilerde bu, yakıtta yüzde on iki ila on beş tasarruf demek.",
+      "show": "Büyük gemilerde bu, yakıtta %12-15 tasarruf demek.",
+      "search": "container ship sea",
+      "highlight": [
+        "%12-15"
+      ],
+      "callout": {
+        "big": "%12-15",
+        "small": "YAKIT TASARRUFU",
+        "color": [
+          110,
+          220,
+          140
+        ]
+      }
+    },
+    {
+      "say": "Fikir yeni değil: bin dokuz yüz onda bir savaş gemisinde denendi.",
+      "show": "Fikir yeni değil: 1910'da bir savaş gemisinde denendi.",
+      "search": "old battleship",
+      "highlight": [
+        "1910'da"
+      ],
+      "chip": "1910 · USS DELAWARE"
+    },
+    {
+      "say": "Ama yavaş giden küçük teknelerde pek işe yaramaz.",
+      "search": "small boat harbor",
+      "highlight": [
+        "yavaş"
+      ]
+    },
+    {
+      "say": "Bu yüzden onu tankerlerde ve yük gemilerinde görürsün.",
+      "search": "oil tanker",
+      "highlight": [
+        "tankerlerde"
+      ]
+    },
+    {
+      "say": "Sıradaki ne olsun? Yoruma yaz!",
+      "search": "ship sailing sunset",
+      "highlight": [
+        "Sıradaki",
+        "Yoruma"
+      ]
+    }
+  ],
+  "post_caption": "Gemilerin burnundaki o topuz ne işe yarıyor? 🚢\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #gemi #denizcilik #mühendislik #bilim #ilginçbilgiler #keşfet",
+  "cover_url": "https://d8j0ntlcm91z4.cloudfront.net/user_306VMyP4UIxHIhMgzIyP1fiHrGX/hf_20270101_114955_c24addf5-e1f7-4527-acb9-5ffef847d776.png"
+}

@@ -1,0 +1,118 @@
+{
+  "id": "063-hickirik-neden-olur",
+  "template": "explainer",
+  "hook_lines": [
+    "HIÇKIRIK",
+    "*NEDEN",
+    "*OLUR?"
+  ],
+  "source": "Kaynak: Cleveland Clinic",
+  "scenes": [
+    {
+      "say": "Hıçkırık neden durup dururken başlar?",
+      "search": "man surprised face",
+      "highlight": [
+        "Hıçkırık"
+      ]
+    },
+    {
+      "say": "Başrolde diyafram var: akciğerlerin altındaki kas.",
+      "search": "human lungs anatomy",
+      "highlight": [
+        "diyafram"
+      ]
+    },
+    {
+      "say": "Normalde her nefeste düzenle kasılır.",
+      "search": "woman breathing deeply",
+      "highlight": [
+        "düzenle"
+      ]
+    },
+    {
+      "say": "Ama bazen aniden ve istemsiz kasılır.",
+      "search": "man holding chest",
+      "highlight": [
+        "aniden"
+      ]
+    },
+    {
+      "say": "Bu kasılma, hızla hava çekmene yol açar.",
+      "search": "person gasping air",
+      "highlight": [
+        "hava"
+      ]
+    },
+    {
+      "say": "Hemen ardından ses telleri bir anda kapanır.",
+      "search": "throat close up",
+      "highlight": [
+        "kapanır"
+      ]
+    },
+    {
+      "say": "İşte o meşhur hık sesi buradan gelir!",
+      "search": "man covering mouth",
+      "highlight": [
+        "hık"
+      ],
+      "callout": {
+        "big": "HIK!",
+        "small": "SES TELLERİ KAPANIR",
+        "color": [
+          255,
+          200,
+          60
+        ]
+      }
+    },
+    {
+      "say": "Hızlı yemek sık görülen tetikleyicilerden biri.",
+      "search": "eating fast burger",
+      "highlight": [
+        "Hızlı"
+      ]
+    },
+    {
+      "say": "Gazlı içecekler ve çok baharatlı yemekler de.",
+      "search": "soda bubbles glass",
+      "highlight": [
+        "Gazlı"
+      ]
+    },
+    {
+      "say": "Çoğu hıçkırık birkaç dakikada kendiliğinden geçer.",
+      "search": "glass of water",
+      "highlight": [
+        "dakikada"
+      ]
+    },
+    {
+      "say": "İki günden uzun sürerse doktora görünmek gerekir.",
+      "show": "2 günden uzun sürerse doktora görünmek gerekir.",
+      "search": "doctor office",
+      "highlight": [
+        "2"
+      ],
+      "callout": {
+        "big": "48 SAAT",
+        "small": "SINIR",
+        "color": [
+          255,
+          110,
+          90
+        ]
+      }
+    },
+    {
+      "say": "Sıradaki ne olsun? Yoruma yaz!",
+      "search": "people laughing",
+      "highlight": [
+        "Sıradaki",
+        "Yoruma"
+      ]
+    }
+  ],
+  "post_caption": "Hıçkırıktaki o 'hık' sesi nereden geliyor? 😮\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #hıçkırık #insanvücudu #sağlık #bilim #ilginçbilgiler #keşfet",
+  "cover_url": "https://d8j0ntlcm91z4.cloudfront.net/user_306VMyP4UIxHIhMgzIyP1fiHrGX/hf_20270101_115607_469b8b17-9b6e-48ba-b851-fa4d308982b6.png"
+}

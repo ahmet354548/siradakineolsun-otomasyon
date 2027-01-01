@@ -1,0 +1,110 @@
+{
+  "id": "066-parmaklar-suda-neden-burusur",
+  "template": "explainer",
+  "hook_lines": [
+    "PARMAKLAR",
+    "*SUDA NEDEN",
+    "*BURUŞUR?"
+  ],
+  "source": "Kaynak: Nature, Newcastle Üniversitesi (2013)",
+  "scenes": [
+    {
+      "say": "Banyoda parmakların neden kuru üzüm gibi buruşur?",
+      "search": "wrinkled fingers water",
+      "highlight": [
+        "buruşur"
+      ]
+    },
+    {
+      "say": "Uzun süre cildin su çektiği sanılırdı.",
+      "search": "bath tub water",
+      "highlight": [
+        "sanılırdı"
+      ]
+    },
+    {
+      "say": "Ama bilim insanları bir ipucu buldu.",
+      "search": "scientist laboratory",
+      "highlight": [
+        "ipucu"
+      ]
+    },
+    {
+      "say": "Sinirleri zarar görmüş parmaklar hiç buruşmuyor!",
+      "search": "hand close up",
+      "highlight": [
+        "buruşmuyor"
+      ]
+    },
+    {
+      "say": "Yani bunu sinir sistemimiz yapıyor.",
+      "search": "nervous system illustration",
+      "highlight": [
+        "sinir"
+      ]
+    },
+    {
+      "say": "Deri altındaki damarlar daralır ve deri kırışır.",
+      "search": "blood vessels",
+      "highlight": [
+        "damarlar"
+      ]
+    },
+    {
+      "say": "Peki neden? İki bin on üçteki bir deney cevap aradı.",
+      "show": "Peki neden? 2013'teki bir deney cevap aradı.",
+      "search": "science experiment",
+      "highlight": [
+        "deney"
+      ],
+      "chip": "2013 · NEWCASTLE ÜNİVERSİTESİ"
+    },
+    {
+      "say": "Katılımcılar ıslak bilyeleri bir kaptan diğerine taşıdı.",
+      "search": "glass marbles",
+      "highlight": [
+        "bilyeleri"
+      ]
+    },
+    {
+      "say": "Buruşuk parmaklar ıslak bilyeleri daha hızlı taşıdı.",
+      "search": "hands water splash",
+      "highlight": [
+        "hızlı"
+      ],
+      "callout": {
+        "big": "DAHA HIZLI",
+        "small": "ISLAK CİSİMLERDE",
+        "color": [
+          255,
+          200,
+          60
+        ]
+      }
+    },
+    {
+      "say": "Kuru cisimlerde ise hiçbir fark yoktu.",
+      "search": "dry hands",
+      "highlight": [
+        "fark"
+      ]
+    },
+    {
+      "say": "Kırışıklar, lastik dişleri gibi ıslakta tutuşu artırabilir.",
+      "search": "car tire tread rain",
+      "highlight": [
+        "lastik"
+      ]
+    },
+    {
+      "say": "Sıradaki ne olsun? Yoruma yaz!",
+      "search": "water drops",
+      "highlight": [
+        "Sıradaki",
+        "Yoruma"
+      ]
+    }
+  ],
+  "post_caption": "Parmaklar suda neden buruşur? 🖐️💧 Cevap sinirlerinde!\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #insanvücudu #bilim #biyoloji #ilginçbilgiler #merak #keşfet",
+  "cover_url": "https://d8j0ntlcm91z4.cloudfront.net/user_306VMyP4UIxHIhMgzIyP1fiHrGX/hf_20270101_115606_a3294633-5f25-46e5-8911-128e95c310d5.png"
+}

@@ -1,0 +1,148 @@
+{
+  "id": "068-dunyanin-en-kalabalik-10-sehri",
+  "template": "ranking",
+  "visual": "bar",
+  "header": "DÜNYANIN EN KALABALIK 10 ŞEHRİ",
+  "title": [
+    "DÜNYANIN",
+    "EN KALABALIK",
+    "10 ŞEHRİ"
+  ],
+  "unit": "milyon",
+  "metric_label": "NÜFUS (BM, 2025, YAKLAŞIK)",
+  "reference": {
+    "label": "Cakarta",
+    "value": 42
+  },
+  "intro_say": "Birleşmiş Milletler'e göre dünyanın en kalabalık on şehri. Tokyo artık zirvede değil.",
+  "items": [
+    {
+      "rank": 10,
+      "name": "Seul",
+      "value": 22,
+      "place": "Güney Kore",
+      "color": [
+        200,
+        120,
+        90
+      ],
+      "say": "Onuncu, Güney Kore'nin başkenti Seul."
+    },
+    {
+      "rank": 9,
+      "name": "Kalküta",
+      "value": 22,
+      "place": "Hindistan",
+      "color": [
+        170,
+        150,
+        220
+      ],
+      "say": "Dokuzuncu, Hindistan'dan Kalküta."
+    },
+    {
+      "rank": 8,
+      "name": "Manila",
+      "value": 25,
+      "place": "Filipinler",
+      "color": [
+        230,
+        90,
+        90
+      ],
+      "say": "Sekizinci, Manila."
+    },
+    {
+      "rank": 7,
+      "name": "Kahire",
+      "value": 25,
+      "place": "Mısır",
+      "color": [
+        90,
+        170,
+        220
+      ],
+      "say": "Yedinci, Kahire. Listede Asya dışındaki tek şehir."
+    },
+    {
+      "rank": 6,
+      "name": "Guangzhou",
+      "value": 28,
+      "place": "Çin",
+      "color": [
+        230,
+        170,
+        90
+      ],
+      "say": "Altıncı, Çin'den Guangzhou."
+    },
+    {
+      "rank": 5,
+      "name": "Şanghay",
+      "value": 30,
+      "place": "Çin",
+      "color": [
+        200,
+        140,
+        200
+      ],
+      "say": "Beşinci, Şanghay."
+    },
+    {
+      "rank": 4,
+      "name": "Yeni Delhi",
+      "value": 30,
+      "place": "Hindistan",
+      "color": [
+        230,
+        90,
+        90
+      ],
+      "say": "Dördüncü, Yeni Delhi. Otuz milyon kişi."
+    },
+    {
+      "rank": 3,
+      "name": "Tokyo",
+      "value": 33,
+      "place": "Japonya",
+      "color": [
+        110,
+        160,
+        240
+      ],
+      "say": "Üçüncü, yıllarca zirvede olan Tokyo."
+    },
+    {
+      "rank": 2,
+      "name": "Dakka",
+      "value": 37,
+      "place": "Bangladeş",
+      "color": [
+        80,
+        200,
+        200
+      ],
+      "say": "İkinci, Bangladeş'in başkenti Dakka."
+    },
+    {
+      "rank": 1,
+      "name": "Cakarta",
+      "value": 42,
+      "place": "Endonezya",
+      "color": [
+        255,
+        200,
+        60
+      ],
+      "say": "Ve birinci, Cakarta. Yaklaşık kırk iki milyon kişi."
+    }
+  ],
+  "outro": {
+    "top": "İLK 10'DA:",
+    "big": "9 ASYA ŞEHRİ",
+    "sub": "Kahire hariç hepsi Asya'da.",
+    "say": "İlk ondaki şehirlerin dokuzu Asya'da. Sıradaki ne olsun? Yoruma yaz!"
+  },
+  "post_caption": "Dünyanın en kalabalık şehri artık Tokyo değil! 🌆\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #nüfus #şehir #coğrafya #dünya #keşfet #top10",
+  "cover_url": "https://d8j0ntlcm91z4.cloudfront.net/user_306VMyP4UIxHIhMgzIyP1fiHrGX/hf_20270101_115608_a6f11783-e0f4-4b21-a69d-1dfbaa80bbc9.png"
+}

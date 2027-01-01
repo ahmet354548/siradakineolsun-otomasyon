@@ -1,0 +1,148 @@
+{
+  "id": "064-turkiyenin-en-buyuk-10-golu",
+  "template": "ranking",
+  "visual": "bar",
+  "header": "TÜRKİYE'NİN EN BÜYÜK 10 GÖLÜ",
+  "title": [
+    "TÜRKİYE'NİN",
+    "EN BÜYÜK",
+    "10 GÖLÜ"
+  ],
+  "unit": "km²",
+  "metric_label": "YÜZÖLÇÜMÜ (YAKLAŞIK)",
+  "reference": {
+    "label": "Van Gölü",
+    "value": 3755
+  },
+  "intro_say": "Türkiye'nin en büyük on doğal gölü. Birincisi açık ara önde.",
+  "items": [
+    {
+      "rank": 10,
+      "name": "Çıldır Gölü",
+      "value": 115,
+      "place": "Ardahan, Kars",
+      "color": [
+        110,
+        170,
+        210
+      ],
+      "say": "Onuncu, Ardahan ile Kars arasındaki Çıldır Gölü."
+    },
+    {
+      "rank": 9,
+      "name": "Uluabat Gölü",
+      "value": 134,
+      "place": "Bursa",
+      "color": [
+        80,
+        190,
+        170
+      ],
+      "say": "Dokuzuncu, Uluabat. Sadece bir iki metre derin."
+    },
+    {
+      "rank": 8,
+      "name": "Acıgöl",
+      "value": 153,
+      "place": "Denizli, Afyon",
+      "color": [
+        120,
+        200,
+        230
+      ],
+      "say": "Sekizinci, Acıgöl."
+    },
+    {
+      "rank": 7,
+      "name": "Manyas Gölü",
+      "value": 166,
+      "place": "Balıkesir",
+      "color": [
+        90,
+        150,
+        220
+      ],
+      "say": "Yedinci, Balıkesir'den Manyas Gölü."
+    },
+    {
+      "rank": 6,
+      "name": "Burdur Gölü",
+      "value": 200,
+      "place": "Burdur, Isparta",
+      "color": [
+        100,
+        210,
+        190
+      ],
+      "say": "Altıncı, Burdur Gölü."
+    },
+    {
+      "rank": 5,
+      "name": "İznik Gölü",
+      "value": 308,
+      "place": "Bursa",
+      "color": [
+        140,
+        170,
+        230
+      ],
+      "say": "Beşinci, İznik Gölü."
+    },
+    {
+      "rank": 4,
+      "name": "Eğirdir Gölü",
+      "value": 482,
+      "place": "Isparta",
+      "color": [
+        90,
+        180,
+        150
+      ],
+      "say": "Dördüncü, Eğirdir."
+    },
+    {
+      "rank": 3,
+      "name": "Beyşehir Gölü",
+      "value": 656,
+      "place": "Konya, Isparta",
+      "color": [
+        170,
+        200,
+        230
+      ],
+      "say": "Üçüncü, Beyşehir Gölü."
+    },
+    {
+      "rank": 2,
+      "name": "Tuz Gölü",
+      "value": 1500,
+      "place": "Aksaray, Ankara, Konya",
+      "color": [
+        80,
+        160,
+        200
+      ],
+      "say": "İkinci, Tuz Gölü. Bin beş yüz kilometrekare ama iki metre derin."
+    },
+    {
+      "rank": 1,
+      "name": "Van Gölü",
+      "value": 3755,
+      "place": "Van, Bitlis",
+      "color": [
+        255,
+        200,
+        60
+      ],
+      "say": "Ve birinci, Van Gölü. Dört yüz elli bir metre derinliğe iner."
+    }
+  ],
+  "outro": {
+    "top": "VAN GÖLÜ:",
+    "big": "~33 ÇILDIR",
+    "sub": "Van Gölü, onuncu sıradaki Çıldır'dan yaklaşık 33 kat büyük.",
+    "say": "Van Gölü, Çıldır'dan yaklaşık otuz üç kat büyük. Sıradaki ne olsun? Yoruma yaz!"
+  },
+  "post_caption": "Türkiye'nin en büyük 10 gölü 🌊 İkincisi iki metre bile derin değil!\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #türkiye #göl #coğrafya #ilginçbilgiler #keşfet #top10",
+  "cover_url": "https://d8j0ntlcm91z4.cloudfront.net/user_306VMyP4UIxHIhMgzIyP1fiHrGX/hf_20270101_115001_1fe0ac2f-747a-4e58-b6ee-36b710d6e699.png"
+}

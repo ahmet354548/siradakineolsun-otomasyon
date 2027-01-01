@@ -1,0 +1,148 @@
+{
+  "id": "072-dunyanin-en-derin-10-golu",
+  "template": "ranking",
+  "visual": "bar",
+  "header": "DÜNYANIN EN DERİN 10 GÖLÜ",
+  "title": [
+    "DÜNYANIN",
+    "EN DERİN",
+    "10 GÖLÜ"
+  ],
+  "unit": "m",
+  "metric_label": "EN DERİN NOKTA (YAKLAŞIK)",
+  "reference": {
+    "label": "Baykal",
+    "value": 1637
+  },
+  "intro_say": "Dünyanın en derin on gölü. Birincisinin dibine ulaşmak neredeyse imkânsız.",
+  "items": [
+    {
+      "rank": 10,
+      "name": "Matano Gölü",
+      "value": 590,
+      "place": "Endonezya",
+      "color": [
+        90,
+        150,
+        220
+      ],
+      "say": "Onuncu, Endonezya'dan Matano Gölü."
+    },
+    {
+      "rank": 9,
+      "name": "Krater Gölü",
+      "value": 592,
+      "place": "ABD",
+      "color": [
+        120,
+        200,
+        230
+      ],
+      "say": "Dokuzuncu, bir yanardağın içindeki Krater Gölü."
+    },
+    {
+      "rank": 8,
+      "name": "Büyük Esir Gölü",
+      "value": 614,
+      "place": "Kanada",
+      "color": [
+        80,
+        190,
+        170
+      ],
+      "say": "Sekizinci, Kanada'dan Büyük Esir Gölü."
+    },
+    {
+      "rank": 7,
+      "name": "Isık Göl",
+      "value": 668,
+      "place": "Kırgızistan",
+      "color": [
+        140,
+        170,
+        230
+      ],
+      "say": "Yedinci, Kırgızistan'dan Isık Göl."
+    },
+    {
+      "rank": 6,
+      "name": "Malavi Gölü",
+      "value": 706,
+      "place": "Doğu Afrika",
+      "color": [
+        100,
+        210,
+        190
+      ],
+      "say": "Altıncı, Malavi Gölü. Yedi yüz metreyi geçer."
+    },
+    {
+      "rank": 5,
+      "name": "O'Higgins Gölü",
+      "value": 836,
+      "place": "Şili, Arjantin",
+      "color": [
+        200,
+        230,
+        250
+      ],
+      "say": "Beşinci, Şili ile Arjantin arasındaki O'Higgins."
+    },
+    {
+      "rank": 4,
+      "name": "Vostok Gölü",
+      "value": 900,
+      "place": "Antarktika",
+      "color": [
+        80,
+        160,
+        200
+      ],
+      "say": "Dördüncü, Vostok. Kilometrelerce buzun altında gizli."
+    },
+    {
+      "rank": 3,
+      "name": "Hazar Denizi",
+      "value": 1025,
+      "place": "Asya, Avrupa",
+      "color": [
+        110,
+        170,
+        210
+      ],
+      "say": "Üçüncü, Hazar. Bin metreyi aşar."
+    },
+    {
+      "rank": 2,
+      "name": "Tanganika Gölü",
+      "value": 1471,
+      "place": "Doğu Afrika",
+      "color": [
+        90,
+        180,
+        150
+      ],
+      "say": "İkinci, Tanganika. Bin dört yüz metreyi geçer."
+    },
+    {
+      "rank": 1,
+      "name": "Baykal Gölü",
+      "value": 1637,
+      "place": "Rusya",
+      "color": [
+        255,
+        200,
+        60
+      ],
+      "say": "Ve birinci, Baykal. Bin altı yüz metreden derin."
+    }
+  ],
+  "outro": {
+    "top": "BAYKAL'A SIĞAR:",
+    "big": "~5 EYFEL",
+    "sub": "Üst üste dizilmiş 5 Eyfel Kulesi bile dibine sığar.",
+    "say": "Baykal'ın dibine üst üste beş Eyfel Kulesi sığar. Sıradaki ne olsun? Yoruma yaz!"
+  },
+  "post_caption": "Dünyanın en derin 10 gölü 🌊 Birincisine 5 Eyfel Kulesi sığar!\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #göl #coğrafya #doğa #ilginçbilgiler #keşfet #top10",
+  "cover_url": "https://d8j0ntlcm91z4.cloudfront.net/user_306VMyP4UIxHIhMgzIyP1fiHrGX/hf_20270101_114959_cb20083d-a624-4eb6-bf6b-bb411f13f1e5.png"
+}

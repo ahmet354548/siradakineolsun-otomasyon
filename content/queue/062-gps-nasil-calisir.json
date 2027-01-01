@@ -1,0 +1,115 @@
+{
+  "id": "062-gps-nasil-calisir",
+  "template": "explainer",
+  "hook_lines": [
+    "TELEFONUN",
+    "*YERİNİ NASIL",
+    "*BİLİYOR?"
+  ],
+  "source": "Kaynak: GPS.gov, NOAA",
+  "scenes": [
+    {
+      "say": "Telefonun, nerede olduğunu nasıl bu kadar iyi biliyor?",
+      "search": "smartphone map navigation",
+      "highlight": [
+        "nerede"
+      ]
+    },
+    {
+      "say": "Cevap uzayda: otuzdan fazla GPS uydusu.",
+      "show": "Cevap uzayda: 30'dan fazla GPS uydusu.",
+      "search": "satellite orbit earth",
+      "highlight": [
+        "30'dan"
+      ]
+    },
+    {
+      "say": "Hepsi yirmi bin kilometre yükseklikte dolaşıyor.",
+      "show": "Hepsi 20.000 kilometre yükseklikte dolaşıyor.",
+      "search": "satellite in space",
+      "highlight": [
+        "20.000"
+      ],
+      "callout": {
+        "big": "20.000 KM",
+        "small": "YÜKSEKLİK",
+        "color": [
+          90,
+          190,
+          255
+        ]
+      }
+    },
+    {
+      "say": "Her biri Dünya'nın çevresini günde iki kez dolanıyor.",
+      "show": "Her biri Dünya'nın çevresini günde 2 kez dolanıyor.",
+      "search": "earth rotating space",
+      "highlight": [
+        "2"
+      ]
+    },
+    {
+      "say": "Uydularda son derece hassas atom saatleri var.",
+      "search": "clock ticking close up",
+      "highlight": [
+        "atom"
+      ]
+    },
+    {
+      "say": "Her uydu, konumunu ve saati ışık hızıyla yayınlar.",
+      "search": "radio antenna signal",
+      "highlight": [
+        "ışık"
+      ]
+    },
+    {
+      "say": "Telefon, sinyalin ne kadar sürede geldiğini ölçer.",
+      "search": "person holding phone street",
+      "highlight": [
+        "sürede"
+      ]
+    },
+    {
+      "say": "Süre ile hızdan, uyduya olan uzaklığı hesaplar.",
+      "search": "calculator math",
+      "highlight": [
+        "uzaklığı"
+      ]
+    },
+    {
+      "say": "En az dört uydunun uzaklığını bilince yerini bulur.",
+      "show": "En az 4 uydunun uzaklığını bilince yerini bulur.",
+      "search": "city aerial view",
+      "highlight": [
+        "4"
+      ],
+      "callout": {
+        "big": "4 UYDU",
+        "small": "YETER",
+        "color": [
+          255,
+          200,
+          60
+        ]
+      }
+    },
+    {
+      "say": "Bu yüzden dünyanın her yerinden en az dört uydu görünür.",
+      "show": "Bu yüzden dünyanın her yerinden en az 4 uydu görünür.",
+      "search": "night sky stars",
+      "highlight": [
+        "4"
+      ]
+    },
+    {
+      "say": "Sıradaki ne olsun? Yoruma yaz!",
+      "search": "satellite earth night",
+      "highlight": [
+        "Sıradaki",
+        "Yoruma"
+      ]
+    }
+  ],
+  "post_caption": "Telefonun yerini uzaydan nasıl buluyor? 🛰️\n\nSıradaki ne olsun? Yoruma yaz 👇\n\n#bilgi #faydalıbilgi #gps #uydu #teknoloji #uzay #bilim #keşfet",
+  "cover_url": "https://d8j0ntlcm91z4.cloudfront.net/user_306VMyP4UIxHIhMgzIyP1fiHrGX/hf_20270101_114956_60315e0c-6dc7-4cd1-8b1b-5630b8ca97e6.png"
+}
